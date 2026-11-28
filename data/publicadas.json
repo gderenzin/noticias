@@ -35919,6 +35919,30 @@
       "fecha_publicacion_iso": "2026-11-28T08:08:11+00:00",
       "fecha_agregada_iso": "2026-11-28T08:56:21.832816+00:00",
       "ruta_noticia": "/noticia/2026-11-28-pcloud-password-manager-hit-by-cyber-attack-involving-email-ed56aac9.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "fuente": "BleepingComputer",
+      "titulo": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "fecha_publicacion_iso": "2026-11-28T15:32:49+00:00",
+      "fecha_agregada_iso": "2026-11-28T17:32:17.705671+00:00",
+      "ruta_noticia": "/noticia/2026-11-28-q-dir-and-desktopok-windows-utilities-compromised-to-push-py-2607e027.html"
+    },
+    "http://blog.segu-info.com.ar/2026/11/1password-hackeado-datos-de-clientes-y.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-9149235248054706677",
+      "fuente": "Segu-Info",
+      "titulo": "SAP y 1Password, hackeados: código fuente sustraídos tras brecha en cuentas GitHub",
+      "fecha_publicacion_iso": "2026-11-28T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-11-28T17:32:17.705671+00:00",
+      "ruta_noticia": "/noticia/2026-11-28-sap-y-1password-hackeados-codigo-fuente-sustraidos-tras-brec-b8a03d21.html"
+    },
+    "http://www.elladodelmal.com/2026/11/recuento-de-melones-reto-suno-pintando.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-8580854054992528652",
+      "fuente": "El Lado del Mal",
+      "titulo": "Recuento de melones: Reto SUNO, pintando piñas con bananas, Metaverso y otras artes",
+      "fecha_publicacion_iso": "2026-11-28T10:01:00+00:00",
+      "fecha_agregada_iso": "2026-11-28T17:32:17.705671+00:00",
+      "ruta_noticia": "/noticia/2026-11-28-recuento-de-melones-reto-suno-pintando-pinas-con-bananas-met-e07f9057.html"
     }
   }
 }
