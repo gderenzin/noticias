@@ -35999,6 +35999,30 @@
       "fecha_publicacion_iso": "2026-11-29T08:30:58+00:00",
       "fecha_agregada_iso": "2026-11-29T14:15:31.794213+00:00",
       "ruta_noticia": "/noticia/2026-11-29-hackers-got-into-the-air-force-cloud-computing-system-but-cr-8ca8ad8d.html"
+    },
+    "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/": {
+      "guid": "https://cyberscoop.com/?p=91740",
+      "fuente": "CyberScoop",
+      "titulo": "Cryptographers form review group in the midst of rumors over encryption discoveries",
+      "fecha_publicacion_iso": "2026-11-29T18:49:02+00:00",
+      "fecha_agregada_iso": "2026-11-29T23:08:56.588180+00:00",
+      "ruta_noticia": "/noticia/2026-11-29-cryptographers-form-review-group-in-the-midst-of-rumors-over-0afff1bd.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "fuente": "BleepingComputer",
+      "titulo": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "fecha_publicacion_iso": "2026-11-29T15:16:42+00:00",
+      "fecha_agregada_iso": "2026-11-29T23:08:56.588180+00:00",
+      "ruta_noticia": "/noticia/2026-11-29-new-balance-japan-suffers-breach-exposing-3-7-million-custom-00939d40.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "fuente": "BleepingComputer",
+      "titulo": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "fecha_publicacion_iso": "2026-11-29T14:20:29+00:00",
+      "fecha_agregada_iso": "2026-11-29T23:08:56.588180+00:00",
+      "ruta_noticia": "/noticia/2026-11-29-webz-io-launches-self-service-dark-web-apis-with-free-monthl-efd75649.html"
     }
   }
 }
