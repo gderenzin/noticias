@@ -36023,6 +36023,102 @@
       "fecha_publicacion_iso": "2026-11-29T14:20:29+00:00",
       "fecha_agregada_iso": "2026-11-29T23:08:56.588180+00:00",
       "ruta_noticia": "/noticia/2026-11-29-webz-io-launches-self-service-dark-web-apis-with-free-monthl-efd75649.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-informatica": {
+      "guid": "705647 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Inyección de entidades externas XML en Multidomain MDM de Informatica",
+      "fecha_publicacion_iso": "2026-11-30T09:14:50+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-inyeccion-de-entidades-externas-xml-en-multidomain-mdm-de-in-98565eb1.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa": {
+      "guid": "0ef4583e-bdd2-454e-9bec-59f6f39a65c3",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
+      "fecha_publicacion_iso": "2026-11-30T09:00:00+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-la-aepd-publica-una-nueva-guia-para-la-comunidad-educativa-c-db6f1895.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+      "fuente": "BleepingComputer",
+      "titulo": "easyDNS data breach exposes customer personal info, AWS keys",
+      "fecha_publicacion_iso": "2026-11-30T08:53:56+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-easydns-data-breach-exposes-customer-personal-info-aws-keys-5d885b0f.html"
+    },
+    "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html": {
+      "guid": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+      "fecha_publicacion_iso": "2026-11-30T08:51:11+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-android-malware-targets-182-banks-and-uses-ai-to-find-victim-53c93a98.html"
+    },
+    "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51109",
+      "fuente": "SecurityWeek",
+      "titulo": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+      "fecha_publicacion_iso": "2026-11-30T08:22:53+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-uks-biggest-spending-government-department-confirms-it-was-h-9413ce11.html"
+    },
+    "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/": {
+      "guid": "6b007bf086dbfc862f91bf79",
+      "fuente": "Wired - Security",
+      "titulo": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "fecha_publicacion_iso": "2026-11-30T08:00:00+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-an-actual-end-to-end-encrypted-ai-chatbot-has-arrivedsort-of-3ca87337.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/rene-christian-gehlen-city-of-zurich-cybersecurity/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392559",
+      "fuente": "Help Net Security",
+      "titulo": "Zurich’s CISO on Microsoft 365, rogue AI projects and 3 a.m. incidents",
+      "fecha_publicacion_iso": "2026-11-30T07:31:22+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-zurichs-ciso-on-microsoft-365-rogue-ai-projects-and-3-a-m-in-53118325.html"
+    },
+    "http://www.elladodelmal.com/2026/11/el-cybermonday-en-0xword-dura-toda-la.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-2493325851104763470",
+      "fuente": "El Lado del Mal",
+      "titulo": "El CyberMonday en 0xWord dura toda la semana. Cupón: CYBERMONDAY2026",
+      "fecha_publicacion_iso": "2026-11-30T07:01:00+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-el-cybermonday-en-0xword-dura-toda-la-semana-cupon-cybermond-900caf63.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/ciso-cybersecurity-strategy-opportunity/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392473",
+      "fuente": "Help Net Security",
+      "titulo": "Why the current security turmoil is CISOs’ best opportunity in years",
+      "fecha_publicacion_iso": "2026-11-30T06:00:43+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-why-the-current-security-turmoil-is-cisos-best-opportunity-i-308363ee.html"
+    },
+    "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html": {
+      "guid": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+      "fecha_publicacion_iso": "2026-11-30T05:46:07+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-critical-erlang-otp-tls-flaw-could-let-attackers-impersonate-3d5994da.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/soc-team-retention-video/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392349",
+      "fuente": "Help Net Security",
+      "titulo": "Building a SOC team that stays means giving analysts a career path",
+      "fecha_publicacion_iso": "2026-11-30T05:30:22+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-building-a-soc-team-that-stays-means-giving-analysts-a-caree-f2a82614.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/hottest-cybersecurity-open-source-tools-of-the-month-november-2026/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392470",
+      "fuente": "Help Net Security",
+      "titulo": "Hottest cybersecurity open-source tools of the month: November 2026",
+      "fecha_publicacion_iso": "2026-11-30T05:00:04+00:00",
+      "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-hottest-cybersecurity-open-source-tools-of-the-month-novembe-b6e39987.html"
     }
   }
 }
