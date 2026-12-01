@@ -36535,6 +36535,534 @@
       "fecha_publicacion_iso": "2026-11-30T08:15:00+00:00",
       "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
       "ruta_noticia": "/noticia/2026-11-30-desbordamiento-de-bufer-en-el-router-di-8100-de-d-link-0a0efcf6.html"
+    },
+    "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838": {
+      "guid": "https://www.theregister.com/a/5313838",
+      "fuente": "The Register - Security",
+      "titulo": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw",
+      "fecha_publicacion_iso": "2026-12-01T23:38:28+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-openai-s-latest-models-compromised-a-network-simulation-with-1b9a8a65.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "fecha_publicacion_iso": "2026-12-01T21:59:05+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-up-b685aab2.html"
+    },
+    "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks": {
+      "guid": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+      "fuente": "Dark Reading",
+      "titulo": "Canada Spots AI Threats to Government Networks",
+      "fecha_publicacion_iso": "2026-12-01T21:33:10+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-canada-spots-ai-threats-to-government-networks-0e2edf66.html"
+    },
+    "https://cyberscoop.com/cisa-guide-agentic-offensive-frameworks-ai-cyberattacks/": {
+      "guid": "https://cyberscoop.com/?p=91792",
+      "fuente": "CyberScoop",
+      "titulo": "AI hacking frameworks are speeding up cyberattacks in every corner of the world",
+      "fecha_publicacion_iso": "2026-12-01T21:13:17+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-ai-hacking-frameworks-are-speeding-up-cyberattacks-in-every-df8ba2cc.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+      "fuente": "Dark Reading",
+      "titulo": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "fecha_publicacion_iso": "2026-12-01T21:09:18+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-artexpot-looks-to-turn-tables-on-ai-pen-testing-tool-ef90db22.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "fuente": "BleepingComputer",
+      "titulo": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "fecha_publicacion_iso": "2026-12-01T20:35:25+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors-55646f42.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "fuente": "BleepingComputer",
+      "titulo": "UK probes suspected AI-powered cyberattack on pensions department",
+      "fecha_publicacion_iso": "2026-12-01T19:59:41+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-uk-probes-suspected-ai-powered-cyberattack-on-pensions-depar-4939d779.html"
+    },
+    "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app": {
+      "guid": "https://therecord.media/vkontakte-sneaks-back-onto-app-store-dog-owner-app",
+      "fuente": "The Record",
+      "titulo": "Russia’s VK sneaks back onto App Store disguised as an app for dog owners",
+      "fecha_publicacion_iso": "2026-12-01T19:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-russias-vk-sneaks-back-onto-app-store-disguised-as-an-app-fo-ae177087.html"
+    },
+    "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers": {
+      "guid": "https://therecord.media/securitalia-italy-security-company-fined-tracking-workers",
+      "fuente": "The Record",
+      "titulo": "Italian security firm fined for alleged secret tracking of workers’ geolocations",
+      "fecha_publicacion_iso": "2026-12-01T19:25:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-italian-security-firm-fined-for-alleged-secret-tracking-of-w-7fd544ad.html"
+    },
+    "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site": {
+      "guid": "https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site",
+      "fuente": "The Record",
+      "titulo": "Government systems in Illinois, Alabama taken down after cybersecurity incidents",
+      "fecha_publicacion_iso": "2026-12-01T18:39:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-government-systems-in-illinois-alabama-taken-down-after-cybe-b66418eb.html"
+    },
+    "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning": {
+      "guid": "https://therecord.media/tech-startup-founders-crypto-scam-fbi-warning",
+      "fuente": "The Record",
+      "titulo": "Tech startup founders get FBI warning about emerging crypto theft scam",
+      "fecha_publicacion_iso": "2026-12-01T18:09:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-tech-startup-founders-get-fbi-warning-about-emerging-crypto-888ac6df.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "fuente": "BleepingComputer",
+      "titulo": "Canada says AI-driven attack breached its export permit system",
+      "fecha_publicacion_iso": "2026-12-01T18:07:57+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-canada-says-ai-driven-attack-breached-its-export-permit-syst-5e84e990.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "fuente": "BleepingComputer",
+      "titulo": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "fecha_publicacion_iso": "2026-12-01T17:50:15+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-anthropic-cryptography-disclosure-draws-backlash-after-rsa-p-45b0dd98.html"
+    },
+    "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677": {
+      "guid": "https://www.theregister.com/a/5313677",
+      "fuente": "The Register - Security",
+      "titulo": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+      "fecha_publicacion_iso": "2026-12-01T17:23:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-canada-joins-uk-european-commission-fesses-up-to-being-pwned-79e5efff.html"
+    },
+    "https://cyberscoop.com/bipartisan-lawmakers-press-id-verification-companies-on-nexus-breach/": {
+      "guid": "https://cyberscoop.com/?p=91784",
+      "fuente": "CyberScoop",
+      "titulo": "Bipartisan lawmakers press ID verification companies on Nexus breach",
+      "fecha_publicacion_iso": "2026-12-01T16:58:35+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-bipartisan-lawmakers-press-id-verification-companies-on-nexu-4edbe985.html"
+    },
+    "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html": {
+      "guid": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+      "fecha_publicacion_iso": "2026-12-01T16:50:26+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-whatsapp-to-force-iphone-users-to-update-ios-as-website-base-72366b3f.html"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531": {
+      "guid": "https://www.theregister.com/a/5313531",
+      "fuente": "The Register - Security",
+      "titulo": "AWS presents a new way to rein in rogue agents",
+      "fecha_publicacion_iso": "2026-12-01T16:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-aws-presents-a-new-way-to-rein-in-rogue-agents-b3373dbf.html"
+    },
+    "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems": {
+      "guid": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+      "fuente": "Dark Reading",
+      "titulo": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+      "fecha_publicacion_iso": "2026-12-01T15:42:30+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-pro-iran-adversary-builds-attack-platform-to-target-us-water-b05bf7cf.html"
+    },
+    "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+      "fecha_publicacion_iso": "2026-12-01T15:40:23+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-docker-sandboxes-flaw-lets-malicious-ai-agent-kit-updates-st-7533c27b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "fuente": "BleepingComputer",
+      "titulo": "Why the Service Desk Must Rethink Identity Verification",
+      "fecha_publicacion_iso": "2026-12-01T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-why-the-service-desk-must-rethink-identity-verification-ffb1310a.html"
+    },
+    "https://cyberscoop.com/fbi-countershift-cyber-campaign-artex-ai/": {
+      "guid": "https://cyberscoop.com/?p=91780",
+      "fuente": "CyberScoop",
+      "titulo": "FBI’s Countershift cyber campaign focuses on thwarting attackers’ use of AI tools",
+      "fecha_publicacion_iso": "2026-12-01T14:53:36+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-fbis-countershift-cyber-campaign-focuses-on-thwarting-attack-c4a071a7.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/huntress-managed-espm-discovers-remote-access-tools-across-windows-endpoints/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392823",
+      "fuente": "Help Net Security",
+      "titulo": "Huntress Managed ESPM discovers remote access tools across Windows endpoints",
+      "fecha_publicacion_iso": "2026-12-01T14:32:49+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-huntress-managed-espm-discovers-remote-access-tools-across-w-3bcfe288.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+      "fuente": "BleepingComputer",
+      "titulo": "Japan's largest power company JERA hacked, operations unaffected",
+      "fecha_publicacion_iso": "2026-12-01T14:18:36+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-japan-s-largest-power-company-jera-hacked-operations-unaffec-61209818.html"
+    },
+    "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625": {
+      "guid": "https://www.theregister.com/a/5313625",
+      "fuente": "The Register - Security",
+      "titulo": "Raspberry Pi moves to daily OS images in the name of security",
+      "fecha_publicacion_iso": "2026-12-01T14:02:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-raspberry-pi-moves-to-daily-os-images-in-the-name-of-securit-dfc6b41c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/the-com-sextortion-recruiter-jailed-uk/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392773",
+      "fuente": "Help Net Security",
+      "titulo": "The Com recruiter who helped train others to terrorize young girls jailed for 14 and a half years",
+      "fecha_publicacion_iso": "2026-12-01T13:53:58+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-the-com-recruiter-who-helped-train-others-to-terrorize-young-a8b43473.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/defend-against-agentic-offensive-frameworks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392798",
+      "fuente": "Help Net Security",
+      "titulo": "ARTEX, Cairn and friends: How to defend against agentic offensive frameworks",
+      "fecha_publicacion_iso": "2026-12-01T13:51:20+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-artex-cairn-and-friends-how-to-defend-against-agentic-offens-bc50902c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/traefik-distributed-intelligent-inference/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392795",
+      "fuente": "Help Net Security",
+      "titulo": "Traefik Labs adds policy-aware failover and audit trails to AI inference grids",
+      "fecha_publicacion_iso": "2026-12-01T13:43:57+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-traefik-labs-adds-policy-aware-failover-and-audit-trails-to-4a54a59f.html"
+    },
+    "https://www.securityweek.com/easydns-data-breach-impacts-customer-information/": {
+      "guid": "https://www.securityweek.com/?p=51136",
+      "fuente": "SecurityWeek",
+      "titulo": "easyDNS Data Breach Impacts Customer Information",
+      "fecha_publicacion_iso": "2026-12-01T13:37:38+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-easydns-data-breach-impacts-customer-information-26752a98.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/salesforce-missionforce-foundry/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392788",
+      "fuente": "Help Net Security",
+      "titulo": "Salesforce lets agencies train AI models within their own security boundaries",
+      "fecha_publicacion_iso": "2026-12-01T13:36:50+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-salesforce-lets-agencies-train-ai-models-within-their-own-se-cab1d3f4.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/cobalt-continuous-pentest/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392781",
+      "fuente": "Help Net Security",
+      "titulo": "Cobalt pairs AI scanning with expert validation between scheduled pentests",
+      "fecha_publicacion_iso": "2026-12-01T13:29:12+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-cobalt-pairs-ai-scanning-with-expert-validation-between-sche-486ba312.html"
+    },
+    "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51134",
+      "fuente": "SecurityWeek",
+      "titulo": "Typo3 CMS Vulnerability Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-12-01T13:27:50+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-typo3-cms-vulnerability-exploited-in-attacks-8113a7be.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/spectro-cloud-paletteai-agent-launchpad/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392770",
+      "fuente": "Help Net Security",
+      "titulo": "Spectro Cloud previews PaletteAI Agent Launchpad for air-gapped AI deployments",
+      "fecha_publicacion_iso": "2026-12-01T13:20:03+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-spectro-cloud-previews-paletteai-agent-launchpad-for-air-gap-66345cf2.html"
+    },
+    "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/": {
+      "guid": "https://www.securityweek.com/?p=51132",
+      "fuente": "SecurityWeek",
+      "titulo": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
+      "fecha_publicacion_iso": "2026-12-01T13:17:08+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-eb16e172.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+      "fecha_publicacion_iso": "2026-12-01T12:36:27+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-flood-hugging-face-and-github-with-5-000-fake-game-c-31d74a7d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392748",
+      "fuente": "Help Net Security",
+      "titulo": "Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+      "fecha_publicacion_iso": "2026-12-01T12:31:11+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-grab-dm-shoppers-personal-data-through-bazaarvoice-b-84253d84.html"
+    },
+    "http://blog.segu-info.com.ar/2026/11/mas-de-la-mitad-de-los-sitios-wordpress.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-900027728215736603",
+      "fuente": "Segu-Info",
+      "titulo": "Más de la mitad de los sitios WordPress utilizan versiones de PHP que quedarán sin soporte oficial en enero de 2027",
+      "fecha_publicacion_iso": "2026-12-01T12:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-mas-de-la-mitad-de-los-sitios-wordpress-utilizan-versiones-d-2194adde.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "fecha_publicacion_iso": "2026-12-01T11:56:28+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-microsoft-rolls-out-entra-id-mfa-checks-to-block-automated-f-bb161343.html"
+    },
+    "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html": {
+      "guid": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+      "fuente": "The Hacker News",
+      "titulo": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+      "fecha_publicacion_iso": "2026-12-01T11:33:30+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-3-winning-moves-to-grow-mssp-profits-and-keep-soc-costs-unde-ed5681c5.html"
+    },
+    "http://www.elladodelmal.com/2026/12/harvest-pqc-today-decrypt-in-galactic.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-6506663568044957688",
+      "fuente": "El Lado del Mal",
+      "titulo": "Harvest PQC Today, Decrypt in Galactic Quantum Computers Tomorrow",
+      "fecha_publicacion_iso": "2026-12-01T11:31:55+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-harvest-pqc-today-decrypt-in-galactic-quantum-computers-tomo-b256f96d.html"
+    },
+    "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/": {
+      "guid": "https://www.securityweek.com/?p=51130",
+      "fuente": "SecurityWeek",
+      "titulo": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+      "fecha_publicacion_iso": "2026-12-01T11:22:16+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-react2keys-campaign-steals-50-000-credentials-via-react2shel-29a693f7.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/boomi-autopilot/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392738",
+      "fuente": "Help Net Security",
+      "titulo": "Boomi Autopilot gives AI agents a live map of enterprise data flows",
+      "fecha_publicacion_iso": "2026-12-01T11:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-boomi-autopilot-gives-ai-agents-a-live-map-of-enterprise-dat-d195376c.html"
+    },
+    "https://www.securityweek.com/canadian-government-detects-suspected-ai-assisted-cyberattack-warns-some-services-may-go-offline/": {
+      "guid": "https://www.securityweek.com/?p=51128",
+      "fuente": "SecurityWeek",
+      "titulo": "Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+      "fecha_publicacion_iso": "2026-12-01T11:11:46+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-canadian-government-detects-suspected-ai-assisted-cyberattac-6c6175be.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/01/github-ai-code-review-agents/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392712",
+      "fuente": "Help Net Security",
+      "titulo": "GitHub Copilot brings multiple AI reviewers to the same code change",
+      "fecha_publicacion_iso": "2026-12-01T11:03:12+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-github-copilot-brings-multiple-ai-reviewers-to-the-same-code-3946ea01.html"
+    },
+    "https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605": {
+      "guid": "https://www.theregister.com/a/5313605",
+      "fuente": "The Register - Security",
+      "titulo": "UK ministers blame AI-assisted hackers for benefits system meltdown",
+      "fecha_publicacion_iso": "2026-12-01T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-uk-ministers-blame-ai-assisted-hackers-for-benefits-system-m-8806bdd0.html"
+    },
+    "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/": {
+      "guid": "https://www.securityweek.com/?p=51126",
+      "fuente": "SecurityWeek",
+      "titulo": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
+      "fecha_publicacion_iso": "2026-12-01T10:59:57+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-critical-wordpress-wp-rocket-vulnerability-exploited-days-af-8704d102.html"
+    },
+    "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html": {
+      "guid": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "fuente": "The Hacker News",
+      "titulo": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "fecha_publicacion_iso": "2026-12-01T10:23:27+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-artex-ai-hacking-tool-used-by-cybercriminals-can-be-hacked-b-2f2c25cf.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-productos-de-hpe": {
+      "guid": "707319 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Desbordamiento de búfer en productos de HPE",
+      "fecha_publicacion_iso": "2026-12-01T09:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-desbordamiento-de-bufer-en-productos-de-hpe-8393b18d.html"
+    },
+    "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html": {
+      "guid": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "fuente": "The Hacker News",
+      "titulo": "Desbordamiento de búfer en productos de HPE",
+      "fecha_publicacion_iso": "2026-12-01T09:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-desbordamiento-de-bufer-en-productos-de-hpe-8393b18d.html"
+    },
+    "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html": {
+      "guid": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+      "fecha_publicacion_iso": "2026-12-01T09:37:01+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-new-protopterus-windows-spyware-found-targeting-families-of-73a48b45.html"
+    },
+    "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/": {
+      "guid": "https://www.securityweek.com/?p=51124",
+      "fuente": "SecurityWeek",
+      "titulo": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+      "fecha_publicacion_iso": "2026-12-01T09:01:01+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exfiltrate-data-from-japanese-power-giant-jera-1df06880.html"
+    },
+    "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/": {
+      "guid": "https://cyberscoop.com/?p=91767",
+      "fuente": "CyberScoop",
+      "titulo": "Apparent Azerbaijan government-linked hackers target political prisoners’ spouses, think tank with malware",
+      "fecha_publicacion_iso": "2026-12-01T09:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-apparent-azerbaijan-government-linked-hackers-target-politic-1ed1fff2.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-phpminiadmin-de-osalabs": {
+      "guid": "707276 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Omisión de autenticación en phpMiniAdmin de Osalabs",
+      "fecha_publicacion_iso": "2026-12-01T08:26:47+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-omision-de-autenticacion-en-phpminiadmin-de-osalabs-81ce3d89.html"
+    },
+    "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html": {
+      "guid": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+      "fuente": "The Hacker News",
+      "titulo": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+      "fecha_publicacion_iso": "2026-12-01T07:38:25+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-usb2shell-linux-kernel-flaw-lets-malicious-usb-devices-gain-a9d6daf8.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-porn/",
+      "fuente": "BleepingComputer",
+      "titulo": "Xerox replacing UK printer QR labels after old domain serves porn",
+      "fecha_publicacion_iso": "2026-12-01T07:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-xerox-replacing-uk-printer-qr-labels-after-old-domain-serves-f39a9aa8.html"
+    },
+    "https://www.securityweek.com/anthropic-delays-the-training-of-its-latest-ai-model-over-safety-concerns/": {
+      "guid": "https://www.securityweek.com/?p=51122",
+      "fuente": "SecurityWeek",
+      "titulo": "Anthropic Delays the Training of Its Latest AI Model Over Safety Concerns",
+      "fecha_publicacion_iso": "2026-12-01T06:56:20+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-anthropic-delays-the-training-of-its-latest-ai-model-over-sa-788cf6f1.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "fecha_publicacion_iso": "2026-12-01T06:26:48+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-breach-canada-s-military-export-permit-system-in-sus-2319b562.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-01T06:20:22+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-target-critical-wp-rocket-flaw-allowing-unauthentica-ce6b0e4d.html"
+    },
+    "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html": {
+      "guid": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "fecha_publicacion_iso": "2026-12-01T05:27:31+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-google-to-let-users-stop-ai-training-on-their-data-without-l-8efba2c1.html"
+    },
+    "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/": {
+      "guid": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "fuente": "BleepingComputer",
+      "titulo": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+      "fecha_publicacion_iso": "2026-12-01T05:27:31+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-google-to-let-users-stop-ai-training-on-their-data-without-l-8efba2c1.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "fecha_publicacion_iso": "2026-12-01T05:10:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-a514f13b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "fecha_publicacion_iso": "2026-12-01T05:10:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-a514f13b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "fecha_publicacion_iso": "2026-12-01T05:10:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-a514f13b.html"
+    },
+    "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs": {
+      "guid": "https://therecord.media/cisa-says-numerous-attacks-on-govs-artex-cairn-aofs",
+      "fuente": "The Record",
+      "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "fecha_publicacion_iso": "2026-12-01T05:10:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-a514f13b.html"
+    },
+    "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752": {
+      "guid": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+      "fuente": "The Register - Security",
+      "titulo": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+      "fecha_publicacion_iso": "2026-12-01T05:10:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-hackers-exploit-rejetto-hfs-to-target-check-point-servers-as-a514f13b.html"
+    },
+    "https://www.theregister.com/security/2026/12/01/phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-chaos/5313561": {
+      "guid": "https://www.theregister.com/a/5313561",
+      "fuente": "The Register - Security",
+      "titulo": "Phew! AI hasn’t broken encryption and thrown the world into chaos",
+      "fecha_publicacion_iso": "2026-12-01T04:19:46+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-phew-ai-hasnt-broken-encryption-and-thrown-the-world-into-ch-39b77811.html"
+    },
+    "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents": {
+      "guid": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+      "fuente": "Dark Reading",
+      "titulo": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+      "fecha_publicacion_iso": "2026-11-30T23:02:20+00:00",
+      "fecha_agregada_iso": "2026-12-01T23:55:40.964849+00:00",
+      "ruta_noticia": "/noticia/2026-12-01-proofpoint-s-varonis-bet-hinges-on-taming-ai-agents-baac7fb1.html"
     }
   }
 }
