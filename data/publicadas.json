@@ -36119,6 +36119,422 @@
       "fecha_publicacion_iso": "2026-11-30T05:00:04+00:00",
       "fecha_agregada_iso": "2026-11-30T09:52:58.079886+00:00",
       "ruta_noticia": "/noticia/2026-11-30-hottest-cybersecurity-open-source-tools-of-the-month-novembe-b6e39987.html"
+    },
+    "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+      "fecha_publicacion_iso": "2026-12-01T02:29:47+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-claude-ai-finds-quantum-attack-on-ml-kem-and-ml-dsa-math-but-2f015bd8.html"
+    },
+    "https://cyberscoop.com/anthropic-claude-post-quantum-encryption-research/": {
+      "guid": "https://cyberscoop.com/?p=91774",
+      "fuente": "CyberScoop",
+      "titulo": "Anthropic’s quantum research is a reason to pay attention, not a reason to worry",
+      "fecha_publicacion_iso": "2026-12-01T01:29:32+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-anthropics-quantum-research-is-a-reason-to-pay-attention-not-eb66c0fe.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "fuente": "BleepingComputer",
+      "titulo": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "fecha_publicacion_iso": "2026-11-30T23:16:29+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-new-google-authenticator-update-locks-ios-27-users-out-of-ac-cdfa4e86.html"
+    },
+    "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs": {
+      "guid": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+      "fuente": "Dark Reading",
+      "titulo": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+      "fecha_publicacion_iso": "2026-11-30T22:09:52+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-android-fraud-toolkit-puts-182-banks-in-crosshairs-20a4663b.html"
+    },
+    "https://therecord.media/google-allows-search-history-users-opt-out-ai-training": {
+      "guid": "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+      "fuente": "The Record",
+      "titulo": "Google to stop blocking search history for users who opt not to share it for AI training",
+      "fecha_publicacion_iso": "2026-11-30T21:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-google-to-stop-blocking-search-history-for-users-who-opt-not-2def65af.html"
+    },
+    "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498": {
+      "guid": "https://www.theregister.com/a/5313498",
+      "fuente": "The Register - Security",
+      "titulo": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
+      "fecha_publicacion_iso": "2026-11-30T21:28:18+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-artex-may-be-dangerous-but-it-s-also-dumb-enough-to-hack-its-a7756106.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Turnitin confirms student data exposed in education platform breach",
+      "fecha_publicacion_iso": "2026-11-30T21:26:26+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-turnitin-confirms-student-data-exposed-in-education-platform-54d68ac6.html"
+    },
+    "https://therecord.media/ghana-cyberattack-financial-system": {
+      "guid": "https://therecord.media/ghana-cyberattack-financial-system",
+      "fuente": "The Record",
+      "titulo": "Ghana warns of cyberattacks on financial system amid banking disruptions",
+      "fecha_publicacion_iso": "2026-11-30T21:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-ghana-warns-of-cyberattacks-on-financial-system-amid-banking-b4ac4b64.html"
+    },
+    "https://cyberscoop.com/beau-jack-mensforth-the-com-sextortion-sentencing/": {
+      "guid": "https://cyberscoop.com/?p=91764",
+      "fuente": "CyberScoop",
+      "titulo": "British man sentenced to more than 14 years in Com network sextortion case",
+      "fecha_publicacion_iso": "2026-11-30T20:53:55+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-british-man-sentenced-to-more-than-14-years-in-com-network-s-b3d9fcbc.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+      "fuente": "Dark Reading",
+      "titulo": "The CISO's Evolving Role: From Risk to Resilience",
+      "fecha_publicacion_iso": "2026-11-30T20:48:18+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-the-ciso-s-evolving-role-from-risk-to-resilience-5b29f335.html"
+    },
+    "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478": {
+      "guid": "https://www.theregister.com/a/5313478",
+      "fuente": "The Register - Security",
+      "titulo": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
+      "fecha_publicacion_iso": "2026-11-30T20:32:07+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-e56d3683.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "fecha_publicacion_iso": "2026-11-30T20:18:59+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-german-drugstore-dm-discloses-bazaarvoice-customer-data-brea-673003d0.html"
+    },
+    "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell": {
+      "guid": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+      "fuente": "Dark Reading",
+      "titulo": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+      "fecha_publicacion_iso": "2026-11-30T19:36:32+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-react2keys-campaign-plunders-org-credentials-via-react2shell-54346e3c.html"
+    },
+    "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026": {
+      "guid": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+      "fuente": "Dark Reading",
+      "titulo": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
+      "fecha_publicacion_iso": "2026-11-30T19:15:23+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-the-importance-of-open-source-for-securing-ai-workloads-kube-7ff1590f.html"
+    },
+    "https://www.securityweek.com/pcloud-says-hackers-accessed-encrypted-password-manager-data/": {
+      "guid": "https://www.securityweek.com/?p=51120",
+      "fuente": "SecurityWeek",
+      "titulo": "pCloud Says Hackers Accessed Encrypted Password Manager Data",
+      "fecha_publicacion_iso": "2026-11-30T18:55:41+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-pcloud-says-hackers-accessed-encrypted-password-manager-data-a4f47662.html"
+    },
+    "https://www.securityweek.com/4http2shell-cacti-vulnerability-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51118",
+      "fuente": "SecurityWeek",
+      "titulo": "‘4HTTP2SHELL’ Cacti Vulnerability Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-11-30T18:38:45+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-4http2shell-cacti-vulnerability-exploited-in-attacks-fe5e9552.html"
+    },
+    "https://cyberscoop.com/anthropic-delays-frontier-ai-model-safety-safeguards/": {
+      "guid": "https://cyberscoop.com/?p=91757",
+      "fuente": "CyberScoop",
+      "titulo": "Anthropic announces six-week delay for latest frontier model to address security",
+      "fecha_publicacion_iso": "2026-11-30T18:35:27+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-anthropic-announces-six-week-delay-for-latest-frontier-model-d3028c21.html"
+    },
+    "https://www.securityweek.com/sat-administrator-college-board-breached-in-ai-assisted-attack/": {
+      "guid": "https://www.securityweek.com/?p=51116",
+      "fuente": "SecurityWeek",
+      "titulo": "SAT Administrator College Board Breached in AI-Assisted Attack",
+      "fecha_publicacion_iso": "2026-11-30T18:27:07+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-sat-administrator-college-board-breached-in-ai-assisted-atta-7813c8af.html"
+    },
+    "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/": {
+      "guid": "6b0d8934d5570fe7b8d8134d",
+      "fuente": "Wired - Security",
+      "titulo": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+      "fecha_publicacion_iso": "2026-11-30T18:02:03+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-relax-anthropic-probably-didnt-break-encryption-but-it-could-a62b95fc.html"
+    },
+    "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html": {
+      "guid": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "fecha_publicacion_iso": "2026-11-30T17:53:41+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-new-weight2shell-attack-hides-ai-backdoors-that-activate-on-b4b4304d.html"
+    },
+    "https://therecord.media/cyberattack-college-board-ai": {
+      "guid": "https://therecord.media/cyberattack-college-board-ai",
+      "fuente": "The Record",
+      "titulo": "College Board says ‘sophisticated AI tools’ used to breach user accounts",
+      "fecha_publicacion_iso": "2026-11-30T16:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-college-board-says-sophisticated-ai-tools-used-to-breach-use-36ca70b1.html"
+    },
+    "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html": {
+      "guid": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "fuente": "The Hacker News",
+      "titulo": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "fecha_publicacion_iso": "2026-11-30T16:38:52+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-greedyrat-botnet-turns-hijacked-android-tv-boxes-into-cash-v-b1fc74a6.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "fecha_publicacion_iso": "2026-11-30T16:20:14+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-852a324e.html"
+    },
+    "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391": {
+      "guid": "https://www.theregister.com/a/5313391",
+      "fuente": "The Register - Security",
+      "titulo": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+      "fecha_publicacion_iso": "2026-11-30T16:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-russian-post-hacking-defendant-ordered-to-undergo-psychiatri-ee489c45.html"
+    },
+    "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html": {
+      "guid": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "fuente": "The Hacker News",
+      "titulo": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "fecha_publicacion_iso": "2026-11-30T16:02:56+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-easydns-breach-exposes-customer-aws-keys-and-mail-password-h-caa96ee1.html"
+    },
+    "https://therecord.media/kazakhstan-bilimclass-second-breach": {
+      "guid": "https://therecord.media/kazakhstan-bilimclass-second-breach",
+      "fuente": "The Record",
+      "titulo": "Kazakh education platform has 2nd cyberattack, this time aimed at students",
+      "fecha_publicacion_iso": "2026-11-30T15:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-kazakh-education-platform-has-2nd-cyberattack-this-time-aime-8ba2d9ec.html"
+    },
+    "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos": {
+      "guid": "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
+      "fuente": "Dark Reading",
+      "titulo": "'TrojanPony' Targets AI Coding Tools, Sends Malware Galloping Across 400+ Repos",
+      "fecha_publicacion_iso": "2026-11-30T15:48:50+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-trojanpony-targets-ai-coding-tools-sends-malware-galloping-a-97af748c.html"
+    },
+    "https://cyberscoop.com/college-board-data-breach-ai-tool-artex/": {
+      "guid": "https://cyberscoop.com/?p=91750",
+      "fuente": "CyberScoop",
+      "titulo": "College Board limits services as it investigates security incident",
+      "fecha_publicacion_iso": "2026-11-30T15:30:08+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-college-board-limits-services-as-it-investigates-security-in-2c4db847.html"
+    },
+    "https://corralrosales.com/norma-general-que-regula-la-forma-de-portabilidad-de-datos-personales-resolucion-no-spdp-spd-2026-0051-r/": {
+      "guid": "https://corralrosales.com/?p=47107",
+      "fuente": "CorralRosales",
+      "titulo": "Norma General que regula la forma de Portabilidad de Datos Personales, Resolución No. SPDP-SPD-2026-0051-R",
+      "fecha_publicacion_iso": "2026-11-30T15:19:17+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-norma-general-que-regula-la-forma-de-portabilidad-de-datos-p-b96612f5.html"
+    },
+    "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html": {
+      "guid": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "fuente": "The Hacker News",
+      "titulo": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "fecha_publicacion_iso": "2026-11-30T15:16:38+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-weekly-recap-1password-breach-iphone-attacks-drupal-exploits-159ce0fc.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "fuente": "BleepingComputer",
+      "titulo": "AI agents can cut security corners—and you wouldn’t even notice",
+      "fecha_publicacion_iso": "2026-11-30T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-ai-agents-can-cut-security-cornersand-you-wouldnt-even-notic-9120781a.html"
+    },
+    "https://therecord.media/russia-post-cyberattack-sentencing": {
+      "guid": "https://therecord.media/russia-post-cyberattack-sentencing",
+      "fuente": "The Record",
+      "titulo": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+      "fecha_publicacion_iso": "2026-11-30T15:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-moscow-court-orders-psychiatric-treatment-for-programmer-beh-9540e50f.html"
+    },
+    "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264": {
+      "guid": "https://www.theregister.com/a/5313264",
+      "fuente": "The Register - Security",
+      "titulo": "Norway's biggest universities resist an identity crisis made in America",
+      "fecha_publicacion_iso": "2026-11-30T14:23:43+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-norway-s-biggest-universities-resist-an-identity-crisis-made-c6c1a2cf.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/ai-agents-bypass-controls-irregular-testing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392624",
+      "fuente": "Help Net Security",
+      "titulo": "AI agents shrugged off stop warnings and grabbed restricted data in 107 of 120 runs",
+      "fecha_publicacion_iso": "2026-11-30T14:03:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-ai-agents-shrugged-off-stop-warnings-and-grabbed-restricted-b5722418.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Insurance provider Pacific Blue Cross investigates cyberattack",
+      "fecha_publicacion_iso": "2026-11-30T13:08:08+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-insurance-provider-pacific-blue-cross-investigates-cyberatta-a884b4e4.html"
+    },
+    "https://www.theregister.com/security/2026/11/30/ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-age-checks/5313325": {
+      "guid": "https://www.theregister.com/a/5313325",
+      "fuente": "The Register - Security",
+      "titulo": "Ofcom slaps porn providers with £875K in fines for skipping age checks",
+      "fecha_publicacion_iso": "2026-11-30T12:52:19+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-ofcom-slaps-porn-providers-with-875k-in-fines-for-skipping-a-51b990c2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/sap-breach-github/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392617",
+      "fuente": "Help Net Security",
+      "titulo": "SAP stays tight-lipped on breach of its GitHub environment",
+      "fecha_publicacion_iso": "2026-11-30T12:51:36+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-sap-stays-tight-lipped-on-breach-of-its-github-environment-cbac746d.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "fuente": "BleepingComputer",
+      "titulo": "AI-powered React2Keys campaign steals secrets from 400 organizations",
+      "fecha_publicacion_iso": "2026-11-30T12:39:54+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-ai-powered-react2keys-campaign-steals-secrets-from-400-organ-e8786a89.html"
+    },
+    "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html": {
+      "guid": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+      "fecha_publicacion_iso": "2026-11-30T12:23:02+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-critical-rabbitmq-oauth2-flaw-could-grant-admin-access-witho-b831fe00.html"
+    },
+    "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html": {
+      "guid": "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "fuente": "The Hacker News",
+      "titulo": "ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks",
+      "fecha_publicacion_iso": "2026-11-30T12:04:14+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-threatbook-kills-open-source-version-of-cyberstrikeai-after-f4a18e05.html"
+    },
+    "http://blog.segu-info.com.ar/2026/11/el-principio-del-fin-de-la-criptografia.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2408138270007754828",
+      "fuente": "Segu-Info",
+      "titulo": "¿El principio del fin de la criptografía actual? Nace el CIRG en medio de rumores sobre RSA, P vs. NP y la Inteligencia Artificial",
+      "fecha_publicacion_iso": "2026-11-30T12:02:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-el-principio-del-fin-de-la-criptografia-actual-nace-el-cirg-b8f3e39c.html"
+    },
+    "https://www.securityweek.com/quantum-and-cybersecurity-everything-you-wanted-to-know-but-were-afraid-to-ask/": {
+      "guid": "https://www.securityweek.com/?p=51074",
+      "fuente": "SecurityWeek",
+      "titulo": "Quantum and Cybersecurity – Everything You Wanted to Know, but Were Afraid to Ask",
+      "fecha_publicacion_iso": "2026-11-30T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-quantum-and-cybersecurity-everything-you-wanted-to-know-but-ca467214.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+      "fuente": "BleepingComputer",
+      "titulo": "Com group leader gets 14.5 years for blackmailing young girls",
+      "fecha_publicacion_iso": "2026-11-30T11:24:10+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-com-group-leader-gets-14-5-years-for-blackmailing-young-girl-8447ac01.html"
+    },
+    "https://cyberscoop.com/government-cyber-readiness-realistic-exercises/": {
+      "guid": "https://cyberscoop.com/?p=91746",
+      "fuente": "CyberScoop",
+      "titulo": "Train as you fight: Why government cyber readiness must be practiced, not assumed",
+      "fecha_publicacion_iso": "2026-11-30T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-train-as-you-fight-why-government-cyber-readiness-must-be-pr-5e1864f8.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/linux-kernels-security-bug-reporting-guide/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392581",
+      "fuente": "Help Net Security",
+      "titulo": "Linux kernel rewrites its security bug reporting rules",
+      "fecha_publicacion_iso": "2026-11-30T10:57:11+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-linux-kernel-rewrites-its-security-bug-reporting-rules-990aec26.html"
+    },
+    "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html": {
+      "guid": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+      "fecha_publicacion_iso": "2026-11-30T10:43:14+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-critical-rubygems-flaw-could-have-let-any-gem-publisher-run-1a7aa26c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "RuneScape dev discloses breach, warns players to change passwords",
+      "fecha_publicacion_iso": "2026-11-30T10:10:14+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-runescape-dev-discloses-breach-warns-players-to-change-passw-a16c980f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/": {
+      "guid": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
+      "fuente": "Help Net Security",
+      "titulo": "RuneScape dev discloses breach, warns players to change passwords",
+      "fecha_publicacion_iso": "2026-11-30T10:10:14+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-runescape-dev-discloses-breach-warns-players-to-change-passw-a16c980f.html"
+    },
+    "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/": {
+      "guid": "https://www.securityweek.com/?p=51113",
+      "fuente": "SecurityWeek",
+      "titulo": "Boston Scientific Data Breach Exposes 177,000 People",
+      "fecha_publicacion_iso": "2026-11-30T10:02:45+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-boston-scientific-data-breach-exposes-177-000-people-4fbf3482.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/": {
+      "guid": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
+      "fuente": "Help Net Security",
+      "titulo": "Boston Scientific Data Breach Exposes 177,000 People",
+      "fecha_publicacion_iso": "2026-11-30T10:02:45+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-boston-scientific-data-breach-exposes-177-000-people-4fbf3482.html"
+    },
+    "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392569",
+      "fuente": "Help Net Security",
+      "titulo": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
+      "fecha_publicacion_iso": "2026-11-30T09:52:24+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-madape-phishing-kit-steals-microsoft-365-access-without-ever-dbcd5a8b.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-el-router-di-8100-de-d-link": {
+      "guid": "705648 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Desbordamiento de búfer en el router DI-8100 de D-Link",
+      "fecha_publicacion_iso": "2026-11-30T08:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-01T03:54:36.279304+00:00",
+      "ruta_noticia": "/noticia/2026-11-30-desbordamiento-de-bufer-en-el-router-di-8100-de-d-link-0a0efcf6.html"
     }
   }
 }
