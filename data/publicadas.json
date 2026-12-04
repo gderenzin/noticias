@@ -38151,6 +38151,326 @@
       "fecha_publicacion_iso": "2026-12-02T22:52:24+00:00",
       "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
       "ruta_noticia": "/noticia/2026-12-03-la-nsa-insta-a-adoptar-de-inmediato-una-seguridad-resistente-d16449d2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393248",
+      "fuente": "Help Net Security",
+      "titulo": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+      "fecha_publicacion_iso": "2026-12-04T13:22:43+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-meta-risks-hefty-eu-fine-over-millions-of-scam-ads-on-facebo-d5800779.html"
+    },
+    "https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/": {
+      "guid": "https://www.securityweek.com/?p=51216",
+      "fuente": "SecurityWeek",
+      "titulo": "Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday",
+      "fecha_publicacion_iso": "2026-12-04T13:18:36+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-industry-reactions-to-ai-driven-encryption-warnings-feedback-3d04164c.html"
+    },
+    "https://therecord.media/china-hackers-russia-belarus": {
+      "guid": "https://therecord.media/china-hackers-russia-belarus",
+      "fuente": "The Record",
+      "titulo": "Chinese-speaking hackers spied on dozens of organizations in Russia and Belarus",
+      "fecha_publicacion_iso": "2026-12-04T13:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-chinese-speaking-hackers-spied-on-dozens-of-organizations-in-22ee6d5c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+      "fuente": "BleepingComputer",
+      "titulo": "OpenEMR healthcare software bugs exploited for credential theft",
+      "fecha_publicacion_iso": "2026-12-04T13:05:24+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-openemr-healthcare-software-bugs-exploited-for-credential-th-a2bf04cb.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393224",
+      "fuente": "Help Net Security",
+      "titulo": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+      "fecha_publicacion_iso": "2026-12-04T12:41:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-hackers-plant-rogue-devices-in-microsoft-entra-id-across-305-25447162.html"
+    },
+    "https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622": {
+      "guid": "https://www.theregister.com/a/5314622",
+      "fuente": "The Register - Security",
+      "titulo": "Eurocops crack cash-cleaning platform used by Conti, Trickbot, arrest 4",
+      "fecha_publicacion_iso": "2026-12-04T12:29:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-d8ca24b0.html"
+    },
+    "http://www.elladodelmal.com/2026/12/serie-b-y-c-por-un-tubi.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5446988202094221077",
+      "fuente": "El Lado del Mal",
+      "titulo": "Serie B y C por un Tubi",
+      "fecha_publicacion_iso": "2026-12-04T12:18:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-serie-b-y-c-por-un-tubi-71cde9b0.html"
+    },
+    "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html": {
+      "guid": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+      "fuente": "The Hacker News",
+      "titulo": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+      "fecha_publicacion_iso": "2026-12-04T12:02:04+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-github-commit-history-exposes-80-409-espionage-commands-from-ee7a7269.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/preparacion-para-la-transicion-la.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5596811035265122296",
+      "fuente": "Segu-Info",
+      "titulo": "Preparación para la transición a la criptografía poscuántica (1 de...)",
+      "fecha_publicacion_iso": "2026-12-04T11:59:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-preparacion-para-la-transicion-a-la-criptografia-poscuantica-ccdae95e.html"
+    },
+    "https://www.securityweek.com/doordash-user-information-compromised-in-ai-assisted-attack/": {
+      "guid": "https://www.securityweek.com/?p=51211",
+      "fuente": "SecurityWeek",
+      "titulo": "DoorDash User Information Compromised in AI-Assisted Attack",
+      "fecha_publicacion_iso": "2026-12-04T11:50:11+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-doordash-user-information-compromised-in-ai-assisted-attack-ccbeed83.html"
+    },
+    "https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326": {
+      "guid": "https://www.theregister.com/a/5314326",
+      "fuente": "The Register - Security",
+      "titulo": "Project Gutenberg stuck offline after vandal turns book pages into smut link farm",
+      "fecha_publicacion_iso": "2026-12-04T11:44:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-project-gutenberg-stuck-offline-after-vandal-turns-book-page-ed059d09.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/google-chrome-ca-trust-changes/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393209",
+      "fuente": "Help Net Security",
+      "titulo": "Chrome’s March 2027 certificate change puts some website operators on a deadline",
+      "fecha_publicacion_iso": "2026-12-04T11:43:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-chromes-march-2027-certificate-change-puts-some-website-oper-12571e16.html"
+    },
+    "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html": {
+      "guid": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "fuente": "The Hacker News",
+      "titulo": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "fecha_publicacion_iso": "2026-12-04T11:36:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-alibaba-cloud-got-caught-prompt-injecting-ai-agents-with-req-6b07480e.html"
+    },
+    "https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/": {
+      "guid": "https://www.securityweek.com/?p=51209",
+      "fuente": "SecurityWeek",
+      "titulo": "Acquia Data Breach Puts Customer Credentials at Risk",
+      "fecha_publicacion_iso": "2026-12-04T11:34:01+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-acquia-data-breach-puts-customer-credentials-at-risk-82a2c6db.html"
+    },
+    "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html": {
+      "guid": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+      "fuente": "The Hacker News",
+      "titulo": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
+      "fecha_publicacion_iso": "2026-12-04T11:01:47+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-artex-was-taken-down-but-7-596-new-consoles-showed-up-anyway-2bfe74fb.html"
+    },
+    "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/": {
+      "guid": "https://www.securityweek.com/?p=51207",
+      "fuente": "SecurityWeek",
+      "titulo": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+      "fecha_publicacion_iso": "2026-12-04T10:51:24+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-jetbrains-teamcity-vulnerability-exploited-one-day-after-dis-7af80f27.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers now exploiting critical Veeam flaws patched in August",
+      "fecha_publicacion_iso": "2026-12-04T10:50:25+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-hackers-now-exploiting-critical-veeam-flaws-patched-in-augus-05b2285d.html"
+    },
+    "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/": {
+      "guid": "https://www.securityweek.com/?p=51205",
+      "fuente": "SecurityWeek",
+      "titulo": "UK Advances Targeted Ransomware Payment Ban",
+      "fecha_publicacion_iso": "2026-12-04T10:42:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-uk-advances-targeted-ransomware-payment-ban-6e430d66.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/method-140-million-funding/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393192",
+      "fuente": "Help Net Security",
+      "titulo": "Method Security raises $140 million to deploy AI cyber defense in restricted environments",
+      "fecha_publicacion_iso": "2026-12-04T10:24:12+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-method-security-raises-140-million-to-deploy-ai-cyber-defens-4e086d36.html"
+    },
+    "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html": {
+      "guid": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "fecha_publicacion_iso": "2026-12-04T09:56:39+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-google-chrome-to-distrust-p-256-ca-keys-in-march-2027-amid-g-2ce1bfce.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+      "fuente": "BleepingComputer",
+      "titulo": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+      "fecha_publicacion_iso": "2026-12-04T09:44:22+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads-f1026d54.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/doordash-data-breach-ai-tools/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393176",
+      "fuente": "Help Net Security",
+      "titulo": "DoorDash breached by attackers using AI, user data accessed",
+      "fecha_publicacion_iso": "2026-12-04T09:35:54+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-doordash-breached-by-attackers-using-ai-user-data-accessed-2e80ec5e.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/escritura-fuera-de-limites-en-hyprland-de-hyprwm": {
+      "guid": "710103 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Escritura fuera de límites en Hyprland de hyprwm",
+      "fecha_publicacion_iso": "2026-12-04T09:34:16+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-escritura-fuera-de-limites-en-hyprland-de-hyprwm-56a68f84.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/anthropic-software-logic-bug-detection/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393115",
+      "fuente": "Help Net Security",
+      "titulo": "Anthropic’s AI bug tests uncover previously undisclosed flaws in macOS, Linux and Rust",
+      "fecha_publicacion_iso": "2026-12-04T09:17:04+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-anthropics-ai-bug-tests-uncover-previously-undisclosed-flaws-ee11d870.html"
+    },
+    "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/": {
+      "guid": "https://www.securityweek.com/?p=51203",
+      "fuente": "SecurityWeek",
+      "titulo": "F5 Bets $700 Million on AI Agent Security With Zenity Deal",
+      "fecha_publicacion_iso": "2026-12-04T08:54:17+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-f5-bets-700-million-on-ai-agent-security-with-zenity-deal-3aae7f73.html"
+    },
+    "https://www.theregister.com/security/2026/12/04/calm-the-fud-down-and-use-post-quantum-cryptography-says-former-nsa-cyber-boss/5314463": {
+      "guid": "https://www.theregister.com/a/5314463",
+      "fuente": "The Register - Security",
+      "titulo": "Calm the FUD down and use post-quantum cryptography, says former NSA cyber boss",
+      "fecha_publicacion_iso": "2026-12-04T08:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-calm-the-fud-down-and-use-post-quantum-cryptography-says-for-d78a3913.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+      "fuente": "BleepingComputer",
+      "titulo": "Woolworths discloses data breach affecting up to 14 million Australians",
+      "fecha_publicacion_iso": "2026-12-04T08:38:40+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-woolworths-discloses-data-breach-affecting-up-to-14-million-e4c28b46.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-0": {
+      "guid": "710113 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Mitel",
+      "fecha_publicacion_iso": "2026-12-04T08:36:04+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-multiples-vulnerabilidades-en-productos-de-mitel-c47be5aa.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-central-management-system-de-synology": {
+      "guid": "710112 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Central Management System de Synology",
+      "fecha_publicacion_iso": "2026-12-04T08:36:03+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-multiples-vulnerabilidades-en-central-management-system-de-s-79537221.html"
+    },
+    "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51200",
+      "fuente": "SecurityWeek",
+      "titulo": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-12-04T08:02:45+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-another-acronis-backup-plugin-zero-day-exploited-in-attacks-1e6bab83.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/december-2026-patch-tuesday-forecast/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393152",
+      "fuente": "Help Net Security",
+      "titulo": "December 2026 Patch Tuesday forecast: Patch without unexpected downtime",
+      "fecha_publicacion_iso": "2026-12-04T07:37:09+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-december-2026-patch-tuesday-forecast-patch-without-unexpecte-364b978c.html"
+    },
+    "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html": {
+      "guid": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+      "fecha_publicacion_iso": "2026-12-04T07:26:58+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-new-unpatched-zimbra-flaw-lets-hackers-keep-mailbox-access-e-d90d7347.html"
+    },
+    "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html": {
+      "guid": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
+      "fecha_publicacion_iso": "2026-12-04T07:08:57+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-u-k-to-ban-hospitals-schools-and-critical-infrastructure-fro-f826bc33.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540": {
+      "guid": "https://www.theregister.com/a/5314540",
+      "fuente": "The Register - Security",
+      "titulo": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
+      "fecha_publicacion_iso": "2026-12-04T07:03:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-woolworths-suspends-loyalty-program-as-14-million-members-pi-ac95da57.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/evangelos-markatos-university-of-crete-healthcare-security-risks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392962",
+      "fuente": "Help Net Security",
+      "titulo": "Slow security in a hospital doesn’t stop attackers, it stops doctors",
+      "fecha_publicacion_iso": "2026-12-04T06:30:51+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-slow-security-in-a-hospital-doesnt-stop-attackers-it-stops-d-853187f2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/product-showcase-avo-phone-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393084",
+      "fuente": "Help Net Security",
+      "titulo": "Product showcase: AVO Phone Security checks iPhone settings and flags signs of a scam",
+      "fecha_publicacion_iso": "2026-12-04T06:00:15+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-product-showcase-avo-phone-security-checks-iphone-settings-a-ab14d971.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "fecha_publicacion_iso": "2026-12-04T04:19:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-a-00eb5117.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "fecha_publicacion_iso": "2026-12-04T04:19:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-a-00eb5117.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+      "fuente": "Help Net Security",
+      "titulo": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+      "fecha_publicacion_iso": "2026-12-04T04:19:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-hackers-target-acronis-backup-plugin-for-cpanel-and-whm-in-a-00eb5117.html"
+    },
+    "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent": {
+      "guid": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+      "fuente": "Dark Reading",
+      "titulo": "AWS Announces New Continuum Capabilities to Boost AI Security",
+      "fecha_publicacion_iso": "2026-12-03T21:47:22+00:00",
+      "fecha_agregada_iso": "2026-12-04T14:06:13.909280+00:00",
+      "ruta_noticia": "/noticia/2026-12-04-aws-announces-new-continuum-capabilities-to-boost-ai-securit-fd6efd20.html"
     }
   }
 }
