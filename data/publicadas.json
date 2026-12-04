@@ -37559,6 +37559,598 @@
       "fecha_publicacion_iso": "2026-12-02T06:22:12+00:00",
       "fecha_agregada_iso": "2026-12-02T22:47:04.452332+00:00",
       "ruta_noticia": "/noticia/2026-12-02-microsoft-details-ai-assisted-isp-attack-that-compromised-th-3a518811.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "DoorDash discloses data breach caused by AI-powered cyberattack",
+      "fecha_publicacion_iso": "2026-12-04T01:08:48+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-doordash-discloses-data-breach-caused-by-ai-powered-cyberatt-c7c62d4c.html"
+    },
+    "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought": {
+      "guid": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+      "fuente": "Dark Reading",
+      "titulo": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
+      "fecha_publicacion_iso": "2026-12-03T22:51:31+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-water-utilities-face-expertise-funding-drought-while-regulat-c3049956.html"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456": {
+      "guid": "https://www.theregister.com/a/5314456",
+      "fuente": "The Register - Security",
+      "titulo": "Upgrading encryption is Y2K without a deadline – but even more painful",
+      "fecha_publicacion_iso": "2026-12-03T22:51:23+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-upgrading-encryption-is-y2k-without-a-deadline-but-even-more-39c89a7b.html"
+    },
+    "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks": {
+      "guid": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+      "fuente": "Dark Reading",
+      "titulo": "Game Consoles, Smartwatches Lurk on Critical Networks",
+      "fecha_publicacion_iso": "2026-12-03T22:27:31+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-game-consoles-smartwatches-lurk-on-critical-networks-ef77bd9e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+      "fuente": "BleepingComputer",
+      "titulo": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
+      "fecha_publicacion_iso": "2026-12-03T22:14:03+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-fake-meta-ads-manager-apps-in-app-store-stole-facebook-accou-8d874a18.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "American Bar Association battles AI-powered cyberattack",
+      "fecha_publicacion_iso": "2026-12-03T21:39:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-american-bar-association-battles-ai-powered-cyberattack-7545287f.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+      "fuente": "Dark Reading",
+      "titulo": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
+      "fecha_publicacion_iso": "2026-12-03T21:23:04+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-to-ban-ransom-payments-amp-mandate-incident-reporting-6107bed1.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
+      "fuente": "Dark Reading",
+      "titulo": "What We Missed: 1Password Breached Via GitHub Account",
+      "fecha_publicacion_iso": "2026-12-03T20:50:06+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-what-we-missed-1password-breached-via-github-account-b6b9a327.html"
+    },
+    "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads": {
+      "guid": "https://therecord.media/ec-says-meta-likely-broke-law-scam-ads",
+      "fuente": "The Record",
+      "titulo": "European Commission: Meta likely broke the law by allowing scam ads",
+      "fecha_publicacion_iso": "2026-12-03T20:18:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-european-commission-meta-likely-broke-the-law-by-allowing-sc-af273c21.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398": {
+      "guid": "https://www.theregister.com/a/5314398",
+      "fuente": "The Register - Security",
+      "titulo": "Nvidia ransomed again, crew claims execs didn’t care",
+      "fecha_publicacion_iso": "2026-12-03T20:07:51+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-nvidia-ransomed-again-crew-claims-execs-didnt-care-844ef167.html"
+    },
+    "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385": {
+      "guid": "https://www.theregister.com/a/5314385",
+      "fuente": "The Register - Security",
+      "titulo": "Socket polishes RubyGems to make packages nearly flawless",
+      "fecha_publicacion_iso": "2026-12-03T19:08:49+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-socket-polishes-rubygems-to-make-packages-nearly-flawless-32d471e9.html"
+    },
+    "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/": {
+      "guid": "6b117c18a0e3fb143548f07a",
+      "fuente": "Wired - Security",
+      "titulo": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "fecha_publicacion_iso": "2026-12-03T19:07:46+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-how-to-understand-the-nsas-and-big-techs-ai-encryption-warni-969efdda.html"
+    },
+    "https://cyberscoop.com/poland-tusk-nso-group-pegasus-spyware-access/": {
+      "guid": "https://cyberscoop.com/?p=91813",
+      "fuente": "CyberScoop",
+      "titulo": "Polish prime minister Donald Tusk alleges NSO Group access to eavesdropping",
+      "fecha_publicacion_iso": "2026-12-03T18:38:52+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-polish-prime-minister-donald-tusk-alleges-nso-group-access-t-fa819d6d.html"
+    },
+    "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "fecha_publicacion_iso": "2026-12-03T18:23:43+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-bfc8b507.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "fecha_publicacion_iso": "2026-12-03T18:23:43+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-bfc8b507.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-21-anos-en-el.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-de-21-anos-en-el.html",
+      "fuente": "Segu-Info",
+      "titulo": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+      "fecha_publicacion_iso": "2026-12-03T18:23:43+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-21-year-old-linux-kernel-flaw-lets-attackers-bypass-bfc8b507.html"
+    },
+    "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html": {
+      "guid": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+      "fuente": "The Hacker News",
+      "titulo": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
+      "fecha_publicacion_iso": "2026-12-03T17:45:35+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-threatsday-ai-attacks-hit-100-firms-gpu-root-exploit-hackers-8ec3d300.html"
+    },
+    "https://therecord.media/rotterdam-port-cyberattack-data": {
+      "guid": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "fuente": "The Record",
+      "titulo": "Port of Rotterdam investigating theft of employee data",
+      "fecha_publicacion_iso": "2026-12-03T17:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-port-of-rotterdam-investigating-theft-of-employee-data-a343d484.html"
+    },
+    "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+      "fecha_publicacion_iso": "2026-12-03T17:43:10+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-codesys-flaw-lets-hackers-take-over-industrial-cont-958f70a8.html"
+    },
+    "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html": {
+      "guid": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "fuente": "The Hacker News",
+      "titulo": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
+      "fecha_publicacion_iso": "2026-12-03T17:24:41+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-8-malicious-pypi-packages-use-python-dependencies-as-keys-to-a6e8cbd7.html"
+    },
+    "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html": {
+      "guid": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "fuente": "The Hacker News",
+      "titulo": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
+      "fecha_publicacion_iso": "2026-12-03T17:04:49+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-fake-mcp-servers-on-github-target-claude-and-cursor-users-wi-e1d559ef.html"
+    },
+    "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/": {
+      "guid": "https://www.securityweek.com/?p=51197",
+      "fuente": "SecurityWeek",
+      "titulo": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
+      "fecha_publicacion_iso": "2026-12-03T16:51:28+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-foxconn-confirms-server-hack-amid-15-million-extortion-attem-bc8757e4.html"
+    },
+    "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346": {
+      "guid": "https://www.theregister.com/a/5314346",
+      "fuente": "The Register - Security",
+      "titulo": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
+      "fecha_publicacion_iso": "2026-12-03T16:33:38+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-cu-2a386822.html"
+    },
+    "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115": {
+      "guid": "https://www.theregister.com/a/5314115",
+      "fuente": "The Register - Security",
+      "titulo": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "fecha_publicacion_iso": "2026-12-03T16:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-amazon-watched-ai-agent-complete-a-94-action-intrusion-attem-de6210f6.html"
+    },
+    "https://therecord.media/france-cyberattack-bred-breach": {
+      "guid": "https://therecord.media/france-cyberattack-bred-breach",
+      "fuente": "The Record",
+      "titulo": "Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+      "fecha_publicacion_iso": "2026-12-03T16:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-cyberattack-on-french-bank-bred-exposes-customer-data-disrup-a0af4d16.html"
+    },
+    "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/": {
+      "guid": "https://www.securityweek.com/?p=51194",
+      "fuente": "SecurityWeek",
+      "titulo": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+      "fecha_publicacion_iso": "2026-12-03T16:04:12+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-github-history-exposes-two-years-of-chinese-espionage-orders-9b961571.html"
+    },
+    "https://therecord.media/uk-cryptography-cyber-encryption": {
+      "guid": "https://therecord.media/uk-cryptography-cyber-encryption",
+      "fuente": "The Record",
+      "titulo": "UK cyber agency confirms new encryption threat, separate from Anthropic research",
+      "fecha_publicacion_iso": "2026-12-03T15:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-cyber-agency-confirms-new-encryption-threat-separate-from-dbeb687f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "fuente": "BleepingComputer",
+      "titulo": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
+      "fecha_publicacion_iso": "2026-12-03T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-how-attackers-are-adapting-clickfix-into-longer-attack-chain-47ce23f9.html"
+    },
+    "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266": {
+      "guid": "https://www.theregister.com/a/5314266",
+      "fuente": "The Register - Security",
+      "titulo": "UK tells public services to stop paying the ransomware racket",
+      "fecha_publicacion_iso": "2026-12-03T14:44:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-tells-public-services-to-stop-paying-the-ransomware-racke-9472d10c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "fuente": "BleepingComputer",
+      "titulo": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "fecha_publicacion_iso": "2026-12-03T14:14:17+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-device-code-phishing-campaign-plants-rogue-devices-in-305-en-aee3105f.html"
+    },
+    "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html": {
+      "guid": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "fuente": "The Hacker News",
+      "titulo": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+      "fecha_publicacion_iso": "2026-12-03T14:13:09+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-lunex-stealer-targets-european-hospitality-firms-with-fake-g-91ce0a26.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238": {
+      "guid": "https://www.theregister.com/a/5314238",
+      "fuente": "The Register - Security",
+      "titulo": "Foxconn confirms cyberattack as extortion crew demands $15M",
+      "fecha_publicacion_iso": "2026-12-03T14:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-foxconn-confirms-cyberattack-as-extortion-crew-demands-15m-ad4268a6.html"
+    },
+    "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/": {
+      "guid": "https://www.securityweek.com/?p=51192",
+      "fuente": "SecurityWeek",
+      "titulo": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+      "fecha_publicacion_iso": "2026-12-03T13:51:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-governments-tech-giants-urge-faster-transition-to-post-quant-fb97b99f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "fuente": "BleepingComputer",
+      "titulo": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "fecha_publicacion_iso": "2026-12-03T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-zero-click-attacks-in-microsoft-365-copilot-enabled-data-the-63552b48.html"
+    },
+    "https://therecord.media/ransomware-united-kingdom-ban": {
+      "guid": "https://therecord.media/ransomware-united-kingdom-ban",
+      "fuente": "The Record",
+      "titulo": "UK moves forward on ransomware ban, waters down reporting requirements",
+      "fecha_publicacion_iso": "2026-12-03T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-moves-forward-on-ransomware-ban-waters-down-reporting-req-381eed98.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/guia-de-defensa-frente-ciberataques.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5975636560549011559",
+      "fuente": "Segu-Info",
+      "titulo": "Guía de defensa frente a ciberataques asistidos por IA",
+      "fecha_publicacion_iso": "2026-12-03T13:06:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-guia-de-defensa-frente-a-ciberataques-asistidos-por-ia-6f81a116.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/kit-de-herramientas-para-fraude-en.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-7818983155448402922",
+      "fuente": "Segu-Info",
+      "titulo": "Kit de herramientas para fraude en Android \"Godfather Tech\" afecta a 182 entidades",
+      "fecha_publicacion_iso": "2026-12-03T12:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-kit-de-herramientas-para-fraude-en-android-godfather-tech-af-47436011.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393089",
+      "fuente": "Help Net Security",
+      "titulo": "pCloud Pass breach reached deeper than first disclosed",
+      "fecha_publicacion_iso": "2026-12-03T12:42:58+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-pcloud-pass-breach-reached-deeper-than-first-disclosed-3ecd16ee.html"
+    },
+    "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html": {
+      "guid": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "fuente": "The Hacker News",
+      "titulo": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "fecha_publicacion_iso": "2026-12-03T12:34:55+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-how-hackers-exploit-mfa-webinar-reveals-lessons-from-6-000-r-e3a15fa8.html"
+    },
+    "http://www.elladodelmal.com/2026/12/despidete-de-rsa-y-muevete-la.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-4854102186000615084",
+      "fuente": "El Lado del Mal",
+      "titulo": "Despídete de RSA y muévete a la Criptografía Post-AI cuanto antes.",
+      "fecha_publicacion_iso": "2026-12-03T12:24:33+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-despidete-de-rsa-y-muevete-a-la-criptografia-post-ai-cuanto-fdff1c7b.html"
+    },
+    "https://www.securityweek.com/ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-not-a-ciso/": {
+      "guid": "https://www.securityweek.com/?p=51147",
+      "fuente": "SecurityWeek",
+      "titulo": "CISO Conversations: Pascal Andrei – Why Airbus Has a CSO and Not a CISO",
+      "fecha_publicacion_iso": "2026-12-03T12:23:15+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-ciso-conversations-pascal-andrei-why-airbus-has-a-cso-and-no-40bad18b.html"
+    },
+    "https://www.securityweek.com/django-patches-django4shell-flaw-leading-to-rce/": {
+      "guid": "https://www.securityweek.com/?p=51189",
+      "fuente": "SecurityWeek",
+      "titulo": "Django Patches ‘Django4Shell’ Flaw Leading to RCE",
+      "fecha_publicacion_iso": "2026-12-03T12:13:50+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-django-patches-django4shell-flaw-leading-to-rce-d2b52601.html"
+    },
+    "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html": {
+      "guid": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "fuente": "The Hacker News",
+      "titulo": "Patches Take Weeks, Here's What to Do Until Then",
+      "fecha_publicacion_iso": "2026-12-03T12:03:32+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-patches-take-weeks-here-s-what-to-do-until-then-ce0c4fb6.html"
+    },
+    "https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/": {
+      "guid": "https://www.securityweek.com/?p=51187",
+      "fuente": "SecurityWeek",
+      "titulo": "Accenture Responds to INC Ransomware Group’s Data Theft Claims",
+      "fecha_publicacion_iso": "2026-12-03T12:01:49+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-accenture-responds-to-inc-ransomware-groups-data-theft-claim-f998a7d7.html"
+    },
+    "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/": {
+      "guid": "6b114d3c04aa8330ddc93055",
+      "fuente": "Wired - Security",
+      "titulo": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+      "fecha_publicacion_iso": "2026-12-03T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-do-not-ignore-this-tech-giants-sound-urgent-alarm-on-new-thr-e93bdeef.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "fuente": "BleepingComputer",
+      "titulo": "UK announces ransomware payment ban for public sector orgs",
+      "fecha_publicacion_iso": "2026-12-03T11:33:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-announces-ransomware-payment-ban-for-public-sector-orgs-0042b773.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/",
+      "fuente": "Help Net Security",
+      "titulo": "UK announces ransomware payment ban for public sector orgs",
+      "fecha_publicacion_iso": "2026-12-03T11:33:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-uk-announces-ransomware-payment-ban-for-public-sector-orgs-0042b773.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/github-pull-request-security-checks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393057",
+      "fuente": "Help Net Security",
+      "titulo": "GitHub scans the code your pull request never touched",
+      "fecha_publicacion_iso": "2026-12-03T11:03:16+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-github-scans-the-code-your-pull-request-never-touched-f2aa06b1.html"
+    },
+    "https://www.securityweek.com/hpe-patches-critical-flaws-in-central-on-premises-platform/": {
+      "guid": "https://www.securityweek.com/?p=51185",
+      "fuente": "SecurityWeek",
+      "titulo": "HPE Patches Critical Flaws in Central On-Premises Platform",
+      "fecha_publicacion_iso": "2026-12-03T10:54:19+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-hpe-patches-critical-flaws-in-central-on-premises-platform-e1fee86d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393054",
+      "fuente": "Help Net Security",
+      "titulo": "AI agent that failed to breach Perplexity compromised two other companies",
+      "fecha_publicacion_iso": "2026-12-03T10:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-ai-agent-that-failed-to-breach-perplexity-compromised-two-ot-110aece8.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-fortra": {
+      "guid": "708802 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Cross-Site Scripting (XSS) almacenado en GoAnywhere MFT de Fortra",
+      "fecha_publicacion_iso": "2026-12-03T10:40:02+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-cross-site-scripting-xss-almacenado-en-goanywhere-mft-de-for-e8e71592.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-endpoint-security-de-watchguard": {
+      "guid": "708801 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Endpoint Security de WatchGuard",
+      "fecha_publicacion_iso": "2026-12-03T10:40:01+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-multiples-vulnerabilidades-en-endpoint-security-de-watchguar-7fcc96ec.html"
+    },
+    "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/": {
+      "guid": "https://www.securityweek.com/?p=51183",
+      "fuente": "SecurityWeek",
+      "titulo": "Android’s December 2026 Updates Patch Vulnerabilities, Improve Protections",
+      "fecha_publicacion_iso": "2026-12-03T10:32:11+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-androids-december-2026-updates-patch-vulnerabilities-improve-14c4b966.html"
+    },
+    "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101": {
+      "guid": "https://www.theregister.com/a/5314101",
+      "fuente": "The Register - Security",
+      "titulo": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
+      "fecha_publicacion_iso": "2026-12-03T10:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-f2305a8a.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft: November Windows updates break Autodesk cloud sync",
+      "fecha_publicacion_iso": "2026-12-03T10:20:08+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-microsoft-november-windows-updates-break-autodesk-cloud-sync-52f54d8d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/wireshark-5-0-0-released/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393050",
+      "fuente": "Help Net Security",
+      "titulo": "Upgrading to Wireshark 5.0.0? Check these changes before they break your setup",
+      "fecha_publicacion_iso": "2026-12-03T09:52:14+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-upgrading-to-wireshark-5-0-0-check-these-changes-before-they-b664155e.html"
+    },
+    "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-03T09:33:45+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-vbulletin-flaw-gets-public-exploit-for-unauthentica-7314e865.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-03T09:33:45+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-vbulletin-flaw-gets-public-exploit-for-unauthentica-7314e865.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/crushmft-27-released/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393041",
+      "fuente": "Help Net Security",
+      "titulo": "CrushMFT 27 replaces CrushFTP 12 with a security-first rebuild",
+      "fecha_publicacion_iso": "2026-12-03T09:32:55+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-crushmft-27-replaces-crushftp-12-with-a-security-first-rebui-5747370b.html"
+    },
+    "https://www.securityweek.com/aikido-securitys-valuation-climbs-to-4b-with-370m-funding-round/": {
+      "guid": "https://www.securityweek.com/?p=51179",
+      "fuente": "SecurityWeek",
+      "titulo": "Aikido Security’s Valuation Climbs to $4B With $370M Funding Round",
+      "fecha_publicacion_iso": "2026-12-03T09:29:48+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-aikido-securitys-valuation-climbs-to-4b-with-370m-funding-ro-b67296f0.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/",
+      "fuente": "BleepingComputer",
+      "titulo": "Port of Rotterdam Authority discloses data breach after cyberattack",
+      "fecha_publicacion_iso": "2026-12-03T09:08:34+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-port-of-rotterdam-authority-discloses-data-breach-after-cybe-1d57e0dd.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
+      "fuente": "Dark Reading",
+      "titulo": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
+      "fecha_publicacion_iso": "2026-12-03T09:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-cyberattacks-on-ghanaian-banks-spark-fears-of-ai-swarms-f4fccf13.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones": {
+      "guid": "839ce6b5-f7e3-462f-89fe-6444e573e223",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones",
+      "fecha_publicacion_iso": "2026-12-03T09:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-la-aepd-publica-una-nueva-guia-sobre-el-tratamiento-de-datos-cabf71d0.html"
+    },
+    "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "fecha_publicacion_iso": "2026-12-03T08:56:46+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-autonomous-ai-hacker-targets-perplexity-reportedly-breaches-b504084c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/freebsd-foundation-secure-boot/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393035",
+      "fuente": "Help Net Security",
+      "titulo": "Germany puts €464,160 into fixing FreeBSD’s Secure Boot and supply-chain gaps",
+      "fecha_publicacion_iso": "2026-12-03T08:55:43+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-germany-puts-464-160-into-fixing-freebsds-secure-boot-and-su-447922ab.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gvet": {
+      "guid": "708797 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades de XSS en la aplicación web de GVET",
+      "fecha_publicacion_iso": "2026-12-03T08:41:32+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-multiples-vulnerabilidades-de-xss-en-la-aplicacion-web-de-gv-c1eb224c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393022",
+      "fuente": "Help Net Security",
+      "titulo": "Akeyless traces exposed credentials to the systems they put at risk",
+      "fecha_publicacion_iso": "2026-12-03T08:35:28+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-akeyless-traces-exposed-credentials-to-the-systems-they-put-f4227e3f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/devai-blast-radius/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393018",
+      "fuente": "Help Net Security",
+      "titulo": "DevAI’s Blast Radius shows what a patch could disrupt before it ships",
+      "fecha_publicacion_iso": "2026-12-03T08:14:17+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-devais-blast-radius-shows-what-a-patch-could-disrupt-before-84b0eef1.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-recent-windows-updates-cause-boot-issues-on-some-pcs/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft: Recent Windows updates cause boot issues on some PCs",
+      "fecha_publicacion_iso": "2026-12-03T07:25:58+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-microsoft-recent-windows-updates-cause-boot-issues-on-some-p-363403d2.html"
+    },
+    "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html": {
+      "guid": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
+      "fuente": "The Hacker News",
+      "titulo": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+      "fecha_publicacion_iso": "2026-12-03T07:03:36+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-nsa-urges-immediate-post-quantum-migration-after-undisclosed-443d24a5.html"
+    },
+    "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "fecha_publicacion_iso": "2026-12-03T06:44:42+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-jetbrains-teamcity-flaw-lets-attackers-hijack-build-1390fd42.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
+      "fuente": "Help Net Security",
+      "titulo": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "fecha_publicacion_iso": "2026-12-03T06:44:42+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-critical-jetbrains-teamcity-flaw-lets-attackers-hijack-build-1390fd42.html"
+    },
+    "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html": {
+      "guid": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
+      "fuente": "The Hacker News",
+      "titulo": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
+      "fecha_publicacion_iso": "2026-12-03T05:44:47+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-iran-linked-hackers-escalate-campaign-targeting-u-s-and-u-k-7713251e.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/la-nsa-insta-adoptar-de-inmediato-una.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-3434430620601132550",
+      "fuente": "Segu-Info",
+      "titulo": "La NSA insta a adoptar de inmediato una seguridad resistente a la computación cuántica",
+      "fecha_publicacion_iso": "2026-12-02T22:52:24+00:00",
+      "fecha_agregada_iso": "2026-12-04T02:07:47.491619+00:00",
+      "ruta_noticia": "/noticia/2026-12-03-la-nsa-insta-a-adoptar-de-inmediato-una-seguridad-resistente-d16449d2.html"
     }
   }
 }

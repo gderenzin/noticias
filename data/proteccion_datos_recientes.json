@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones",
+    "fuente": "AEPD (España) - Notas de prensa",
+    "idioma": "es",
+    "url_fuente_feed": "https://www.aepd.es/noticias/feed.xml",
+    "dominio_fuente": "aepd.es",
+    "enlace": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones",
+    "guid": "839ce6b5-f7e3-462f-89fe-6444e573e223",
+    "fecha_publicacion_iso": "2026-12-03T09:00:00+00:00",
+    "fecha_publicacion_original": "Thu, 03 Dec 2026 10:00:00 +0100",
+    "extracto_original": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones AEPD Jue, 03/12/2026 La finalidad es que empresas, administraciones públicas y profesionales dispongan de recomendaciones que permitan anticipar los riesgos y asegurar la protección de datos de las personas La guía actualiza el análisis de la necesidad, que exige comprobar si existe una alternativa menos intrusiva e igual de eficaz En el ámbito laboral, la guía precisa que solo cabe recurrir al consentimiento cuando la elección de la persona trabajadora es libre y existe una alternativa no biométrica real, sin cargas ni penalizaciones La guía incorpora las aportaciones de administraciones públicas, organizaciones empresariales y sindicales y asociaciones profesionales, en el marco del principio AEPD abierta recogido en el Plan estratégico 2025-2030 Acceso a la Guía sobre tratamientos de datos biométricos en sistemas de control de acceso físico",
+    "contenido_ampliado": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones AEPD Jue, 03/12/2026 La finalidad es que empresas, administraciones públicas y profesionales dispongan de recomendaciones que permitan anticipar los riesgos y asegurar la protección de datos de las personas La guía actualiza el análisis de la necesidad, que exige comprobar si existe una alternativa menos intrusiva e igual de eficaz En el ámbito laboral, la guía precisa que solo cabe recurrir al consentimiento cuando la elección de la persona trabajadora es libre y existe una alternativa no biométrica real, sin cargas ni penalizaciones La guía incorpora las aportaciones de administraciones públicas, organizaciones empresariales y sindicales y asociaciones profesionales, en el marco del principio AEPD abierta recogido en el Plan estratégico 2025-2030 Acceso a la Guía sobre tratamientos de datos biométricos en sistemas de control de acceso físico…",
+    "imagen_url": null,
+    "categoria": "proteccion_datos",
+    "imagen_local": "/imagenes/2026-12-04/card_4647b50da5.jpg",
+    "resumen_ia": "La Agencia Española de Protección de Datos ha lanzado una guía informativa y de apoyo orientada a empresas, administraciones públicas y profesionales sobre el uso de datos biométricos para el control de accesos a instalaciones. El documento busca anticipar riesgos y asegurar la privacidad, diferenciando entre la identificación y la autenticación, y señalando que las tecnologías y la inteligencia artificial incrementan tanto las posibilidades como los peligros de estos sistemas.\n\nEl texto actualiza la aplicación del principio de necesidad, exigiendo que el responsable del tratamiento compruebe y documente si existe una opción menos intrusiva que resulte igual de eficaz. Asimismo, se aborda el uso del consentimiento explícito y la exigencia de que existan alternativas reales, además de repasar aspectos como las bases jurídicas, la gestión de riesgos, las decisiones automatizadas y las garantías técnicas.\n\nEn el ámbito de los trabajadores, la guía detalla que el empleo de sistemas biométricos para el acceso laboral y el registro de jornada requiere que el consentimiento sea totalmente libre, contando los empleados con alternativas no biométricas que no impliquen cargas ni penalizaciones. Además, el documento incorpora las observaciones de diversas organizaciones, administraciones y asociaciones dentro del marco estratégico de la entidad.",
+    "resumen_ia_ok": true,
+    "imagen_es_generica": true,
+    "ruta_noticia": "/noticia/2026-12-03-la-aepd-publica-una-nueva-guia-sobre-el-tratamiento-de-datos-cabf71d0.html"
+  },
+  {
     "titulo": "Norma General que regula la forma de Portabilidad de Datos Personales, Resolución No. SPDP-SPD-2026-0051-R",
     "fuente": "CorralRosales",
     "idioma": "es",
@@ -375,25 +395,5 @@
     "resumen_ia_ok": false,
     "imagen_es_generica": true,
     "ruta_noticia": "/noticia/2026-11-23-irish-data-protection-commission-fines-mtch-eur-11-million-f-65e9cbdf.html"
-  },
-  {
-    "titulo": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
-    "fuente": "European Data Protection Board (EDPB) - News",
-    "idioma": "en",
-    "url_fuente_feed": "https://www.edpb.europa.eu/feed/news_en",
-    "dominio_fuente": "edpb.europa.eu",
-    "enlace": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
-    "guid": "582e8fe0-77da-4aff-9412-ae4f9d150a97",
-    "fecha_publicacion_iso": "2026-11-13T12:00:00+00:00",
-    "fecha_publicacion_original": "Fri, 13 Nov 2026 12:00:00 +0000",
-    "extracto_original": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data * . The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual Clauses (SCCs) **, recognising that the Model Contractual Clauses (MCCs) developed by the Council of Europe (CoE MCC) and the ones developed by the Ibero-American Data Protection Network (RIPD MCC) may also be used for onward transfers of personal data received under the EU SCCs. Result of a joint work The EDPB and the Commission cooperated closely on this matter. The Board welcomes the Commission’s recognition of these additional instruments to onward transfer personal data received under the EU SCCs. This means that, under the conditions explained in the Commission’s FAQs, an appropriate level of protection of individuals as guaranteed by the European data protection law may be provided when data is onward transferred on the basis of these sets of clauses. In addition, the EDPB statement provides practical guidance to organisations seeking to rely on these MCCs, subject to the conditions set out in the Commission’s FAQs. Note to editors: * Model contractual clauses are contractual clauses developed by organisations and third countries. This news item refers to the Model Contractual Clauses developed by the Council of Europe (CoE MCC) and the ones by the Ibero-American Data Protection Network (RIPD MCC). ** Standard contractual clauses are standardised and pre-approved model data protection clauses that are used to ensure appropriate data protection safeguards for transfers of personal data to third countries.",
-    "contenido_ampliado": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data * . The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual Clauses (SCCs) **, recognising that the Model Contractual Clauses (MCCs) developed by the Council of Europe (CoE MCC) and the ones developed by the Ibero-American Data Protection Network (RIPD MCC) may also be used for onward transfers of personal data received under the EU SCCs. Result of a joint work The EDPB and the Commission cooperated closely on this matter. The Board welcomes the Commission’s recognition of these additional instruments to onward transfer personal data received under the EU SCCs. This means that, under the conditions explained in the Commission’s FAQs, an appropriate level of protection of individuals as guaranteed by the European data protection law may be provided when data is onward transferred on the basis of these sets of clauses. In addition, the EDPB statement provides practical guidance to organisations seeking to rely on these MCCs, subject to the conditions set out in the Commission’s FAQs. Note to editors: * Model contractual clauses are contractual clauses developed by organisations and third countries. This news item refers to the Model Contractual Clauses developed by the Council of Europe (CoE MCC) and the ones by the Ibero-American Data Protection Network (RIPD MCC). ** Standard contractual clauses are standardised and pre-approved model data protection clauses that are used to ensure appropriate data protection safeguards for transfers of personal data to third countries.",
-    "imagen_url": null,
-    "categoria": "proteccion_datos",
-    "imagen_local": "/imagenes/2026-11-23/card_a7002bb285.jpg",
-    "resumen_ia": "Durante su sesión plenaria reciente, el Consejo Europeo de Protección de Datos (EDPB) adoptó una declaración vinculada a la utilización de modelos alternativos de cláusulas contractuales para las transferencias ulteriores de información personal. Esta postura celebra las modificaciones recientes introducidas por la Comisión Europea en sus preguntas frecuentes relativas a las cláusulas contractuales tipo (SCCs) de la Unión Europea.\n\nA través de esta medida, se valida que tanto los modelos elaborados por el Consejo de Europa como los creados por la Red Iberoamericana de Protección de Datos también pueden emplearse para realizar transferencias ulteriores de datos personales que se hayan obtenido originalmente bajo las cláusulas contractuales tipo europeas. \n\nEste resultado surge de una estrecha cooperación entre el Consejo Europeo de Protección de Datos y la Comisión, permitiendo que las organizaciones cuenten con orientación práctica para utilizar estos modelos alternativos, siempre cumpliendo con las condiciones especificadas en las preguntas frecuentes de la Comisión para garantizar la protección adecuada de los individuos según las normativas europeas.",
-    "resumen_ia_ok": true,
-    "imagen_es_generica": true,
-    "ruta_noticia": "/noticia/2026-11-23-edpb-supports-use-of-other-models-of-contractual-clauses-for-48dbd3a8.html"
   }
 ]
