@@ -38663,6 +38663,30 @@
       "fecha_publicacion_iso": "2026-12-04T14:01:00+00:00",
       "fecha_agregada_iso": "2026-12-04T23:57:59.385937+00:00",
       "ruta_noticia": "/noticia/2026-12-04-microsoft-365-phishers-make-themselves-at-home-in-hundreds-o-015e86b1.html"
+    },
+    "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html": {
+      "guid": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "fuente": "The Hacker News",
+      "titulo": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "fecha_publicacion_iso": "2026-12-05T05:55:22+00:00",
+      "fecha_agregada_iso": "2026-12-05T09:03:36.765747+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-commercial-iphone-spyware-ultramob-went-undetected-on-apple-bf5b1116.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "fecha_publicacion_iso": "2026-12-05T05:51:09+00:00",
+      "fecha_agregada_iso": "2026-12-05T09:03:36.765747+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-cisa-warns-of-3-critical-pingidm-and-azure-api-management-fl-a1ce6eda.html"
+    },
+    "http://www.elladodelmal.com/2026/12/hasta-manana-es-cybermonday-en-0xword.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5479397900703794356",
+      "fuente": "El Lado del Mal",
+      "titulo": "Hasta mañana es CyberMonday en 0xWord. Cupón: CYBERMONDAY2026",
+      "fecha_publicacion_iso": "2026-12-05T05:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-05T09:03:36.765747+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-hasta-manana-es-cybermonday-en-0xword-cupon-cybermonday2026-5c3d26c4.html"
     }
   }
 }
