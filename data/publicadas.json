@@ -38687,6 +38687,54 @@
       "fecha_publicacion_iso": "2026-12-05T05:01:00+00:00",
       "fecha_agregada_iso": "2026-12-05T09:03:36.765747+00:00",
       "ruta_noticia": "/noticia/2026-12-05-hasta-manana-es-cybermonday-en-0xword-cupon-cybermonday2026-5c3d26c4.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+      "fuente": "BleepingComputer",
+      "titulo": "GL.iNet admits using reverse shells on routers during breach response",
+      "fecha_publicacion_iso": "2026-12-05T15:05:15+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-gl-inet-admits-using-reverse-shells-on-routers-during-breach-3a40f2d1.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+      "fuente": "BleepingComputer",
+      "titulo": "CTM360: Fake Google Play and App Store pages push casino scams",
+      "fecha_publicacion_iso": "2026-12-05T14:10:19+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-ctm360-fake-google-play-and-app-store-pages-push-casino-scam-09ee0550.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/criptopocalipsis.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-210209144202034205",
+      "fuente": "Segu-Info",
+      "titulo": "Cryptopocalypse (o toda la 💩 de las compañias de IA)",
+      "fecha_publicacion_iso": "2026-12-05T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-cryptopocalypse-o-toda-la-de-las-companias-de-ia-3c606f78.html"
+    },
+    "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/": {
+      "guid": "6b12c774717f7b716797df93",
+      "fuente": "Wired - Security",
+      "titulo": "Vagueposting Is Fueling AI-Related Encryption Panic",
+      "fecha_publicacion_iso": "2026-12-05T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-vagueposting-is-fueling-ai-related-encryption-panic-ee1fd140.html"
+    },
+    "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "The State of Cybersecurity in the Age of AI",
+      "fecha_publicacion_iso": "2026-12-05T11:16:48+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-the-state-of-cybersecurity-in-the-age-of-ai-615036ab.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "fecha_publicacion_iso": "2026-12-05T11:04:59+00:00",
+      "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-acti-d4d78b40.html"
     }
   }
 }
