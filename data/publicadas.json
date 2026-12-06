@@ -38735,6 +38735,62 @@
       "fecha_publicacion_iso": "2026-12-05T11:04:59+00:00",
       "fecha_agregada_iso": "2026-12-05T17:58:49.423021+00:00",
       "ruta_noticia": "/noticia/2026-12-05-hackers-exploit-10-veeam-and-openemr-vulnerabilities-in-acti-d4d78b40.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Mixpanel discloses new security breach impacting customers",
+      "fecha_publicacion_iso": "2026-12-05T20:33:30+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-mixpanel-discloses-new-security-breach-impacting-customers-8483b137.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+      "fuente": "BleepingComputer",
+      "titulo": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+      "fecha_publicacion_iso": "2026-12-05T19:29:11+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-anthropic-openai-confirm-flaws-in-cryptography-securing-the-9b8de0da.html"
+    },
+    "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/": {
+      "guid": "https://www.securityweek.com/?p=51238",
+      "fuente": "SecurityWeek",
+      "titulo": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+      "fecha_publicacion_iso": "2026-12-05T18:48:22+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-9926459b.html"
+    },
+    "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html": {
+      "guid": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "fuente": "The Hacker News",
+      "titulo": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "fecha_publicacion_iso": "2026-12-05T18:12:30+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-openai-and-anthropic-confirm-internet-cryptography-weaknesse-50afcaf8.html"
+    },
+    "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html": {
+      "guid": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "fuente": "The Hacker News",
+      "titulo": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "fecha_publicacion_iso": "2026-12-05T17:28:53+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-fbi-warns-hackers-are-using-autonomous-ai-to-attack-governme-adfec11a.html"
+    },
+    "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity": {
+      "guid": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+      "fuente": "Dark Reading",
+      "titulo": "How Frontier Models Change Everything &amp; Nothing About Cybersecurity",
+      "fecha_publicacion_iso": "2026-12-04T18:59:17+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-how-frontier-models-change-everything-amp-nothing-about-cybe-a6a88962.html"
+    },
+    "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation": {
+      "guid": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
+      "fuente": "Dark Reading",
+      "titulo": "A Security Skeptic's Guide to Frontier Model Speculation",
+      "fecha_publicacion_iso": "2026-12-04T18:15:04+00:00",
+      "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
+      "ruta_noticia": "/noticia/2026-12-05-a-security-skeptic-s-guide-to-frontier-model-speculation-19945d1a.html"
     }
   }
 }
