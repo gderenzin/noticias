@@ -38815,6 +38815,62 @@
       "fecha_publicacion_iso": "2026-12-06T05:01:00+00:00",
       "fecha_agregada_iso": "2026-12-06T14:26:33.739036+00:00",
       "ruta_noticia": "/noticia/2026-12-06-como-leer-la-mente-de-las-personas-con-inteligencia-artifici-4a9a5ff2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/parrotos-7-5-released/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393266",
+      "fuente": "Help Net Security",
+      "titulo": "ParrotOS 7.5 updates Metasploit, Burp Suite and the GVM scanner stack",
+      "fecha_publicacion_iso": "2026-12-06T23:15:50+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-parrotos-7-5-updates-metasploit-burp-suite-and-the-gvm-scann-f69ffe79.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "fuente": "BleepingComputer",
+      "titulo": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "fecha_publicacion_iso": "2026-12-06T21:27:55+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attac-def52dc2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Liberty Mutual investigates data breach after hackers email customers",
+      "fecha_publicacion_iso": "2026-12-06T21:01:30+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-liberty-mutual-investigates-data-breach-after-hackers-email-aed2d28d.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "fuente": "BleepingComputer",
+      "titulo": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "fecha_publicacion_iso": "2026-12-06T18:36:49+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-principal-financial-group-hit-by-cyberattack-takes-systems-o-79b7166f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "FBI urges automated defenses against AI-powered cyberattacks",
+      "fecha_publicacion_iso": "2026-12-06T17:23:14+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-fbi-urges-automated-defenses-against-ai-powered-cyberattacks-af6bbfa0.html"
+    },
+    "https://cyberscoop.com/anthropic-openai-cryptography-weaknesses-post-quantum-migration/": {
+      "guid": "https://cyberscoop.com/?p=91841",
+      "fuente": "CyberScoop",
+      "titulo": "OpenAI, Anthropic say their nonpublic cryptography research presents no ‘immediate threat to the public’",
+      "fecha_publicacion_iso": "2026-12-06T15:27:03+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-openai-anthropic-say-their-nonpublic-cryptography-research-p-f1561485.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "fuente": "BleepingComputer",
+      "titulo": "Monash IVF data breach exposes fertility, patient data",
+      "fecha_publicacion_iso": "2026-12-06T15:13:25+00:00",
+      "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-monash-ivf-data-breach-exposes-fertility-patient-data-3873e33e.html"
     }
   }
 }
