@@ -38791,6 +38791,30 @@
       "fecha_publicacion_iso": "2026-12-04T18:15:04+00:00",
       "fecha_agregada_iso": "2026-12-06T02:21:21.673605+00:00",
       "ruta_noticia": "/noticia/2026-12-05-a-security-skeptic-s-guide-to-frontier-model-speculation-19945d1a.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/bitcoin-no-le-debe-la-nsa-una.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-977727855917434154",
+      "fuente": "Segu-Info",
+      "titulo": "Bitcoin no le debe a la NSA una actualización apurada",
+      "fecha_publicacion_iso": "2026-12-06T12:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-06T14:26:33.739036+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-bitcoin-no-le-debe-a-la-nsa-una-actualizacion-apurada-c880b9e4.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/06/week-in-review-sap-tight-lipped-on-its-github-environment-breach-patch-tuesday-forecast/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393182",
+      "fuente": "Help Net Security",
+      "titulo": "Week in review: SAP tight-lipped on its GitHub environment breach, Patch Tuesday forecast",
+      "fecha_publicacion_iso": "2026-12-06T09:00:13+00:00",
+      "fecha_agregada_iso": "2026-12-06T14:26:33.739036+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-week-in-review-sap-tight-lipped-on-its-github-environment-br-f25aec09.html"
+    },
+    "http://www.elladodelmal.com/2026/12/como-leer-la-mente-de-las-personas-con.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-3335779745596481776",
+      "fuente": "El Lado del Mal",
+      "titulo": "Cómo leer la mente de las personas con Inteligencia Artificial: fMRI to Stable Diffusion, Brain2Qwerty, Thoughts to Qwen & Brain LLM",
+      "fecha_publicacion_iso": "2026-12-06T05:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-06T14:26:33.739036+00:00",
+      "ruta_noticia": "/noticia/2026-12-06-como-leer-la-mente-de-las-personas-con-inteligencia-artifici-4a9a5ff2.html"
     }
   }
 }
