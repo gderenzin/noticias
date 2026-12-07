@@ -38871,6 +38871,118 @@
       "fecha_publicacion_iso": "2026-12-06T15:13:25+00:00",
       "fecha_agregada_iso": "2026-12-06T23:21:45.867940+00:00",
       "ruta_noticia": "/noticia/2026-12-06-monash-ivf-data-breach-exposes-fertility-patient-data-3873e33e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/seva-crypto-laundering-service-shut-down/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393305",
+      "fuente": "Help Net Security",
+      "titulo": "Police dismantle crypto laundering service used by Conti and Rhysida, freeze over €270 million",
+      "fecha_publicacion_iso": "2026-12-07T09:38:55+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-police-dismantle-crypto-laundering-service-used-by-conti-and-486fc3ce.html"
+    },
+    "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/": {
+      "guid": "https://www.securityweek.com/?p=51246",
+      "fuente": "SecurityWeek",
+      "titulo": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+      "fecha_publicacion_iso": "2026-12-07T09:35:00+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-openai-anthropic-confirm-cryptographic-flaws-as-browsers-mov-32fe12d2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "fuente": "BleepingComputer",
+      "titulo": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-actively-exploited-microsoft-azure-vulnerabili-e7d777ef.html"
+    },
+    "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html": {
+      "guid": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "fuente": "The Hacker News",
+      "titulo": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "fecha_publicacion_iso": "2026-12-07T08:28:10+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-patchwork-hackers-target-123-organizations-in-espionage-camp-a4330164.html"
+    },
+    "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/": {
+      "guid": "https://www.securityweek.com/?p=51244",
+      "fuente": "SecurityWeek",
+      "titulo": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "fecha_publicacion_iso": "2026-12-07T07:48:45+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-microsoft-warns-of-exploited-exchange-zero-day-bd7c44a8.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft Warns of Exploited Exchange Zero-Day",
+      "fecha_publicacion_iso": "2026-12-07T07:48:45+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-microsoft-warns-of-exploited-exchange-zero-day-bd7c44a8.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/ai-agent-workflow-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393170",
+      "fuente": "Help Net Security",
+      "titulo": "How workflow changes increase agent security exposure",
+      "fecha_publicacion_iso": "2026-12-07T07:00:40+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-how-workflow-changes-increase-agent-security-exposure-1cb08224.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/ciso-board-reporting-video/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392841",
+      "fuente": "Help Net Security",
+      "titulo": "What CISO board reporting should cover on strategy, exposure, and budget",
+      "fecha_publicacion_iso": "2026-12-07T06:30:37+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-what-ciso-board-reporting-should-cover-on-strategy-exposure-8c80e452.html"
+    },
+    "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html": {
+      "guid": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "fecha_publicacion_iso": "2026-12-07T06:16:21+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-new-microsoft-exchange-zero-day-cve-2026-145693-under-active-21cec637.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/zizmor-open-source-github-actions-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=392996",
+      "fuente": "Help Net Security",
+      "titulo": "Zizmor: Open-source static analysis tool for CI/CD systems",
+      "fecha_publicacion_iso": "2026-12-07T06:00:06+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-zizmor-open-source-static-analysis-tool-for-ci-cd-systems-cd9dc747.html"
+    },
+    "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html": {
+      "guid": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "fecha_publicacion_iso": "2026-12-07T05:42:14+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-apache-warns-of-critical-9-8-rated-submarine-vulnerability-w-a8d91b30.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/research-ai-agent-prompt-injection/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393006",
+      "fuente": "Help Net Security",
+      "titulo": "Want an AI agent to do something it refused? Put the request in its plan",
+      "fecha_publicacion_iso": "2026-12-07T05:30:09+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-want-an-ai-agent-to-do-something-it-refused-put-the-request-f6b71c0a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/copy-ai-run-companies/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393075",
+      "fuente": "Help Net Security",
+      "titulo": "AI-run companies could copy themselves to dodge the law",
+      "fecha_publicacion_iso": "2026-12-07T05:00:30+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-ai-run-companies-could-copy-themselves-to-dodge-the-law-d82755af.html"
+    },
+    "http://www.elladodelmal.com/2026/12/los-canales-de-comunicacion-paralelos.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-824206250020700828",
+      "fuente": "El Lado del Mal",
+      "titulo": "Los canales de comunicación paralelos de los Agentes IA y cómo auditarlos",
+      "fecha_publicacion_iso": "2026-12-07T02:27:27+00:00",
+      "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-los-canales-de-comunicacion-paralelos-de-los-agentes-ia-y-co-296e2868.html"
     }
   }
 }
