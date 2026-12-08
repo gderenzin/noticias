@@ -39439,6 +39439,358 @@
       "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
       "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
       "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-att-80850f42.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+      "fuente": "BleepingComputer",
+      "titulo": "Nestlé investigates cyberattack claimed by two hacking groups",
+      "fecha_publicacion_iso": "2026-12-08T16:41:24+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-nestle-investigates-cyberattack-claimed-by-two-hacking-group-a4adf45f.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/exploit-para-ms-active-directory-podria.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-8865681600083293654",
+      "fuente": "Segu-Info",
+      "titulo": "Exploit para MS Active Directory podría permitir a los atacantes obtener privilegios de SYSTEM",
+      "fecha_publicacion_iso": "2026-12-08T16:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-exploit-para-ms-active-directory-podria-permitir-a-los-ataca-c696fd22.html"
+    },
+    "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/": {
+      "guid": "https://www.securityweek.com/?p=51316",
+      "fuente": "SecurityWeek",
+      "titulo": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+      "fecha_publicacion_iso": "2026-12-08T16:29:40+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-kora-security-emerges-from-stealth-mode-with-20-million-in-f-d366bcc0.html"
+    },
+    "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/": {
+      "guid": "https://www.securityweek.com/?p=51309",
+      "fuente": "SecurityWeek",
+      "titulo": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
+      "fecha_publicacion_iso": "2026-12-08T16:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agric-ed639c0b.html"
+    },
+    "https://therecord.media/agco-agriculture-company-ptx-hacked": {
+      "guid": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "fuente": "The Record",
+      "titulo": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+      "fecha_publicacion_iso": "2026-12-08T15:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-farm-equipment-giant-agco-reports-business-and-manufacturing-96005a4e.html"
+    },
+    "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps": {
+      "guid": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "fuente": "Dark Reading",
+      "titulo": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
+      "fecha_publicacion_iso": "2026-12-08T15:35:21+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-mirai-s-iot-ot-threat-dominance-exposes-persistent-security-42e11bb1.html"
+    },
+    "https://therecord.media/california-lawmakers-push-ai-safety-legislation": {
+      "guid": "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+      "fuente": "The Record",
+      "titulo": "California lawmakers push aggressive new AI safety legislation",
+      "fecha_publicacion_iso": "2026-12-08T15:08:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-california-lawmakers-push-aggressive-new-ai-safety-legislati-747fb8ed.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
+      "fecha_publicacion_iso": "2026-12-08T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-when-there-is-no-patch-five-layers-an-msp-needs-against-zero-02d9e4e0.html"
+    },
+    "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data": {
+      "guid": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+      "fuente": "The Record",
+      "titulo": "NYC pension fund says vendor incident exposed member data",
+      "fecha_publicacion_iso": "2026-12-08T14:41:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-nyc-pension-fund-says-vendor-incident-exposed-member-data-d87fe05e.html"
+    },
+    "https://therecord.media/munich-re-cyber-insurance-offline": {
+      "guid": "https://therecord.media/munich-re-cyber-insurance-offline",
+      "fuente": "The Record",
+      "titulo": "Cyber insurance giant Munich Re goes offline worldwide after attacks",
+      "fecha_publicacion_iso": "2026-12-08T14:40:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cyber-insurance-giant-munich-re-goes-offline-worldwide-after-bcbbb637.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/legion-agentic-security-workforce/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393548",
+      "fuente": "Help Net Security",
+      "titulo": "Legion Security extends AI automation from alert triage to exposure management",
+      "fecha_publicacion_iso": "2026-12-08T13:38:28+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-legion-security-extends-ai-automation-from-alert-triage-to-e-aa263f77.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/datavisor-agentic-detection/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393544",
+      "fuente": "Help Net Security",
+      "titulo": "DataVisor gives banks real-time control over how they respond to AI agents",
+      "fecha_publicacion_iso": "2026-12-08T13:29:57+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-datavisor-gives-banks-real-time-control-over-how-they-respon-df9f55e1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393518",
+      "fuente": "Help Net Security",
+      "titulo": "Cobalt Strike licenses revoked by Fortra after security incident",
+      "fecha_publicacion_iso": "2026-12-08T12:29:35+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cobalt-strike-licenses-revoked-by-fortra-after-security-inci-ec7a6d5c.html"
+    },
+    "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51307",
+      "fuente": "SecurityWeek",
+      "titulo": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "fecha_publicacion_iso": "2026-12-08T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-south-africas-ports-operator-races-to-restore-container-term-8c1a9f3f.html"
+    },
+    "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack": {
+      "guid": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+      "fuente": "The Record",
+      "titulo": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
+      "fecha_publicacion_iso": "2026-12-08T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-south-africas-ports-operator-races-to-restore-container-term-8c1a9f3f.html"
+    },
+    "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/": {
+      "guid": "https://www.securityweek.com/?p=51277",
+      "fuente": "SecurityWeek",
+      "titulo": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
+      "fecha_publicacion_iso": "2026-12-08T11:53:13+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cybersecurity-m-a-roundup-31-deals-announced-in-november-202-a64ad851.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/p0-security-runtime-access-platform/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393509",
+      "fuente": "Help Net Security",
+      "titulo": "P0 Security lets teams test AI agent access policies before enforcement",
+      "fecha_publicacion_iso": "2026-12-08T11:46:16+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-p0-security-lets-teams-test-ai-agent-access-policies-before-6eb4dafe.html"
+    },
+    "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html": {
+      "guid": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "fecha_publicacion_iso": "2026-12-08T11:39:46+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-5-ai-attacks-of-2026-what-to-test-on-your-website-now-6e42c3d2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/iproov-workforce-for-agentic-ai/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393504",
+      "fuente": "Help Net Security",
+      "titulo": "iProov adds verified human approval for high-risk AI agent actions",
+      "fecha_publicacion_iso": "2026-12-08T11:26:49+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-iproov-adds-verified-human-approval-for-high-risk-ai-agent-a-8405656b.html"
+    },
+    "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html": {
+      "guid": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "fuente": "The Hacker News",
+      "titulo": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "fecha_publicacion_iso": "2026-12-08T11:20:18+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-linux-issues-2-300-cve-notices-in-2-weeks-including-9-year-o-053de5e9.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/linux-publica-mas-de-2300-avisos-cve-en.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/linux-publica-mas-de-2300-avisos-cve-en.html",
+      "fuente": "Segu-Info",
+      "titulo": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "fecha_publicacion_iso": "2026-12-08T11:20:18+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-linux-issues-2-300-cve-notices-in-2-weeks-including-9-year-o-053de5e9.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393497",
+      "fuente": "Help Net Security",
+      "titulo": "Arctic Wolf’s new review helps security teams assess quantum risk",
+      "fecha_publicacion_iso": "2026-12-08T11:18:47+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-arctic-wolfs-new-review-helps-security-teams-assess-quantum-ae9cbd6d.html"
+    },
+    "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51274",
+      "fuente": "SecurityWeek",
+      "titulo": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+      "fecha_publicacion_iso": "2026-12-08T10:50:20+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-south-korean-battery-maker-lg-energy-solution-resumes-produc-723b6ba4.html"
+    },
+    "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html": {
+      "guid": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "fecha_publicacion_iso": "2026-12-08T10:49:13+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-google-releases-android-18-beta-1-with-nfc-relay-attack-prot-ef865790.html"
+    },
+    "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/": {
+      "guid": "https://www.securityweek.com/?p=51272",
+      "fuente": "SecurityWeek",
+      "titulo": "Researcher Earns $75,000 for Google.com Vulnerability",
+      "fecha_publicacion_iso": "2026-12-08T10:40:24+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-researcher-earns-75-000-for-google-com-vulnerability-d17ec653.html"
+    },
+    "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/": {
+      "guid": "https://www.securityweek.com/?p=51266",
+      "fuente": "SecurityWeek",
+      "titulo": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
+      "fecha_publicacion_iso": "2026-12-08T10:30:19+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-nestle-investigating-potential-cyberattack-as-hackers-claim-00032581.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Australia Post discloses data breach affecting 5 million customers",
+      "fecha_publicacion_iso": "2026-12-08T09:57:06+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-australia-post-discloses-data-breach-affecting-5-million-cus-1163ce3a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393485",
+      "fuente": "Help Net Security",
+      "titulo": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+      "fecha_publicacion_iso": "2026-12-08T09:39:44+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-teamviewer-fixes-critical-vulnerability-chain-update-quickly-61607dc4.html"
+    },
+    "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/": {
+      "guid": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/",
+      "fuente": "SecurityWeek",
+      "titulo": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+      "fecha_publicacion_iso": "2026-12-08T09:39:44+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-teamviewer-fixes-critical-vulnerability-chain-update-quickly-61607dc4.html"
+    },
+    "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/": {
+      "guid": "https://www.securityweek.com/?p=51263",
+      "fuente": "SecurityWeek",
+      "titulo": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
+      "fecha_publicacion_iso": "2026-12-08T08:57:35+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-274-million-emails-potentially-impacted-by-doordash-data-bre-c3fe628f.html"
+    },
+    "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html": {
+      "guid": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "fuente": "The Hacker News",
+      "titulo": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "fecha_publicacion_iso": "2026-12-08T08:48:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-hashicorp-urges-users-to-pause-automated-terraform-and-vault-8ca80c05.html"
+    },
+    "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/": {
+      "guid": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "fuente": "SecurityWeek",
+      "titulo": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "fecha_publicacion_iso": "2026-12-08T08:48:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-hashicorp-urges-users-to-pause-automated-terraform-and-vault-8ca80c05.html"
+    },
+    "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/": {
+      "guid": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
+      "fuente": "CyberScoop",
+      "titulo": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "fecha_publicacion_iso": "2026-12-08T08:48:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-hashicorp-urges-users-to-pause-automated-terraform-and-vault-8ca80c05.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Woolworths shuts down website, online shopping after new breach",
+      "fecha_publicacion_iso": "2026-12-08T08:38:40+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-woolworths-shuts-down-website-online-shopping-after-new-brea-dc67830f.html"
+    },
+    "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202": {
+      "guid": "https://www.theregister.com/a/5315202",
+      "fuente": "The Register - Security",
+      "titulo": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+      "fecha_publicacion_iso": "2026-12-08T07:53:55+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-supermarket-chain-takes-itself-offline-after-seeing-criminal-d35823b3.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "fecha_publicacion_iso": "2026-12-08T07:36:09+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-fortra-revokes-all-cobalt-strike-license-keys-after-cyberatt-b2fc4fa5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393332",
+      "fuente": "Help Net Security",
+      "titulo": "AI vulnerability discovery runs inside the Windows build pipeline",
+      "fecha_publicacion_iso": "2026-12-08T07:30:59+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-ai-vulnerability-discovery-runs-inside-the-windows-build-pip-e906bd06.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/mika-newton-xcures-health-data-resilience/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393270",
+      "fuente": "Help Net Security",
+      "titulo": "What health data resilience looks like when a vendor goes down",
+      "fecha_publicacion_iso": "2026-12-08T07:00:57+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-what-health-data-resilience-looks-like-when-a-vendor-goes-do-1ed49536.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "fecha_publicacion_iso": "2026-12-08T06:10:57+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cisa-warns-of-critical-microsoft-exchange-flaw-hackers-are-e-3da0b34c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+      "fuente": "BleepingComputer",
+      "titulo": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "fecha_publicacion_iso": "2026-12-08T06:10:57+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-cisa-warns-of-critical-microsoft-exchange-flaw-hackers-are-e-3da0b34c.html"
+    },
+    "https://cyberscoop.com/meta-whatsapp-scam-alert-on-device-machine-learning/": {
+      "guid": "https://cyberscoop.com/?p=91859",
+      "fuente": "CyberScoop",
+      "titulo": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+      "fecha_publicacion_iso": "2026-12-08T05:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning-3b16940d.html"
+    },
+    "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html": {
+      "guid": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "fuente": "The Hacker News",
+      "titulo": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+      "fecha_publicacion_iso": "2026-12-08T05:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning-3b16940d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/",
+      "fuente": "Help Net Security",
+      "titulo": "Meta debuts WhatsApp scam alerts, powered by machine learning",
+      "fecha_publicacion_iso": "2026-12-08T05:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-meta-debuts-whatsapp-scam-alerts-powered-by-machine-learning-3b16940d.html"
+    },
+    "http://www.elladodelmal.com/2026/12/multi-surface-fragmented-attacks-contra.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-4545294853200130181",
+      "fuente": "El Lado del Mal",
+      "titulo": "Multi Surface Fragmented Attacks contra Agentes IA",
+      "fecha_publicacion_iso": "2026-12-08T02:52:58+00:00",
+      "fecha_agregada_iso": "2026-12-08T16:49:43.018897+00:00",
+      "ruta_noticia": "/noticia/2026-12-08-multi-surface-fragmented-attacks-contra-agentes-ia-2c89e153.html"
     }
   }
 }
