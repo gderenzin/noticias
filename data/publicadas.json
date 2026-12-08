@@ -38983,6 +38983,462 @@
       "fecha_publicacion_iso": "2026-12-07T02:27:27+00:00",
       "fecha_agregada_iso": "2026-12-07T09:51:03.996561+00:00",
       "ruta_noticia": "/noticia/2026-12-07-los-canales-de-comunicacion-paralelos-de-los-agentes-ia-y-co-296e2868.html"
+    },
+    "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179": {
+      "guid": "https://www.theregister.com/a/5315179",
+      "fuente": "The Register - Security",
+      "titulo": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+      "fecha_publicacion_iso": "2026-12-08T01:44:54+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-koreas-national-ai-datacenter-cracked-through-an-insecure-nv-927e1d51.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "fuente": "BleepingComputer",
+      "titulo": "AARP takes systems offline over AI-related security concerns",
+      "fecha_publicacion_iso": "2026-12-08T01:25:53+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-aarp-takes-systems-offline-over-ai-related-security-concerns-6a72d12f.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159": {
+      "guid": "https://www.theregister.com/a/5315159",
+      "fuente": "The Register - Security",
+      "titulo": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+      "fecha_publicacion_iso": "2026-12-07T22:38:15+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-now-were-starting-to-see-ai-bots-fake-sign-in-credentials-af-4bc01ed2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+      "fecha_publicacion_iso": "2026-12-07T22:32:02+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-hackers-flood-github-with-fake-windows-apps-to-spread-infost-6f738bba.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+      "fecha_publicacion_iso": "2026-12-07T22:15:18+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-cf2ee3bf.html"
+    },
+    "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures": {
+      "guid": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+      "fuente": "Dark Reading",
+      "titulo": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+      "fecha_publicacion_iso": "2026-12-07T21:35:47+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-fbi-artex-won-t-wait-for-human-speed-containment-measures-167a8a08.html"
+    },
+    "https://therecord.media/australia-under-16-social-media-ban-meta": {
+      "guid": "https://therecord.media/australia-under-16-social-media-ban-meta",
+      "fuente": "The Record",
+      "titulo": "Under pressure from Australia, Meta says it has removed 1.5 million under-16 accounts",
+      "fecha_publicacion_iso": "2026-12-07T20:44:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-under-pressure-from-australia-meta-says-it-has-removed-1-5-m-0f7f2092.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "fuente": "BleepingComputer",
+      "titulo": "LG Energy Solution cyberattack disrupts global production",
+      "fecha_publicacion_iso": "2026-12-07T20:30:40+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-lg-energy-solution-cyberattack-disrupts-global-production-cc94864b.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091": {
+      "guid": "https://www.theregister.com/a/5315091",
+      "fuente": "The Register - Security",
+      "titulo": "Google pays $75K bounty for executing code in feedback forms",
+      "fecha_publicacion_iso": "2026-12-07T20:03:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-google-pays-75k-bounty-for-executing-code-in-feedback-forms-9c2f962e.html"
+    },
+    "https://cyberscoop.com/fbi-silent-push-operation-blackout-scam-centers-bangkok/": {
+      "guid": "https://cyberscoop.com/?p=91854",
+      "fuente": "CyberScoop",
+      "titulo": "Coordinated scam center compound crackdown in Asia nets arrests, IP address disconnections",
+      "fecha_publicacion_iso": "2026-12-07T20:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-coordinated-scam-center-compound-crackdown-in-asia-nets-arre-7eca0abd.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073": {
+      "guid": "https://www.theregister.com/a/5315073",
+      "fuente": "The Register - Security",
+      "titulo": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+      "fecha_publicacion_iso": "2026-12-07T19:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-opentext-offloads-webroot-carbonite-and-zix-to-private-equit-1a212db2.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077": {
+      "guid": "https://www.theregister.com/a/5315077",
+      "fuente": "The Register - Security",
+      "titulo": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+      "fecha_publicacion_iso": "2026-12-07T19:02:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-e33df7ce.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "fuente": "BleepingComputer",
+      "titulo": "HashiCorp GitHub breach exposes keys used to publish software",
+      "fecha_publicacion_iso": "2026-12-07T18:25:28+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-hashicorp-github-breach-exposes-keys-used-to-publish-softwar-4f7e68e6.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
+      "fuente": "Dark Reading",
+      "titulo": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+      "fecha_publicacion_iso": "2026-12-07T18:20:28+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-access-reviews-are-compliance-theater-here-s-what-actually-r-ac8b0746.html"
+    },
+    "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html": {
+      "guid": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "fuente": "The Hacker News",
+      "titulo": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "fecha_publicacion_iso": "2026-12-07T17:50:04+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-ai-assisted-hacker-breaches-apereo-cas-servers-steals-about-d045c316.html"
+    },
+    "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees": {
+      "guid": "https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees",
+      "fuente": "The Record",
+      "titulo": "UN Refugee Agency says 660,000 impacted by data breach",
+      "fecha_publicacion_iso": "2026-12-07T16:22:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-un-refugee-agency-says-660-000-impacted-by-data-breach-1e1c5e76.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941": {
+      "guid": "https://www.theregister.com/a/5314941",
+      "fuente": "The Register - Security",
+      "titulo": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+      "fecha_publicacion_iso": "2026-12-07T16:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-ethereum-foundation-flags-bn254-as-insecure-and-urges-tornad-c522a342.html"
+    },
+    "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html": {
+      "guid": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "fuente": "The Hacker News",
+      "titulo": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+      "fecha_publicacion_iso": "2026-12-07T16:12:42+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-recap-exchange-0-day-iphone-exploit-kits-ai-powered-attacks-2859342f.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650": {
+      "guid": "https://www.theregister.com/a/5314650",
+      "fuente": "The Register - Security",
+      "titulo": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+      "fecha_publicacion_iso": "2026-12-07T16:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-raising-the-stakes-why-trusted-action-grade-data-is-non-nego-cb6cd2d4.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
+      "fuente": "Dark Reading",
+      "titulo": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
+      "fecha_publicacion_iso": "2026-12-07T15:55:18+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-attackers-exploit-critical-microsoft-exchange-zero-day-flaw-e625dc42.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+      "fuente": "BleepingComputer",
+      "titulo": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
+      "fecha_publicacion_iso": "2026-12-07T15:00:10+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-cfee0fa1.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+      "fuente": "BleepingComputer",
+      "titulo": "DoorDash hack allegedly exposed 274 million email addresses",
+      "fecha_publicacion_iso": "2026-12-07T14:51:42+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-doordash-hack-allegedly-exposed-274-million-email-addresses-a127ecd0.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992": {
+      "guid": "https://www.theregister.com/security/2026/12/07/doordash-data-haul-tops-273m-email-addresses/5314992",
+      "fuente": "The Register - Security",
+      "titulo": "DoorDash hack allegedly exposed 274 million email addresses",
+      "fecha_publicacion_iso": "2026-12-07T14:51:42+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-doordash-hack-allegedly-exposed-274-million-email-addresses-a127ecd0.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969": {
+      "guid": "https://www.theregister.com/a/5314969",
+      "fuente": "The Register - Security",
+      "titulo": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+      "fecha_publicacion_iso": "2026-12-07T14:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-hashicorp-s-keys-to-the-kingdom-allegedly-nicked-in-github-r-da2a59db.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/opal-security-runtime-agent-steering/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393417",
+      "fuente": "Help Net Security",
+      "titulo": "Opal Zero adds a kill switch to pause AI agents across the organization",
+      "fecha_publicacion_iso": "2026-12-07T14:37:44+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-opal-zero-adds-a-kill-switch-to-pause-ai-agents-across-the-o-4a0dc53e.html"
+    },
+    "https://therecord.media/greece-tax-portal-myaade-disruption": {
+      "guid": "https://therecord.media/greece-tax-portal-myaade-disruption",
+      "fuente": "The Record",
+      "titulo": "Greece takes tax portal offline amid investigation into cyberattack",
+      "fecha_publicacion_iso": "2026-12-07T14:32:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-greece-takes-tax-portal-offline-amid-investigation-into-cybe-784b6180.html"
+    },
+    "https://therecord.media/reddit-online-safety-uk-fine": {
+      "guid": "https://therecord.media/reddit-online-safety-uk-fine",
+      "fuente": "The Record",
+      "titulo": "Reddit agrees to nearly $19 million fine over alleged UK online child safety violations",
+      "fecha_publicacion_iso": "2026-12-07T14:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-reddit-agrees-to-nearly-19-million-fine-over-alleged-uk-onli-70d763dd.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/saviynt-agent-identity-authority/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393408",
+      "fuente": "Help Net Security",
+      "titulo": "Saviynt brings AI agent authorization to existing enterprise gateways",
+      "fecha_publicacion_iso": "2026-12-07T14:27:32+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-saviynt-brings-ai-agent-authorization-to-existing-enterprise-8ba0fb1f.html"
+    },
+    "https://www.securityweek.com/method-security-hits-1-4-billion-valuation-with-140-million-series-b/": {
+      "guid": "https://www.securityweek.com/?p=51260",
+      "fuente": "SecurityWeek",
+      "titulo": "Method Security Hits $1.4 Billion Valuation With $140 Million Series B",
+      "fecha_publicacion_iso": "2026-12-07T14:26:42+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-method-security-hits-1-4-billion-valuation-with-140-million-770d9dc1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393403",
+      "fuente": "Help Net Security",
+      "titulo": "Netwrix 1Secure maps the identities and credentials behind AI agents",
+      "fecha_publicacion_iso": "2026-12-07T14:15:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-netwrix-1secure-maps-the-identities-and-credentials-behind-a-1a6a1ce0.html"
+    },
+    "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/": {
+      "guid": "https://cyberscoop.com/?p=91846",
+      "fuente": "CyberScoop",
+      "titulo": "Apereo hacks show how hard an experienced hacker can go with open-source AI tools",
+      "fecha_publicacion_iso": "2026-12-07T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-apereo-hacks-show-how-hard-an-experienced-hacker-can-go-with-680fd1fa.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/fido-alliance-pnpv-solution/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393394",
+      "fuente": "Help Net Security",
+      "titulo": "FIDO Alliance’s PNPV solution aims to make phone verification phishing-resistant",
+      "fecha_publicacion_iso": "2026-12-07T13:57:26+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-fido-alliances-pnpv-solution-aims-to-make-phone-verification-0f6d63c6.html"
+    },
+    "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html": {
+      "guid": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "fuente": "The Hacker News",
+      "titulo": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+      "fecha_publicacion_iso": "2026-12-07T13:44:30+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-the-detection-gap-ai-driven-attackers-are-exploitingand-how-138887a2.html"
+    },
+    "https://www.securityweek.com/doj-outlines-how-prosecutors-will-assess-corporate-ai-safeguards/": {
+      "guid": "https://www.securityweek.com/?p=51258",
+      "fuente": "SecurityWeek",
+      "titulo": "DOJ Outlines How Prosecutors Will Assess Corporate AI Safeguards",
+      "fecha_publicacion_iso": "2026-12-07T13:25:47+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-doj-outlines-how-prosecutors-will-assess-corporate-ai-safegu-b9d4193a.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932": {
+      "guid": "https://www.theregister.com/a/5314932",
+      "fuente": "The Register - Security",
+      "titulo": "LG battery biz pulls plug on factories worldwide after cyberattack",
+      "fecha_publicacion_iso": "2026-12-07T13:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyber-fa563604.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/google-token-misuse-detector-tool/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393364",
+      "fuente": "Help Net Security",
+      "titulo": "Google previews a tool to catch AI assistants running up your bills",
+      "fecha_publicacion_iso": "2026-12-07T13:06:01+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-google-previews-a-tool-to-catch-ai-assistants-running-up-you-4adff231.html"
+    },
+    "https://therecord.media/lg-energy-cyberattack-factories": {
+      "guid": "https://therecord.media/lg-energy-cyberattack-factories",
+      "fuente": "The Record",
+      "titulo": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
+      "fecha_publicacion_iso": "2026-12-07T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-battery-giant-lg-energy-solution-restarts-some-factories-aft-4df7c60d.html"
+    },
+    "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html": {
+      "guid": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "fuente": "The Hacker News",
+      "titulo": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-07T12:56:26+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-teamviewer-warns-of-critical-cvss-10-0-flaw-that-could-allow-96c0b2e9.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393374",
+      "fuente": "Help Net Security",
+      "titulo": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+      "fecha_publicacion_iso": "2026-12-07T12:53:58+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-ai-models-found-flaws-in-internet-cryptography-openai-and-an-ac8fa6ad.html"
+    },
+    "https://www.securityweek.com/us-power-giant-nrg-reveals-customer-data-theft/": {
+      "guid": "https://www.securityweek.com/?p=51255",
+      "fuente": "SecurityWeek",
+      "titulo": "US Power Giant NRG Reveals Customer Data Theft",
+      "fecha_publicacion_iso": "2026-12-07T12:49:10+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-us-power-giant-nrg-reveals-customer-data-theft-7e60609c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/hisense-tv-tracking-vidaa/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393354",
+      "fuente": "Help Net Security",
+      "titulo": "Hisense TV keeps tracking what you watch even with personalised ads turned off",
+      "fecha_publicacion_iso": "2026-12-07T12:36:48+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-hisense-tv-keeps-tracking-what-you-watch-even-with-personali-76a2f39e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "fuente": "BleepingComputer",
+      "titulo": "TeamViewer urges customers to patch max severity RCE chain",
+      "fecha_publicacion_iso": "2026-12-07T12:21:42+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-teamviewer-urges-customers-to-patch-max-severity-rce-chain-09617e01.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/criptografia-poscuantica-esta-preparado.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-294836930015750482",
+      "fuente": "Segu-Info",
+      "titulo": "Criptografía poscuántica: ¿está preparado el Estado argentino para PQC y los cambios de Chrome en 2027?",
+      "fecha_publicacion_iso": "2026-12-07T12:07:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-criptografia-poscuantica-esta-preparado-el-estado-argentino-25ec6f7f.html"
+    },
+    "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51253",
+      "fuente": "SecurityWeek",
+      "titulo": "Mixpanel Resets Credentials in Response to Cyberattack",
+      "fecha_publicacion_iso": "2026-12-07T12:00:38+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-mixpanel-resets-credentials-in-response-to-cyberattack-d3d95ed5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/anthropic-ai-agent-sandbox-escapes-testing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393330",
+      "fuente": "Help Net Security",
+      "titulo": "Anthropic tests digital tripwires for AI agents escaping their sandboxes",
+      "fecha_publicacion_iso": "2026-12-07T11:55:53+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-anthropic-tests-digital-tripwires-for-ai-agents-escaping-the-efce083c.html"
+    },
+    "https://www.theregister.com/security/2026/12/07/remember-that-week-when-the-sky-was-falling-because-encryption-was-almost-broken-only-except-it-wasnt-at-all/5314769": {
+      "guid": "https://www.theregister.com/a/5314769",
+      "fuente": "The Register - Security",
+      "titulo": "Remember that week when the sky was falling because encryption was almost broken, only except it wasn't at all?",
+      "fecha_publicacion_iso": "2026-12-07T11:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-remember-that-week-when-the-sky-was-falling-because-encrypti-a2c776f7.html"
+    },
+    "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html": {
+      "guid": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "fuente": "The Hacker News",
+      "titulo": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+      "fecha_publicacion_iso": "2026-12-07T11:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-polands-pm-says-nso-group-had-full-access-to-data-gathered-t-ec95402e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+      "fuente": "BleepingComputer",
+      "titulo": "NRG Energy discloses data breach exposing customer information",
+      "fecha_publicacion_iso": "2026-12-07T11:18:27+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-nrg-energy-discloses-data-breach-exposing-customer-informati-615ac2f8.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-zero-day-en-microsoft.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-3924818654355060604",
+      "fuente": "Segu-Info",
+      "titulo": "Vulnerabilidad Zero-Day en Microsoft Exchange (CVE-2026-145693), bajo ataque activo y sin parche disponible",
+      "fecha_publicacion_iso": "2026-12-07T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-vulnerabilidad-zero-day-en-microsoft-exchange-cve-2026-14569-d73b7d7f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
+      "fuente": "Help Net Security",
+      "titulo": "Vulnerabilidad Zero-Day en Microsoft Exchange (CVE-2026-145693), bajo ataque activo y sin parche disponible",
+      "fecha_publicacion_iso": "2026-12-07T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-vulnerabilidad-zero-day-en-microsoft-exchange-cve-2026-14569-d73b7d7f.html"
+    },
+    "https://cyberscoop.com/ai-cyber-defense-machine-speed-trust-fbi-countershift/": {
+      "guid": "https://cyberscoop.com/?p=91836",
+      "fuente": "CyberScoop",
+      "titulo": "The FBI wants machine-speed defense. Can you trust the machine?",
+      "fecha_publicacion_iso": "2026-12-07T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-the-fbi-wants-machine-speed-defense-can-you-trust-the-machin-79a14971.html"
+    },
+    "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/": {
+      "guid": "6b1178a024da36157b099266",
+      "fuente": "Wired - Security",
+      "titulo": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
+      "fecha_publicacion_iso": "2026-12-07T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-ice-admits-it-paused-training-that-top-officials-swore-under-9f0a884b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/07/google-android-18-beta-1-released/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393313",
+      "fuente": "Help Net Security",
+      "titulo": "Android 18 beta adds safeguards against contactless payment fraud",
+      "fecha_publicacion_iso": "2026-12-07T10:12:35+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-android-18-beta-adds-safeguards-against-contactless-payment-ca8e6db4.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-att-80850f42.html"
+    },
+    "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/critical-pingidm-vulnerabilities-exploited-in-attacks/",
+      "fuente": "SecurityWeek",
+      "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-att-80850f42.html"
+    },
+    "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/": {
+      "guid": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+      "fuente": "SecurityWeek",
+      "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-att-80850f42.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+      "fuente": "Dark Reading",
+      "titulo": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-07T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-08T03:05:26.764494+00:00",
+      "ruta_noticia": "/noticia/2026-12-07-cisa-warns-of-microsoft-azure-vulnerability-exploited-in-att-80850f42.html"
     }
   }
 }
