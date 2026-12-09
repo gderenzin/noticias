@@ -40039,6 +40039,526 @@
       "fecha_publicacion_iso": "2026-12-08T12:50:20+00:00",
       "fecha_agregada_iso": "2026-12-09T02:39:39.970106+00:00",
       "ruta_noticia": "/noticia/2026-12-08-cloud-infra-provider-latitude-shuts-down-vms-urges-credentia-a4097a31.html"
+    },
+    "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649": {
+      "guid": "https://www.theregister.com/a/5315649",
+      "fuente": "The Register - Security",
+      "titulo": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+      "fecha_publicacion_iso": "2026-12-09T17:59:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-hargreaves-lansdown-breach-exposes-investor-details-and-hold-10bfef49.html"
+    },
+    "https://therecord.media/texas-bank-cyberattack-ransomware": {
+      "guid": "https://therecord.media/texas-bank-cyberattack-ransomware",
+      "fuente": "The Record",
+      "titulo": "International Bank of Commerce says hackers stole customer data before extortion threat",
+      "fecha_publicacion_iso": "2026-12-09T17:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-international-bank-of-commerce-says-hackers-stole-customer-d-ccc788a8.html"
+    },
+    "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html": {
+      "guid": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
+      "fuente": "The Hacker News",
+      "titulo": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+      "fecha_publicacion_iso": "2026-12-09T17:28:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-russia-linked-caspian-raven-hackers-target-36-entities-in-cy-9bb4bb03.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
+      "fuente": "Dark Reading",
+      "titulo": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+      "fecha_publicacion_iso": "2026-12-09T16:58:35+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-dolos-ai-attack-hides-malicious-instructions-inside-images-c80671ee.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "fuente": "BleepingComputer",
+      "titulo": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+      "fecha_publicacion_iso": "2026-12-09T15:52:58+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-windows-iis2bleed-flaw-lets-hackers-steal-asp-net-keys-gain-81dfed71.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
+      "fuente": "Dark Reading",
+      "titulo": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+      "fecha_publicacion_iso": "2026-12-09T15:41:45+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-linux-bug-enables-sandbox-escape-in-claude-cowork-39a3bbac.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "fuente": "BleepingComputer",
+      "titulo": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "fecha_publicacion_iso": "2026-12-09T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-what-social-engineering-attacks-in-2026-taught-us-about-iden-3d762214.html"
+    },
+    "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html": {
+      "guid": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "fuente": "The Hacker News",
+      "titulo": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+      "fecha_publicacion_iso": "2026-12-09T14:54:01+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-26-year-old-glibc-flaw-could-let-local-attackers-escalate-pr-948d6f5b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/bedrock-data-metadata-lake/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393704",
+      "fuente": "Help Net Security",
+      "titulo": "Bedrock Data’s Metadata Lake ranks services for post-quantum migration by data exposure",
+      "fecha_publicacion_iso": "2026-12-09T14:46:05+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-bedrock-datas-metadata-lake-ranks-services-for-post-quantum-e96e3c81.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393693",
+      "fuente": "Help Net Security",
+      "titulo": "Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
+      "fecha_publicacion_iso": "2026-12-09T14:42:03+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-woolworths-halts-online-shopping-after-second-cyberattack-cu-8ea07d2f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/zenity-detonation-chamber/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393696",
+      "fuente": "Help Net Security",
+      "titulo": "Zenity runs AI agent skills in a sandbox to catch malicious behavior",
+      "fecha_publicacion_iso": "2026-12-09T14:38:06+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-zenity-runs-ai-agent-skills-in-a-sandbox-to-catch-malicious-5df6ffe0.html"
+    },
+    "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html": {
+      "guid": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+      "fecha_publicacion_iso": "2026-12-09T14:27:04+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-new-turntag-malware-alters-alarm-and-safety-settings-on-inte-87235761.html"
+    },
+    "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/": {
+      "guid": "6b0d8abfb9d7cee426be12f6",
+      "fuente": "Wired - Security",
+      "titulo": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "fecha_publicacion_iso": "2026-12-09T14:02:25+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-the-uk-plans-to-arm-police-with-120-million-worth-of-weapons-524139bf.html"
+    },
+    "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51345",
+      "fuente": "SecurityWeek",
+      "titulo": "Australia Post Data Breach Impacts 5.3 Million People",
+      "fecha_publicacion_iso": "2026-12-09T13:59:31+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-australia-post-data-breach-impacts-5-3-million-people-ced844d0.html"
+    },
+    "https://therecord.media/japan-cyberattack-political-party": {
+      "guid": "https://therecord.media/japan-cyberattack-political-party",
+      "fuente": "The Record",
+      "titulo": "Japanese opposition party discloses data breach affecting hundreds of members",
+      "fecha_publicacion_iso": "2026-12-09T13:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-japanese-opposition-party-discloses-data-breach-affecting-hu-9cd4fda4.html"
+    },
+    "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/": {
+      "guid": "https://www.securityweek.com/?p=51340",
+      "fuente": "SecurityWeek",
+      "titulo": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+      "fecha_publicacion_iso": "2026-12-09T13:39:14+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-ics-patch-tuesday-siemens-schneider-close-out-the-year-0ceda0ab.html"
+    },
+    "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494": {
+      "guid": "https://www.theregister.com/a/5315494",
+      "fuente": "The Register - Security",
+      "titulo": "Microsoft issues a hotpatch for a hotpatch on the same day",
+      "fecha_publicacion_iso": "2026-12-09T13:23:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day-e5686623.html"
+    },
+    "https://therecord.media/china-anthropic-mythos-kimi": {
+      "guid": "https://therecord.media/china-anthropic-mythos-kimi",
+      "fuente": "The Record",
+      "titulo": "Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find",
+      "fecha_publicacion_iso": "2026-12-09T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-chinese-open-weight-ai-model-matches-anthropics-mythos-at-ha-73e090e8.html"
+    },
+    "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/": {
+      "guid": "6b184e59d908f3fa1e5fbba8",
+      "fuente": "Wired - Security",
+      "titulo": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "fecha_publicacion_iso": "2026-12-09T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-the-malware-iran-used-to-hack-us-water-utilities-was-disrupt-7e8e166a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/github-infostealer-campaign-mops-stealer/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393651",
+      "fuente": "Help Net Security",
+      "titulo": "Hackers stockpiled hundreds of GitHub accounts for months before flooding the site with malware",
+      "fecha_publicacion_iso": "2026-12-09T12:50:53+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-hackers-stockpiled-hundreds-of-github-accounts-for-months-be-2d225fb8.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/pomeroy-technologies-smartcyber/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393670",
+      "fuente": "Help Net Security",
+      "titulo": "Pomeroy’s SmartCyber pairs AI-driven incident response with human oversight",
+      "fecha_publicacion_iso": "2026-12-09T12:43:36+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-pomeroys-smartcyber-pairs-ai-driven-incident-response-with-h-71537623.html"
+    },
+    "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/": {
+      "guid": "https://www.securityweek.com/?p=51335",
+      "fuente": "SecurityWeek",
+      "titulo": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+      "fecha_publicacion_iso": "2026-12-09T12:41:11+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-cobalt-strike-licenses-revoked-after-mysterious-fortra-secur-abac4723.html"
+    },
+    "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html": {
+      "guid": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+      "fecha_publicacion_iso": "2026-12-09T12:40:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-researchers-chain-four-gvisor-flaws-to-escape-container-sand-5c89b66a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/zscaler-ai-security-innovations/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393665",
+      "fuente": "Help Net Security",
+      "titulo": "Zscaler gives security teams a way to retrace AI agent actions after an incident",
+      "fecha_publicacion_iso": "2026-12-09T12:35:51+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-zscaler-gives-security-teams-a-way-to-retrace-ai-agent-actio-3c864908.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/inventariocriptograficoinicialpqc.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2644267247311515931",
+      "fuente": "Segu-Info",
+      "titulo": "Preparación para la transición a la criptografía poscuántica (2 de...)",
+      "fecha_publicacion_iso": "2026-12-09T12:32:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-preparacion-para-la-transicion-a-la-criptografia-poscuantica-c825a21a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/sophos-appliance-integrity-monitoring/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393657",
+      "fuente": "Help Net Security",
+      "titulo": "Sophos offers kernel-level security monitoring to Linux appliance manufacturers",
+      "fecha_publicacion_iso": "2026-12-09T12:26:26+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-sophos-offers-kernel-level-security-monitoring-to-linux-appl-18383c4a.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-siemens": {
+      "guid": "714703 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Siemens",
+      "fecha_publicacion_iso": "2026-12-09T12:21:12+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-siemens-c1ef4db1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/red-hat-ai-3-6/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393645",
+      "fuente": "Help Net Security",
+      "titulo": "Red Hat AI 3.6 adds sandboxes and access controls for autonomous agents",
+      "fecha_publicacion_iso": "2026-12-09T12:17:15+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-red-hat-ai-3-6-adds-sandboxes-and-access-controls-for-autono-415df3d1.html"
+    },
+    "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534": {
+      "guid": "https://www.theregister.com/a/5315534",
+      "fuente": "The Register - Security",
+      "titulo": "UK plans new powers to keep suspected hackers on a tight leash",
+      "fecha_publicacion_iso": "2026-12-09T12:01:23+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-lea-81fe9c8f.html"
+    },
+    "https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/": {
+      "guid": "6b157bcfd2f3cd84562bc2bb",
+      "fuente": "Wired - Security",
+      "titulo": "He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter",
+      "fecha_publicacion_iso": "2026-12-09T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-s-3c0a248d.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft resolves SQL Server issues caused by Windows updates",
+      "fecha_publicacion_iso": "2026-12-09T11:56:28+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-resolves-sql-server-issues-caused-by-windows-updat-5f31af36.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393640",
+      "fuente": "Help Net Security",
+      "titulo": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
+      "fecha_publicacion_iso": "2026-12-09T11:55:32+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-transmit-security-brings-real-time-ai-agent-authorization-to-a91b4ee4.html"
+    },
+    "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/": {
+      "guid": "https://www.securityweek.com/?p=51331",
+      "fuente": "SecurityWeek",
+      "titulo": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+      "fecha_publicacion_iso": "2026-12-09T11:30:21+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-chrome-firefox-updates-patch-387-vulnerabilities-a2e151f5.html"
+    },
+    "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "The Top 5 Predictions for AI Penetration Testing in 2027",
+      "fecha_publicacion_iso": "2026-12-09T11:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-the-top-5-predictions-for-ai-penetration-testing-in-2027-e1edf236.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-5": {
+      "guid": "714702 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de HPE",
+      "fecha_publicacion_iso": "2026-12-09T11:10:37+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-hpe-732a93d7.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+      "fecha_publicacion_iso": "2026-12-09T11:07:42+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-hackers-poison-wordpress-plugin-notification-feeds-to-plant-1726a447.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-ivanti-6": {
+      "guid": "714701 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Ivanti",
+      "fecha_publicacion_iso": "2026-12-09T11:06:34+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-ivanti-b19dc828.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mediatek-2": {
+      "guid": "714700 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de MediaTek",
+      "fecha_publicacion_iso": "2026-12-09T11:02:29+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-mediatek-b717ec09.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "fuente": "BleepingComputer",
+      "titulo": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "fecha_publicacion_iso": "2026-12-09T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-emperador-ransomware-uses-new-systemkiller-tool-to-disable-s-53ea0e98.html"
+    },
+    "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/": {
+      "guid": "https://cyberscoop.com/systemkiller-byovd-tool-emperador-ransomware-symantec/",
+      "fuente": "CyberScoop",
+      "titulo": "Emperador ransomware uses new SystemKiller tool to disable security",
+      "fecha_publicacion_iso": "2026-12-09T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-emperador-ransomware-uses-new-systemkiller-tool-to-disable-s-53ea0e98.html"
+    },
+    "https://cyberscoop.com/post-quantum-cryptography-crypto-agility-virtru-op-ed/": {
+      "guid": "https://cyberscoop.com/?p=91889",
+      "fuente": "CyberScoop",
+      "titulo": "Post-quantum cryptography is not the finish line",
+      "fecha_publicacion_iso": "2026-12-09T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-post-quantum-cryptography-is-not-the-finish-line-44293f61.html"
+    },
+    "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/": {
+      "guid": "https://www.securityweek.com/?p=51328",
+      "fuente": "SecurityWeek",
+      "titulo": "Cyberattacks Hit Several Munich Re Group Companies",
+      "fecha_publicacion_iso": "2026-12-09T10:54:02+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-cyberattacks-hit-several-munich-re-group-companies-f4b69977.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-android-diciembre-2026": {
+      "guid": "714699 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Boletín de seguridad de Android: diciembre 2026",
+      "fecha_publicacion_iso": "2026-12-09T10:52:43+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-boletin-de-seguridad-de-android-diciembre-2026-a0feb5e8.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "fuente": "BleepingComputer",
+      "titulo": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "fecha_publicacion_iso": "2026-12-09T10:50:25+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw-b71f0a25.html"
+    },
+    "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/": {
+      "guid": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
+      "fuente": "SecurityWeek",
+      "titulo": "Ivanti warns of max-severity ITSM remote code execution flaw",
+      "fecha_publicacion_iso": "2026-12-09T10:50:25+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw-b71f0a25.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-teamcity-premises-de-jetbrains": {
+      "guid": "714698 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Omisión de autenticación en TeamCity On-Premises de JetBrains",
+      "fecha_publicacion_iso": "2026-12-09T10:47:20+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-omision-de-autenticacion-en-teamcity-on-premises-de-jetbrain-e084c4bc.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-whatsup-gold-de-progress": {
+      "guid": "714694 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en WhatsUp Gold de Progress",
+      "fecha_publicacion_iso": "2026-12-09T10:04:46+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-whatsup-gold-de-progress-830ded99.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-watchguard": {
+      "guid": "714693 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de WatchGuard",
+      "fecha_publicacion_iso": "2026-12-09T10:01:15+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-watchguard-14850718.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-sap": {
+      "guid": "714692 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de SAP",
+      "fecha_publicacion_iso": "2026-12-09T09:54:36+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-multiples-vulnerabilidades-en-productos-de-sap-48dda77f.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft fixes boot issues caused by recent Windows updates",
+      "fecha_publicacion_iso": "2026-12-09T09:44:22+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-fixes-boot-issues-caused-by-recent-windows-updates-80f8fe46.html"
+    },
+    "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/": {
+      "guid": "https://www.securityweek.com/?p=51323",
+      "fuente": "SecurityWeek",
+      "titulo": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+      "fecha_publicacion_iso": "2026-12-09T09:11:10+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vuln-ee4180b5.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "fuente": "BleepingComputer",
+      "titulo": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+      "fecha_publicacion_iso": "2026-12-09T08:25:38+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway-904d25cb.html"
+    },
+    "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html": {
+      "guid": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "fuente": "The Hacker News",
+      "titulo": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+      "fecha_publicacion_iso": "2026-12-09T07:04:21+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-iis2bleed-researchers-turn-7-5-rated-windows-flaw-into-unaut-6348a635.html"
+    },
+    "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-microsoft-0": {
+      "guid": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-microsoft-0",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/": {
+      "guid": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+      "fuente": "SecurityWeek",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
+      "fuente": "Help Net Security",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/nemesiis-vulnerabilidad-critica-en.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/nemesiis-vulnerabilidad-critica-en.html",
+      "fuente": "Segu-Info",
+      "titulo": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+      "fecha_publicacion_iso": "2026-12-09T06:42:54+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-critical-asp-net-flaw-9-8-enabling-unauthe-134cf6f5.html"
+    },
+    "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html": {
+      "guid": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+      "fecha_publicacion_iso": "2026-12-09T06:22:36+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-microsoft-patches-record-1-329-security-flaws-as-hackers-act-694b664b.html"
+    },
+    "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html": {
+      "guid": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+      "fuente": "The Hacker News",
+      "titulo": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+      "fecha_publicacion_iso": "2026-12-09T06:22:09+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-ivanti-sap-and-watchguard-patch-critical-flaws-including-thr-31259a41.html"
+    },
+    "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472": {
+      "guid": "https://www.theregister.com/a/5315472",
+      "fuente": "The Register - Security",
+      "titulo": "OpenWrt shrinks security support window, citing its small and part-time team",
+      "fecha_publicacion_iso": "2026-12-09T06:17:35+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-openwrt-shrinks-security-support-window-citing-its-small-and-1b0613e4.html"
+    },
+    "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "fecha_publicacion_iso": "2026-12-09T04:52:38+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-anthropic-bans-use-of-claude-ai-to-develop-new-attacks-on-wi-2e324e01.html"
+    },
+    "https://therecord.media/uk-national-cyber-action-plan": {
+      "guid": "https://therecord.media/uk-national-cyber-action-plan",
+      "fuente": "The Record",
+      "titulo": "UK launches long-delayed National Cyber Action Plan",
+      "fecha_publicacion_iso": "2026-12-09T00:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
+      "ruta_noticia": "/noticia/2026-12-09-uk-launches-long-delayed-national-cyber-action-plan-daf1d7ce.html"
     }
   }
 }
