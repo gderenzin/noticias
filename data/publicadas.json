@@ -40559,6 +40559,286 @@
       "fecha_publicacion_iso": "2026-12-09T00:00:00+00:00",
       "fecha_agregada_iso": "2026-12-09T19:09:49.905534+00:00",
       "ruta_noticia": "/noticia/2026-12-09-uk-launches-long-delayed-national-cyber-action-plan-daf1d7ce.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/hp-wolf-for-ai/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393778",
+      "fuente": "Help Net Security",
+      "titulo": "HP Wolf for AI isolates rogue AI agents and exposes shadow AI on PCs",
+      "fecha_publicacion_iso": "2026-12-10T08:43:11+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-hp-wolf-for-ai-isolates-rogue-ai-agents-and-exposes-shadow-a-6cb72992.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft confirms Bluetooth issues after December Windows updates",
+      "fecha_publicacion_iso": "2026-12-10T08:40:20+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-microsoft-confirms-bluetooth-issues-after-december-windows-u-f42e019d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393772",
+      "fuente": "Help Net Security",
+      "titulo": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
+      "fecha_publicacion_iso": "2026-12-10T08:33:50+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-hirundos-activationguard-detects-prompt-injection-and-cyber-3ac6e072.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/validacion-incorrecta-de-certificados-x509-en-mbed-tls": {
+      "guid": "716203 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Validación incorrecta de certificados X.509 en Mbed TLS",
+      "fecha_publicacion_iso": "2026-12-10T08:31:57+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-validacion-incorrecta-de-certificados-x-509-en-mbed-tls-2843f6b5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/netskope-skylight-agent-action-control/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393765",
+      "fuente": "Help Net Security",
+      "titulo": "Netskope Skylight blocks risky AI agent actions on endpoints",
+      "fecha_publicacion_iso": "2026-12-10T08:28:44+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-netskope-skylight-blocks-risky-ai-agent-actions-on-endpoints-72834405.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
+      "fuente": "BleepingComputer",
+      "titulo": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "fecha_publicacion_iso": "2026-12-10T08:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-texas-maryland-confirm-cyber-incidents-as-unemployment-sites-081b0cf5.html"
+    },
+    "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/": {
+      "guid": "6b1837cd7ef330d81ae2ef3b",
+      "fuente": "Wired - Security",
+      "titulo": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+      "fecha_publicacion_iso": "2026-12-10T08:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-the-passport-data-of-world-leaders-was-exposed-by-flaws-in-b-62dc4d6d.html"
+    },
+    "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html": {
+      "guid": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+      "fecha_publicacion_iso": "2026-12-10T07:27:01+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-apache-patches-critical-http-2-flaw-that-could-allow-rce-on-921bc830.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/product-showcase-tenzir-security-data-pipeline-platform/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393474",
+      "fuente": "Help Net Security",
+      "titulo": "Product showcase: Tenzir gives analysts and AI agents clean, complete security data",
+      "fecha_publicacion_iso": "2026-12-10T07:00:38+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-product-showcase-tenzir-gives-analysts-and-ai-agents-clean-c-9c413f73.html"
+    },
+    "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html": {
+      "guid": "https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html",
+      "fuente": "The Hacker News",
+      "titulo": "Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw",
+      "fecha_publicacion_iso": "2026-12-10T06:41:22+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-attackers-target-ivanti-itsm-just-one-day-after-patch-releas-5023c3ac.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393438",
+      "fuente": "Help Net Security",
+      "titulo": "AI-written CUDA kernels can pass their tests and still be unsafe",
+      "fecha_publicacion_iso": "2026-12-10T06:30:25+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-ai-written-cuda-kernels-can-pass-their-tests-and-still-be-un-f92854da.html"
+    },
+    "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html": {
+      "guid": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "fuente": "The Hacker News",
+      "titulo": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "fecha_publicacion_iso": "2026-12-10T06:25:53+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-f5-warns-of-two-actively-exploited-flaws-including-critical-d9556e38.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "fecha_publicacion_iso": "2026-12-10T06:20:08+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-hackers-exploit-cisco-secure-email-gateway-flaw-that-can-gra-22666251.html"
+    },
+    "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/": {
+      "guid": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+      "fuente": "SecurityWeek",
+      "titulo": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+      "fecha_publicacion_iso": "2026-12-10T06:20:08+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-hackers-exploit-cisco-secure-email-gateway-flaw-that-can-gra-22666251.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/nudge-security-adaptive-risk-management/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393525",
+      "fuente": "Help Net Security",
+      "titulo": "Third-party risk doesn’t stand still. Your vendor review process shouldn’t either",
+      "fecha_publicacion_iso": "2026-12-10T06:00:05+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-third-party-risk-doesnt-stand-still-your-vendor-review-proce-a9d34e02.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/tensorflow-2-22-released/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393726",
+      "fuente": "Help Net Security",
+      "titulo": "TensorFlow 2.22: What’s new and what breaks",
+      "fecha_publicacion_iso": "2026-12-10T05:50:25+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-tensorflow-2-22-whats-new-and-what-breaks-42953700.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/ai-agent-oversight-issues/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393299",
+      "fuente": "Help Net Security",
+      "titulo": "Just 7% of organizations using AI agents can track, stop and identify them",
+      "fecha_publicacion_iso": "2026-12-10T05:30:37+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-just-7-of-organizations-using-ai-agents-can-track-stop-and-i-86c72d3e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/10/mend-io-ai-assisted-coding-security-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393555",
+      "fuente": "Help Net Security",
+      "titulo": "At most companies AppSec teams aren’t the ones securing AI features",
+      "fecha_publicacion_iso": "2026-12-10T05:00:33+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-at-most-companies-appsec-teams-arent-the-ones-securing-ai-fe-3c991c62.html"
+    },
+    "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760": {
+      "guid": "https://www.theregister.com/a/5315760",
+      "fuente": "The Register - Security",
+      "titulo": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+      "fecha_publicacion_iso": "2026-12-10T02:21:12+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-australian-minister-likens-cyberattacks-to-wildfires-managea-de923143.html"
+    },
+    "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739": {
+      "guid": "https://www.theregister.com/a/5315739",
+      "fuente": "The Register - Security",
+      "titulo": "Nvidia blames ransomware gang's leak on third-party supplier",
+      "fecha_publicacion_iso": "2026-12-10T00:08:44+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-nvidia-blames-ransomware-gang-s-leak-on-third-party-supplier-494c3d38.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+      "fuente": "BleepingComputer",
+      "titulo": "HashiCorp confirms Terraform cloud breach, suspends services",
+      "fecha_publicacion_iso": "2026-12-09T23:05:10+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-hashicorp-confirms-terraform-cloud-breach-suspends-services-022dcbb7.html"
+    },
+    "http://www.elladodelmal.com/2026/12/de-hacker-hacker-jose-torres-vs-fran.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-6073406513629197114",
+      "fuente": "El Lado del Mal",
+      "titulo": "De Hacker a Hacker: Jose Torres vs. Fran Ramírez",
+      "fecha_publicacion_iso": "2026-12-09T23:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-de-hacker-a-hacker-jose-torres-vs-fran-ramirez-4e498feb.html"
+    },
+    "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/": {
+      "guid": "https://www.securityweek.com/?p=51349",
+      "fuente": "SecurityWeek",
+      "titulo": "The Hidden Cost of Bias in Cybersecurity",
+      "fecha_publicacion_iso": "2026-12-09T23:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-the-hidden-cost-of-bias-in-cybersecurity-e21152bc.html"
+    },
+    "https://cyberscoop.com/stop-csam-act-ndaa-encryption-section-230-hawley-durbin/": {
+      "guid": "https://cyberscoop.com/?p=91912",
+      "fuente": "CyberScoop",
+      "titulo": "Advocates press Congress to include Stop CSAM Act in defense bill",
+      "fecha_publicacion_iso": "2026-12-09T22:19:22+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-advocates-press-congress-to-include-stop-csam-act-in-defense-ab24608a.html"
+    },
+    "https://therecord.media/supreme-court-1988-vppa-online-video-ruling": {
+      "guid": "https://therecord.media/supreme-court-1988-vppa-online-video-ruling",
+      "fuente": "The Record",
+      "titulo": "1988 VHS rental privacy law can apply to online video consumers, high court rules",
+      "fecha_publicacion_iso": "2026-12-09T21:32:00+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-1988-vhs-rental-privacy-law-can-apply-to-online-video-consum-adc3903a.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
+      "fuente": "Dark Reading",
+      "titulo": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+      "fecha_publicacion_iso": "2026-12-09T21:14:07+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-fortra-confirms-cobalt-strike-disruption-was-a-cyberattack-06df7ce7.html"
+    },
+    "https://cyberscoop.com/nemesiis-cve-2026-142748-microsoft-aspnet-vulnerability-exploited/": {
+      "guid": "https://cyberscoop.com/?p=91908",
+      "fuente": "CyberScoop",
+      "titulo": "NemesIIS is living up to its name: Hackers are scanning servers for latest Microsoft vulnerability",
+      "fecha_publicacion_iso": "2026-12-09T21:04:30+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-nemesiis-is-living-up-to-its-name-hackers-are-scanning-serve-29ae6457.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Bare metal host Latitude.sh breach led to customer server hacks",
+      "fecha_publicacion_iso": "2026-12-09T20:57:15+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-bare-metal-host-latitude-sh-breach-led-to-customer-server-ha-c85185f5.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+      "fuente": "BleepingComputer",
+      "titulo": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+      "fecha_publicacion_iso": "2026-12-09T20:11:08+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-clickfix-attacks-install-opencode-ai-agent-to-steal-victims-ec4d3306.html"
+    },
+    "https://cyberscoop.com/fisa-section-702-reauthorization-congress-jay-clayton-trump/": {
+      "guid": "https://cyberscoop.com/?p=91904",
+      "fuente": "CyberScoop",
+      "titulo": "Congress races to act on CISA 2015 extension, defense cyber provisions, surveillance powers",
+      "fecha_publicacion_iso": "2026-12-09T20:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-congress-races-to-act-on-cisa-2015-extension-defense-cyber-p-3805b037.html"
+    },
+    "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record": {
+      "guid": "https://therecord.media/microsoft-nemesiis-bug-another-patch-tuesday-record",
+      "fuente": "The Record",
+      "titulo": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "fecha_publicacion_iso": "2026-12-09T19:51:56+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-defenders-warn-of-nemesiis-as-microsoft-breaks-another-patch-71c51444.html"
+    },
+    "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704": {
+      "guid": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704",
+      "fuente": "The Register - Security",
+      "titulo": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "fecha_publicacion_iso": "2026-12-09T19:51:56+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-defenders-warn-of-nemesiis-as-microsoft-breaks-another-patch-71c51444.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/iis2bleed-investigadores-convierten-una.html",
+      "fuente": "Segu-Info",
+      "titulo": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "fecha_publicacion_iso": "2026-12-09T19:51:56+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-defenders-warn-of-nemesiis-as-microsoft-breaks-another-patch-71c51444.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
+      "fuente": "Dark Reading",
+      "titulo": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "fecha_publicacion_iso": "2026-12-09T19:51:56+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-defenders-warn-of-nemesiis-as-microsoft-breaks-another-patch-71c51444.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Defenders warn of ‘NemesIIS’ as Microsoft breaks another Patch Tuesday record",
+      "fecha_publicacion_iso": "2026-12-09T19:51:56+00:00",
+      "fecha_agregada_iso": "2026-12-10T09:37:17.660112+00:00",
+      "ruta_noticia": "/noticia/2026-12-10-defenders-warn-of-nemesiis-as-microsoft-breaks-another-patch-71c51444.html"
     }
   }
 }
