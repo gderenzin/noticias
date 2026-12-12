@@ -41839,6 +41839,94 @@
       "fecha_publicacion_iso": "2026-12-10T09:04:55+00:00",
       "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
       "ruta_noticia": "/noticia/2026-12-11-inyeccion-de-codigo-en-secure-email-gateway-de-cisco-4205fd3f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "fuente": "BleepingComputer",
+      "titulo": "EVE Online data breach exposes players' real-world identities",
+      "fecha_publicacion_iso": "2026-12-12T17:50:56+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-eve-online-data-breach-exposes-players-real-world-identities-d39a5d4b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "fuente": "BleepingComputer",
+      "titulo": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "fecha_publicacion_iso": "2026-12-12T15:16:54+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout-eb2a7f88.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "fuente": "BleepingComputer",
+      "titulo": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "fecha_publicacion_iso": "2026-12-12T14:10:19+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-mobile-apps-are-on-the-front-line-of-financial-cybercrime-45b7d51f.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/billeteras-ledger-de-bitcoin-con.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5129348027479230233",
+      "fuente": "Segu-Info",
+      "titulo": "Billeteras Ledger de Bitcoin con direcciones Taproot \"bc1p\" vaciadas",
+      "fecha_publicacion_iso": "2026-12-12T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-billeteras-ledger-de-bitcoin-con-direcciones-taproot-bc1p-va-52d8feca.html"
+    },
+    "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/": {
+      "guid": "6b1c2b2940c48cf81b013fa3",
+      "fuente": "Wired - Security",
+      "titulo": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "fecha_publicacion_iso": "2026-12-12T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-ai-security-risks-have-created-a-closing-window-of-peril-438868b7.html"
+    },
+    "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html": {
+      "guid": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "fuente": "The Hacker News",
+      "titulo": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "fecha_publicacion_iso": "2026-12-12T11:48:35+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-ledger-urges-affected-users-to-move-funds-as-signing-flaw-ri-eb9f99f2.html"
+    },
+    "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html": {
+      "guid": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "fuente": "The Hacker News",
+      "titulo": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "fecha_publicacion_iso": "2026-12-12T10:53:27+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-hashicorp-confirms-hcp-terraform-breach-impacted-customers-a-9fa45440.html"
+    },
+    "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html": {
+      "guid": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "fuente": "The Hacker News",
+      "titulo": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "fecha_publicacion_iso": "2026-12-12T10:10:06+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-a998381d.html"
+    },
+    "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/": {
+      "guid": "https://www.securityweek.com/?p=51421",
+      "fuente": "SecurityWeek",
+      "titulo": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "fecha_publicacion_iso": "2026-12-12T10:06:50+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-0bfc6bbd.html"
+    },
+    "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html": {
+      "guid": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "fecha_publicacion_iso": "2026-12-12T09:44:28+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-microsoft-details-shadowwraith-windows-backdoor-that-compile-d304b035.html"
+    },
+    "http://www.elladodelmal.com/2026/12/deepthinking-con-spotify-sobre-el-lado.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-3188794025708963570",
+      "fuente": "El Lado del Mal",
+      "titulo": "DeepThinking con Spotify sobre El lado del mal",
+      "fecha_publicacion_iso": "2026-12-12T02:51:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
+      "ruta_noticia": "/noticia/2026-12-12-deepthinking-con-spotify-sobre-el-lado-del-mal-0b5a0284.html"
     }
   }
 }
