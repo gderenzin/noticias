@@ -41319,6 +41319,526 @@
       "fecha_publicacion_iso": "2026-12-10T09:44:22+00:00",
       "fecha_agregada_iso": "2026-12-11T06:41:48.596589+00:00",
       "ruta_noticia": "/noticia/2026-12-11-cisco-warns-of-new-secure-email-gateway-zero-day-exploited-i-c7bf1a67.html"
+    },
+    "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies": {
+      "guid": "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+      "fuente": "The Record",
+      "titulo": "CISA failed to test cyber tools deployed to nearly 100 federal agencies, DHS watchdog says",
+      "fecha_publicacion_iso": "2026-12-11T21:22:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-cisa-failed-to-test-cyber-tools-deployed-to-nearly-100-feder-170d055c.html"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228": {
+      "guid": "https://www.theregister.com/a/5316228",
+      "fuente": "The Register - Security",
+      "titulo": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "fecha_publicacion_iso": "2026-12-11T21:14:28+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-cc911b58.html"
+    },
+    "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4": {
+      "guid": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "fuente": "Dark Reading",
+      "titulo": "International Police Take Down Chaos Ransomware, Arrest 4",
+      "fecha_publicacion_iso": "2026-12-11T21:13:30+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-international-police-take-down-chaos-ransomware-arrest-4-7576f241.html"
+    },
+    "https://therecord.media/principal-investments-cyberattack-disruption-for-customers": {
+      "guid": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "fuente": "The Record",
+      "titulo": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
+      "fecha_publicacion_iso": "2026-12-11T21:02:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-cyberattack-on-investment-giant-principal-bars-millions-from-8df47c6e.html"
+    },
+    "https://therecord.media/nasem-report-rejects-idea-cyber-force": {
+      "guid": "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+      "fuente": "The Record",
+      "titulo": "Think tank rejects idea of Cyber Force, saying it would ‘create new seams’",
+      "fecha_publicacion_iso": "2026-12-11T19:44:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-think-tank-rejects-idea-of-cyber-force-saying-it-would-creat-9def35a3.html"
+    },
+    "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/": {
+      "guid": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+      "fuente": "BleepingComputer",
+      "titulo": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+      "fecha_publicacion_iso": "2026-12-11T19:28:28+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-30ed5b6c.html"
+    },
+    "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident": {
+      "guid": "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+      "fuente": "The Record",
+      "titulo": "US Labor Department coordinating with states after cyberattacks on unemployment systems",
+      "fecha_publicacion_iso": "2026-12-11T18:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-us-labor-department-coordinating-with-states-after-cyberatta-2c53f46b.html"
+    },
+    "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist": {
+      "guid": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
+      "fuente": "Dark Reading",
+      "titulo": "GitHub Tightens Security For Development Workflows, But Threats Persist",
+      "fecha_publicacion_iso": "2026-12-11T18:24:17+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-github-tightens-security-for-development-workflows-but-threa-9a083be7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Czech government shuts down IT systems to contain cyberattack",
+      "fecha_publicacion_iso": "2026-12-11T18:20:25+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-czech-government-shuts-down-it-systems-to-contain-cyberattac-3e6a960f.html"
+    },
+    "https://cyberscoop.com/usps-inspector-general-report-mail-in-ballot-rejection-rules/": {
+      "guid": "https://cyberscoop.com/?p=91951",
+      "fuente": "CyberScoop",
+      "titulo": "Inspector General validates USPS whistleblower allegations on mail ballots",
+      "fecha_publicacion_iso": "2026-12-11T17:51:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-inspector-general-validates-usps-whistleblower-allegations-o-1e5a6d0b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+      "fuente": "BleepingComputer",
+      "titulo": "Unpatched critical orjson Python library flaws allow code execution",
+      "fecha_publicacion_iso": "2026-12-11T17:48:35+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-unpatched-critical-orjson-python-library-flaws-allow-code-ex-77674185.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "fuente": "BleepingComputer",
+      "titulo": "FL Studio tells users 'please update' to fix code execution flaw",
+      "fecha_publicacion_iso": "2026-12-11T17:30:58+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-fl-studio-tells-users-please-update-to-fix-code-execution-fl-8102d41c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "fuente": "BleepingComputer",
+      "titulo": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+      "fecha_publicacion_iso": "2026-12-11T17:09:20+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-police-seize-chaos-ransomware-sites-confirm-link-to-blacksui-3dc86ab7.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+      "fecha_publicacion_iso": "2026-12-11T16:41:37+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-hackers-exploit-critical-vite-flaw-to-deploy-havoc-via-shell-ebb69547.html"
+    },
+    "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare": {
+      "guid": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "fuente": "The Record",
+      "titulo": "Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+      "fecha_publicacion_iso": "2026-12-11T16:28:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-vulnerabilities-in-six-countries-immigration-systems-allow-b-d2ceeede.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/preparacion-para-la-transicion-la_01348012177.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-262639922290018717",
+      "fuente": "Segu-Info",
+      "titulo": "Preparación para la transición a la criptografía poscuántica (3 de 3)",
+      "fecha_publicacion_iso": "2026-12-11T16:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-preparacion-para-la-transicion-a-la-criptografia-poscuantica-fef4791a.html"
+    },
+    "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143": {
+      "guid": "https://www.theregister.com/a/5316143",
+      "fuente": "The Register - Security",
+      "titulo": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "fecha_publicacion_iso": "2026-12-11T15:48:14+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-shinyhunters-fbi-data-raid-affected-100-000-people-congressm-db475f85.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "fuente": "BleepingComputer",
+      "titulo": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+      "fecha_publicacion_iso": "2026-12-11T15:48:14+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-shinyhunters-fbi-data-raid-affected-100-000-people-congressm-db475f85.html"
+    },
+    "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/": {
+      "guid": "https://www.securityweek.com/?p=51412",
+      "fuente": "SecurityWeek",
+      "titulo": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
+      "fecha_publicacion_iso": "2026-12-11T15:25:18+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-in-other-news-cyber-command-hack-celebrity-passports-exposed-4a02f970.html"
+    },
+    "https://cyberscoop.com/senate-homeland-security-approves-kirsten-davies-michael-losapio/": {
+      "guid": "https://cyberscoop.com/?p=91940",
+      "fuente": "CyberScoop",
+      "titulo": "National Cyber Director, CISA nominees pass Senate committee",
+      "fecha_publicacion_iso": "2026-12-11T15:18:56+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-national-cyber-director-cisa-nominees-pass-senate-committee-66df5494.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "fuente": "BleepingComputer",
+      "titulo": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+      "fecha_publicacion_iso": "2026-12-11T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-telecom-is-a-production-system-closing-the-enterprise-securi-23ad25e8.html"
+    },
+    "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/": {
+      "guid": "https://www.securityweek.com/?p=51409",
+      "fuente": "SecurityWeek",
+      "titulo": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?",
+      "fecha_publicacion_iso": "2026-12-11T14:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-your-board-knows-the-cybersecurity-budget-does-it-know-the-r-1e4f0174.html"
+    },
+    "https://olartemoure.com/rendicion-de-cuentas-sic/": {
+      "guid": "https://olartemoure.com/?p=4432379",
+      "fuente": "OlarteMoure (Colombia)",
+      "titulo": "Rendición de cuentas de la SIC: retos y balance de gestión",
+      "fecha_publicacion_iso": "2026-12-11T14:01:21+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-rendicion-de-cuentas-de-la-sic-retos-y-balance-de-gestion-a62c4306.html"
+    },
+    "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083": {
+      "guid": "https://www.theregister.com/a/5316083",
+      "fuente": "The Register - Security",
+      "titulo": "VIP passports exposed by Swiss cheese border security",
+      "fecha_publicacion_iso": "2026-12-11T14:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-vip-passports-exposed-by-swiss-cheese-border-security-f14eb58d.html"
+    },
+    "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/": {
+      "guid": "https://www.securityweek.com/?p=51405",
+      "fuente": "SecurityWeek",
+      "titulo": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption",
+      "fecha_publicacion_iso": "2026-12-11T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-m-2b7c6bbb.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393957",
+      "fuente": "Help Net Security",
+      "titulo": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+      "fecha_publicacion_iso": "2026-12-11T13:10:05+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-tricking-offensive-ai-agents-into-wasting-time-playing-video-dc6e8882.html"
+    },
+    "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/": {
+      "guid": "https://krebsonsecurity.com/?p=74753",
+      "fuente": "Krebs on Security",
+      "titulo": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "fecha_publicacion_iso": "2026-12-11T13:07:34+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model-54802469.html"
+    },
+    "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html": {
+      "guid": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+      "fuente": "The Hacker News",
+      "titulo": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
+      "fecha_publicacion_iso": "2026-12-11T12:40:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-inside-pentera-apps-how-an-ai-agent-reasons-through-an-attac-890cda00.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/grafana-labs-specialized-ai-models/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393970",
+      "fuente": "Help Net Security",
+      "titulo": "Grafana Labs debuts AI models to investigate outages and catch silent agent failures",
+      "fecha_publicacion_iso": "2026-12-11T12:38:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-grafana-labs-debuts-ai-models-to-investigate-outages-and-cat-cf5e3640.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/sembi-aspm/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393964",
+      "fuente": "Help Net Security",
+      "titulo": "Sembi ASPM scans code and config files for exposed credentials",
+      "fecha_publicacion_iso": "2026-12-11T12:22:50+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-sembi-aspm-scans-code-and-config-files-for-exposed-credentia-f0d57ceb.html"
+    },
+    "https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/": {
+      "guid": "https://www.securityweek.com/?p=51400",
+      "fuente": "SecurityWeek",
+      "titulo": "Authorities Dismantle Chaos Ransomware Infrastructure",
+      "fecha_publicacion_iso": "2026-12-11T12:15:28+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-authorities-dismantle-chaos-ransomware-infrastructure-3049ecb4.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/tuxcare-pulse/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393953",
+      "fuente": "Help Net Security",
+      "titulo": "TuxCare Pulse flags new vulnerabilities in software teams have already shipped",
+      "fecha_publicacion_iso": "2026-12-11T12:13:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-tuxcare-pulse-flags-new-vulnerabilities-in-software-teams-ha-1206da0c.html"
+    },
+    "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51394",
+      "fuente": "SecurityWeek",
+      "titulo": "Avant Data Breach Impacts Close to 11 Million People",
+      "fecha_publicacion_iso": "2026-12-11T11:54:55+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-avant-data-breach-impacts-close-to-11-million-people-4939b721.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "fuente": "BleepingComputer",
+      "titulo": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "fecha_publicacion_iso": "2026-12-11T10:58:58+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-github-says-hackers-breached-4-300-internal-repos-in-may-inc-66a25230.html"
+    },
+    "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html": {
+      "guid": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "fuente": "The Hacker News",
+      "titulo": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "fecha_publicacion_iso": "2026-12-11T10:58:58+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-github-says-hackers-breached-4-300-internal-repos-in-may-inc-66a25230.html"
+    },
+    "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/": {
+      "guid": "https://www.securityweek.com/github-confirms-customer-data-stolen-in-may-cyberattack/",
+      "fuente": "SecurityWeek",
+      "titulo": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "fecha_publicacion_iso": "2026-12-11T10:58:58+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-github-says-hackers-breached-4-300-internal-repos-in-may-inc-66a25230.html"
+    },
+    "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/": {
+      "guid": "https://www.securityweek.com/?p=51392",
+      "fuente": "SecurityWeek",
+      "titulo": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+      "fecha_publicacion_iso": "2026-12-11T10:42:05+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerab-968842a2.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios": {
+      "guid": "9db257c7-bb70-4d20-b9c9-7a43300ccde1",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias",
+      "fecha_publicacion_iso": "2026-12-11T10:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-las-autoridades-de-proteccion-de-datos-acuerdan-criterios-co-ab6f12d8.html"
+    },
+    "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692": {
+      "guid": "https://www.theregister.com/a/5315692",
+      "fuente": "The Register - Security",
+      "titulo": "GAIA-X needs a product, a price, and a support desk. Fast",
+      "fecha_publicacion_iso": "2026-12-11T10:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-gaia-x-needs-a-product-a-price-and-a-support-desk-fast-aba20bd7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+      "fuente": "BleepingComputer",
+      "titulo": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-11T09:34:17+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-f5-warns-of-big-ip-apm-ai-security-zero-days-exploited-in-at-5d221824.html"
+    },
+    "https://www.securityweek.com/intels-etherscape-attack-turns-network-cards-into-a-vm-escape-route/": {
+      "guid": "https://www.securityweek.com/?p=51390",
+      "fuente": "SecurityWeek",
+      "titulo": "Intel’s Etherscape Attack Turns Network Cards Into a VM Escape Route",
+      "fecha_publicacion_iso": "2026-12-11T09:33:14+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-intels-etherscape-attack-turns-network-cards-into-a-vm-escap-b002b836.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393915",
+      "fuente": "Help Net Security",
+      "titulo": "Microsoft Entra gives admins a way to block unwanted identity changes",
+      "fecha_publicacion_iso": "2026-12-11T09:32:40+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-microsoft-entra-gives-admins-a-way-to-block-unwanted-identit-8ccced7c.html"
+    },
+    "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html": {
+      "guid": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "fuente": "The Hacker News",
+      "titulo": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
+      "fecha_publicacion_iso": "2026-12-11T09:19:37+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-sharepoint-0-day-exploited-2-months-pre-patch-netscaler-hit-1108d4cb.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-0": {
+      "guid": "717075 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Web Help Desk de SolarWinds",
+      "fecha_publicacion_iso": "2026-12-11T09:08:13+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-multiples-vulnerabilidades-en-web-help-desk-de-solarwinds-14293305.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/resolucion-incorrecta-de-rutas-equivalentes-en-internet-information-services-de": {
+      "guid": "717073 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/": {
+      "guid": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
+      "fuente": "SecurityWeek",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/parche-de-emergencia-para-otra.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/parche-de-emergencia-para-otra.html",
+      "fuente": "Segu-Info",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "fuente": "Help Net Security",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+      "fuente": "The Hacker News",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+      "fuente": "Dark Reading",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222": {
+      "guid": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "fuente": "The Register - Security",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/nemesiis-es-terrible-parchea-ya.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/nemesiis-es-terrible-parchea-ya.html",
+      "fuente": "Segu-Info",
+      "titulo": "Resolución incorrecta de rutas equivalentes en Internet Information Services de Microsoft",
+      "fecha_publicacion_iso": "2026-12-11T08:54:38+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-resolucion-incorrecta-de-rutas-equivalentes-en-internet-info-0dd28d63.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft confirms Windows Hello issues after December updates",
+      "fecha_publicacion_iso": "2026-12-11T08:23:15+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-microsoft-confirms-windows-hello-issues-after-december-updat-432a74b1.html"
+    },
+    "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/": {
+      "guid": "https://www.securityweek.com/?p=51386",
+      "fuente": "SecurityWeek",
+      "titulo": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
+      "fecha_publicacion_iso": "2026-12-11T08:15:39+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-hack-of-fbi-jobs-portal-compromised-personal-information-on-3ca338a1.html"
+    },
+    "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html": {
+      "guid": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "fuente": "The Hacker News",
+      "titulo": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "fecha_publicacion_iso": "2026-12-11T08:13:21+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-gitlab-quietly-shipped-hidden-instructions-for-ai-agents-poi-a10399d1.html"
+    },
+    "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189": {
+      "guid": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+      "fuente": "The Register - Security",
+      "titulo": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+      "fecha_publicacion_iso": "2026-12-11T08:13:21+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-gitlab-quietly-shipped-hidden-instructions-for-ai-agents-poi-a10399d1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393899",
+      "fuente": "Help Net Security",
+      "titulo": "VERIMORPH AI security framework aims to make stolen credentials worthless in minutes",
+      "fecha_publicacion_iso": "2026-12-11T07:30:11+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-verimorph-ai-security-framework-aims-to-make-stolen-credenti-457bb3af.html"
+    },
+    "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html": {
+      "guid": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "fuente": "The Hacker News",
+      "titulo": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+      "fecha_publicacion_iso": "2026-12-11T07:19:57+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-thai-opposition-leader-s-iphone-hacked-with-spyware-built-to-b8d20193.html"
+    },
+    "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html": {
+      "guid": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+      "fuente": "The Hacker News",
+      "titulo": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
+      "fecha_publicacion_iso": "2026-12-11T07:06:30+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-citrix-patches-six-critical-netscaler-flaws-that-could-allow-a51ebae2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers reportedly breach US Cyber Command, target Pentagon",
+      "fecha_publicacion_iso": "2026-12-11T07:04:46+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-hackers-reportedly-breach-us-cyber-command-target-pentagon-f9058602.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
+      "fecha_publicacion_iso": "2026-12-11T06:35:13+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-hackers-use-malicious-chrome-extension-to-hijack-bank-transf-7a2c7fe0.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-fortinet-5": {
+      "guid": "716255 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Fortinet",
+      "fecha_publicacion_iso": "2026-12-10T09:04:58+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-multiples-vulnerabilidades-en-productos-de-fortinet-3123aade.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/boletin-de-seguridad-de-atlassian-diciembre-de-2026": {
+      "guid": "716254 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Boletín de seguridad de Atlassian: diciembre de 2026",
+      "fecha_publicacion_iso": "2026-12-10T09:04:57+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-boletin-de-seguridad-de-atlassian-diciembre-de-2026-927b51d8.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-big-ip-apm-de-f5": {
+      "guid": "716252 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Inyección de código en BIG-IP APM de F5",
+      "fecha_publicacion_iso": "2026-12-10T09:04:56+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-inyeccion-de-codigo-en-big-ip-apm-de-f5-366b3f0f.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-secure-email-gateway-de-cisco": {
+      "guid": "716251 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Inyección de código en Secure Email Gateway de Cisco",
+      "fecha_publicacion_iso": "2026-12-10T09:04:55+00:00",
+      "fecha_agregada_iso": "2026-12-12T02:33:33.315281+00:00",
+      "ruta_noticia": "/noticia/2026-12-11-inyeccion-de-codigo-en-secure-email-gateway-de-cisco-4205fd3f.html"
     }
   }
 }
