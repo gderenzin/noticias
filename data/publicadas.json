@@ -41927,6 +41927,30 @@
       "fecha_publicacion_iso": "2026-12-12T02:51:00+00:00",
       "fecha_agregada_iso": "2026-12-12T20:44:46.504393+00:00",
       "ruta_noticia": "/noticia/2026-12-12-deepthinking-con-spotify-sobre-el-lado-del-mal-0b5a0284.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/13/week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-attack-hcp-terraform-breached/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393905",
+      "fuente": "Help Net Security",
+      "titulo": "Week in review: Microsoft rushes fix for new IIS flaw under attack, HCP Terraform breached",
+      "fecha_publicacion_iso": "2026-12-13T09:00:12+00:00",
+      "fecha_agregada_iso": "2026-12-13T09:07:34.775168+00:00",
+      "ruta_noticia": "/noticia/2026-12-13-week-in-review-microsoft-rushes-fix-for-new-iis-flaw-under-a-0a3de4ee.html"
+    },
+    "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html": {
+      "guid": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "fuente": "The Hacker News",
+      "titulo": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "fecha_publicacion_iso": "2026-12-13T06:14:43+00:00",
+      "fecha_agregada_iso": "2026-12-13T09:07:34.775168+00:00",
+      "ruta_noticia": "/noticia/2026-12-13-china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-p-56a924eb.html"
+    },
+    "http://www.elladodelmal.com/2026/12/la-semana-negra-de-mcp-servidores.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-8293215003491561194",
+      "fuente": "El Lado del Mal",
+      "titulo": "La semana negra de MCP: servidores falsos, RCE en MCP Inspector y Tool Shadowing (y cómo aislarlo en el Edge)",
+      "fecha_publicacion_iso": "2026-12-13T02:17:50+00:00",
+      "fecha_agregada_iso": "2026-12-13T09:07:34.775168+00:00",
+      "ruta_noticia": "/noticia/2026-12-13-la-semana-negra-de-mcp-servidores-falsos-rce-en-mcp-inspecto-cc61191c.html"
     }
   }
 }
