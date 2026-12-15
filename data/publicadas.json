@@ -42399,6 +42399,462 @@
       "fecha_publicacion_iso": "2026-12-14T00:00:00+00:00",
       "fecha_agregada_iso": "2026-12-14T15:45:00.958118+00:00",
       "ruta_noticia": "/noticia/2026-12-14-uk-blames-russias-fsb-for-cyberattack-on-energy-sector-sanct-a02c7138.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/cve-2026-140097-vite-dev-server-vulnerability-exploited/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394339",
+      "fuente": "Help Net Security",
+      "titulo": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
+      "fecha_publicacion_iso": "2026-12-15T13:14:58+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-exploited-vite-dev-server-vulnerability-used-to-plant-backdo-b697dcf6.html"
+    },
+    "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/": {
+      "guid": "https://www.securityweek.com/?p=51499",
+      "fuente": "SecurityWeek",
+      "titulo": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations",
+      "fecha_publicacion_iso": "2026-12-15T12:54:33+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-supply-chain-attack-on-engine-manufacturer-impacts-hundreds-3b9e5235.html"
+    },
+    "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html": {
+      "guid": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+      "fuente": "The Hacker News",
+      "titulo": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
+      "fecha_publicacion_iso": "2026-12-15T12:40:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-2026-cyber-threat-trends-no-soc-can-afford-to-ignore-in-2027-d1fe9987.html"
+    },
+    "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html": {
+      "guid": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+      "fuente": "The Hacker News",
+      "titulo": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "fecha_publicacion_iso": "2026-12-15T12:35:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-suspected-ai-agent-exploits-critical-citrix-netscaler-flaw-s-62d3a9ee.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/cloudflare-8-6-billion-agreement/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394314",
+      "fuente": "Help Net Security",
+      "titulo": "Cloudflare lands $8.6+ billion deal as AI agents drive up CPU demand",
+      "fecha_publicacion_iso": "2026-12-15T12:33:13+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-cloudflare-lands-8-6-billion-deal-as-ai-agents-drive-up-cpu-8df80199.html"
+    },
+    "https://www.securityweek.com/vulnerability-exploited-in-chrome-among-347-fixed-by-apple/": {
+      "guid": "https://www.securityweek.com/?p=51497",
+      "fuente": "SecurityWeek",
+      "titulo": "Vulnerability Exploited in Chrome Among 347 Fixed by Apple",
+      "fecha_publicacion_iso": "2026-12-15T12:28:46+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-vulnerability-exploited-in-chrome-among-347-fixed-by-apple-fa5dc94d.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/operacion-dystopia-ransomware-akira-is.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-3219751902237137099",
+      "fuente": "Segu-Info",
+      "titulo": "Operación Dystopia: Ransomware Akira is dead",
+      "fecha_publicacion_iso": "2026-12-15T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-operacion-dystopia-ransomware-akira-is-dead-6b936983.html"
+    },
+    "https://www.securityweek.com/webinar-today-testing-and-verifying-ai-agents/": {
+      "guid": "https://www.securityweek.com/?p=51482",
+      "fuente": "SecurityWeek",
+      "titulo": "Webinar Today: Testing and Verifying AI Agents",
+      "fecha_publicacion_iso": "2026-12-15T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-webinar-today-testing-and-verifying-ai-agents-07750527.html"
+    },
+    "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en": {
+      "guid": "4b788e6a-1f08-4a82-ac9f-9a290b05ef09",
+      "fuente": "European Data Protection Board (EDPB) - News",
+      "titulo": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+      "fecha_publicacion_iso": "2026-12-15T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-medical-student-fined-eur-20-000-for-unlawful-processing-of-7a0eeac5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394273",
+      "fuente": "Help Net Security",
+      "titulo": "OpenAI’s Skydive brings voice-driven computer control to ChatGPT",
+      "fecha_publicacion_iso": "2026-12-15T11:41:15+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-openais-skydive-brings-voice-driven-computer-control-to-chat-eb07ae9b.html"
+    },
+    "https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/": {
+      "guid": "https://www.securityweek.com/?p=51494",
+      "fuente": "SecurityWeek",
+      "titulo": "US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days",
+      "fecha_publicacion_iso": "2026-12-15T11:37:57+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-us-security-firm-accused-of-arming-predator-spyware-maker-wi-22aca532.html"
+    },
+    "https://www.securityweek.com/akira-ransomware-disrupted-bulletproof-hosting-provider-arrested/": {
+      "guid": "https://www.securityweek.com/?p=51492",
+      "fuente": "SecurityWeek",
+      "titulo": "Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested",
+      "fecha_publicacion_iso": "2026-12-15T11:29:22+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-akira-ransomware-disrupted-bulletproof-hosting-provider-arre-986159cb.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Woolworths reports $180 million sales loss after cyberattacks",
+      "fecha_publicacion_iso": "2026-12-15T11:14:19+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-woolworths-reports-180-million-sales-loss-after-cyberattacks-c6540ec1.html"
+    },
+    "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html": {
+      "guid": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+      "fuente": "The Hacker News",
+      "titulo": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
+      "fecha_publicacion_iso": "2026-12-15T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-citizen-developer-security-why-every-developer-needs-guardra-62a49de4.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/mailbird-next-windows-4-38-2-malware/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394241",
+      "fuente": "Help Net Security",
+      "titulo": "Malware slipped into official Mailbird installers and updates for Windows",
+      "fecha_publicacion_iso": "2026-12-15T10:38:47+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-malware-slipped-into-official-mailbird-installers-and-update-e47a0e92.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/apple-27-3-software-updates/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394226",
+      "fuente": "Help Net Security",
+      "titulo": "Apple 27.3 updates expand Siri AI’s reach into personal data",
+      "fecha_publicacion_iso": "2026-12-15T10:06:47+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-apple-27-3-updates-expand-siri-ais-reach-into-personal-data-c1120a7f.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft warns of freezes, performance issues on PCs without TPM",
+      "fecha_publicacion_iso": "2026-12-15T09:54:27+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-microsoft-warns-of-freezes-performance-issues-on-pcs-without-8a136bc7.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432": {
+      "guid": "https://www.theregister.com/a/5316432",
+      "fuente": "The Register - Security",
+      "titulo": "AJ Bell admits intruder accessed customer account information",
+      "fecha_publicacion_iso": "2026-12-15T09:28:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-aj-bell-admits-intruder-accessed-customer-account-informatio-b0e58c28.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia": {
+      "guid": "551ccf9d-90bb-48c8-bdf2-044277fbb072",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial",
+      "fecha_publicacion_iso": "2026-12-15T09:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-la-aepd-abre-mas-de-13-500-resoluciones-e-informes-juridicos-12055f72.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft pushes emergency hotpatch for Windows startup issues",
+      "fecha_publicacion_iso": "2026-12-15T08:47:51+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-microsoft-pushes-emergency-hotpatch-for-windows-startup-issu-b45df9eb.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-clibo-manager-de-quantico-web": {
+      "guid": "718683 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Clibo Manager de Quantico Web",
+      "fecha_publicacion_iso": "2026-12-15T08:46:58+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-multiples-vulnerabilidades-en-clibo-manager-de-quantico-web-1f114a6c.html"
+    },
+    "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html": {
+      "guid": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "fuente": "The Hacker News",
+      "titulo": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
+      "fecha_publicacion_iso": "2026-12-15T08:46:42+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-19-malicious-firefox-extensions-target-corporate-banking-pas-c3ab90fb.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/divulgacion-de-informacion-confidencial-en-la-api-de-kubysoft": {
+      "guid": "718682 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Divulgación de información confidencial en la API de Kubysoft",
+      "fecha_publicacion_iso": "2026-12-15T08:16:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-divulgacion-de-informacion-confidencial-en-la-api-de-kubysof-a21b68d6.html"
+    },
+    "https://www.securityweek.com/hacker-conversations-alon-noy-growing-generations-of-hackers-for-israel/": {
+      "guid": "https://www.securityweek.com/?p=51489",
+      "fuente": "SecurityWeek",
+      "titulo": "Hacker Conversations: Alon Noy – Growing Generations of Hackers for Israel",
+      "fecha_publicacion_iso": "2026-12-15T07:56:38+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-hacker-conversations-alon-noy-growing-generations-of-hackers-c5bd04e3.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/fig-security-secops-as-code/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394206",
+      "fuente": "Help Net Security",
+      "titulo": "Fig wants to make SecOps as Code the new standard for cybersecurity engineering",
+      "fecha_publicacion_iso": "2026-12-15T07:42:35+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-fig-wants-to-make-secops-as-code-the-new-standard-for-cybers-51d69177.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/tom-gallagher-microsoft-scaling-vulnerability-response/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393295",
+      "fuente": "Help Net Security",
+      "titulo": "Microsoft’s MSRC VP admits he didn’t see this year’s vulnerability surge coming",
+      "fecha_publicacion_iso": "2026-12-15T07:30:30+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-microsofts-msrc-vp-admits-he-didnt-see-this-years-vulnerabil-ce1943f6.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "fuente": "BleepingComputer",
+      "titulo": "Barnes & Noble discloses data breach exposing customer info",
+      "fecha_publicacion_iso": "2026-12-15T07:29:12+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-barnes-noble-discloses-data-breach-exposing-customer-info-4941ee6e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/rapidfort-fixing-open-source-vulnerabilities/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394089",
+      "fuente": "Help Net Security",
+      "titulo": "The critical need to update open-source security defenses",
+      "fecha_publicacion_iso": "2026-12-15T07:00:42+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-the-critical-need-to-update-open-source-security-defenses-a19a4f30.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/vigilo-open-source-ai-penetration-testing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394107",
+      "fuente": "Help Net Security",
+      "titulo": "Vigilo: CERT-EU’s open-source AI agents pentest your apps and prove what they find",
+      "fecha_publicacion_iso": "2026-12-15T06:30:23+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-vigilo-cert-eus-open-source-ai-agents-pentest-your-apps-and-a786860c.html"
+    },
+    "http://www.elladodelmal.com/2026/12/como-crackear-410000-claves-privadas-de.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5438579524581278979",
+      "fuente": "El Lado del Mal",
+      "titulo": "Cómo crackear 410.000 claves privadas de Bitcoin, Solana, Cardano o Ehtereum con \"nonces\" inseguros",
+      "fecha_publicacion_iso": "2026-12-15T02:56:48+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-como-crackear-410-000-claves-privadas-de-bitcoin-solana-card-9710b55d.html"
+    },
+    "https://cyberscoop.com/house-rules-committee-advances-ndaa-fisa-section-702-reauthorization/": {
+      "guid": "https://cyberscoop.com/?p=91984",
+      "fuente": "CyberScoop",
+      "titulo": "House Rules tees up full vote on NDAA, FISA renewal",
+      "fecha_publicacion_iso": "2026-12-14T23:19:25+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-house-rules-tees-up-full-vote-on-ndaa-fisa-renewal-dcb4cda5.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "fecha_publicacion_iso": "2026-12-14T21:56:54+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-a0ba47e2.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528": {
+      "guid": "https://www.theregister.com/a/5316528",
+      "fuente": "The Register - Security",
+      "titulo": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "fecha_publicacion_iso": "2026-12-14T21:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-chinese-speaking-cyberattackers-targeted-nasa-doe-other-agen-a0226996.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+      "fuente": "Dark Reading",
+      "titulo": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+      "fecha_publicacion_iso": "2026-12-14T21:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-chinese-speaking-cyberattackers-targeted-nasa-doe-other-agen-a0226996.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "fuente": "BleepingComputer",
+      "titulo": "Official Windows Mailbird installer compromised to push malware",
+      "fecha_publicacion_iso": "2026-12-14T20:59:49+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-official-windows-mailbird-installer-compromised-to-push-malw-8b4c150c.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans",
+      "fuente": "Dark Reading",
+      "titulo": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
+      "fecha_publicacion_iso": "2026-12-14T20:49:59+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-stormbamboo-uses-nepali-disaster-to-phish-tibetans-f3c1d6a9.html"
+    },
+    "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535": {
+      "guid": "https://www.theregister.com/a/5316535",
+      "fuente": "The Register - Security",
+      "titulo": "Hostile AI agents are like teenage boys – easily distracted by a video game",
+      "fecha_publicacion_iso": "2026-12-14T20:36:27+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-55b8958d.html"
+    },
+    "https://therecord.media/ransomware-kazu-morocco-arrest": {
+      "guid": "https://therecord.media/ransomware-kazu-morocco-arrest",
+      "fuente": "The Record",
+      "titulo": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+      "fecha_publicacion_iso": "2026-12-14T20:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-kazu-ransomware-suspect-arrested-in-morocco-after-us-new-zea-ff6e448e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+      "fecha_publicacion_iso": "2026-12-14T19:32:22+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-critical-python-fastcore-flaw-unpatched-5-months-after-discl-0d092bde.html"
+    },
+    "https://cyberscoop.com/tracebit-research-retro-video-games-distract-ai-hacking-agents/": {
+      "guid": "https://cyberscoop.com/?p=91977",
+      "fuente": "CyberScoop",
+      "titulo": "Researchers baited AI agents with retro video games. It worked.",
+      "fecha_publicacion_iso": "2026-12-14T19:18:13+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-researchers-baited-ai-agents-with-retro-video-games-it-worke-51fc2bde.html"
+    },
+    "https://www.wired.com/story/a-child-safety-bill-would-make-using-encryption-a-liability-for-companies/": {
+      "guid": "6b1ff79f8de1513ddb04be19",
+      "fuente": "Wired - Security",
+      "titulo": "A Child Safety Bill Would Make Using Encryption a Liability for Companies",
+      "fecha_publicacion_iso": "2026-12-14T17:55:49+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-a-child-safety-bill-would-make-using-encryption-a-liability-921762b5.html"
+    },
+    "https://therecord.media/akira-ransomware-takedown": {
+      "guid": "https://therecord.media/akira-ransomware-takedown",
+      "fuente": "The Record",
+      "titulo": "International law enforcement maneuver takes down Akira ransomware gang",
+      "fecha_publicacion_iso": "2026-12-14T17:09:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-international-law-enforcement-maneuver-takes-down-akira-rans-6be4848a.html"
+    },
+    "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html": {
+      "guid": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "fecha_publicacion_iso": "2026-12-14T17:01:55+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-b-9fcdb218.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
+      "fuente": "Help Net Security",
+      "titulo": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+      "fecha_publicacion_iso": "2026-12-14T17:01:55+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-b-9fcdb218.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "fuente": "BleepingComputer",
+      "titulo": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "fecha_publicacion_iso": "2026-12-14T16:36:17+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-akira-ransomware-disrupted-in-global-takedown-of-300-servers-898ba13c.html"
+    },
+    "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html": {
+      "guid": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "fecha_publicacion_iso": "2026-12-14T16:36:17+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-akira-ransomware-disrupted-in-global-takedown-of-300-servers-898ba13c.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494": {
+      "guid": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494",
+      "fuente": "The Register - Security",
+      "titulo": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "fecha_publicacion_iso": "2026-12-14T16:36:17+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-akira-ransomware-disrupted-in-global-takedown-of-300-servers-898ba13c.html"
+    },
+    "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424": {
+      "guid": "https://www.theregister.com/a/5316424",
+      "fuente": "The Register - Security",
+      "titulo": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+      "fecha_publicacion_iso": "2026-12-14T16:34:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-without-them-predator-was-useless-researchers-finger-us-vend-dc9984f0.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-7806631504969018370",
+      "fuente": "Segu-Info",
+      "titulo": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
+      "fecha_publicacion_iso": "2026-12-14T16:19:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-nemesiis-como-comprobar-la-exposicion-de-iis-y-buscar-explot-3a471989.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "fuente": "BleepingComputer",
+      "titulo": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
+      "fecha_publicacion_iso": "2026-12-14T16:19:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-nemesiis-como-comprobar-la-exposicion-de-iis-y-buscar-explot-3a471989.html"
+    },
+    "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html": {
+      "guid": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "fuente": "The Hacker News",
+      "titulo": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
+      "fecha_publicacion_iso": "2026-12-14T16:19:00+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-nemesiis-como-comprobar-la-exposicion-de-iis-y-buscar-explot-3a471989.html"
+    },
+    "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html": {
+      "guid": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "fuente": "The Hacker News",
+      "titulo": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
+      "fecha_publicacion_iso": "2026-12-14T15:37:39+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-impla-39922920.html"
+    },
+    "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/": {
+      "guid": "https://cyberscoop.com/?p=91970",
+      "fuente": "CyberScoop",
+      "titulo": "Akira ransomware gang’s infrastructure seized in 12-country crackdown",
+      "fecha_publicacion_iso": "2026-12-14T15:35:45+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-akira-ransomware-gangs-infrastructure-seized-in-12-country-c-ced29966.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
+      "fuente": "Dark Reading",
+      "titulo": "Shai-Hulud Returns, This Time Targeting AI Agents",
+      "fecha_publicacion_iso": "2026-12-14T15:33:19+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-shai-hulud-returns-this-time-targeting-ai-agents-dfc31c91.html"
+    },
+    "https://corralrosales.com/2026/11/27/normativa-general-para-el-tratamiento-de-datos-crediticios-resolucion-n-spdp-spd-2026-0052-r/": {
+      "guid": "https://corralrosales.com/?p=47090",
+      "fuente": "CorralRosales",
+      "titulo": "Normativa General para el Tratamiento de Datos Crediticios, Resolución N° SPDP-SPD-2026-0052-R",
+      "fecha_publicacion_iso": "2026-11-27T17:25:38+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-normativa-general-para-el-tratamiento-de-datos-crediticios-r-f241f51d.html"
+    },
+    "https://corralrosales.com/2026/11/30/norma-general-que-regula-la-forma-de-portabilidad-de-datos-personales-resolucion-no-spdp-spd-2026-0051-r/": {
+      "guid": "https://corralrosales.com/2026/11/30/norma-general-que-regula-la-forma-de-portabilidad-de-datos-personales-resolucion-no-spdp-spd-2026-0051-r/",
+      "fuente": "CorralRosales",
+      "titulo": "Normativa General para el Tratamiento de Datos Crediticios, Resolución N° SPDP-SPD-2026-0052-R",
+      "fecha_publicacion_iso": "2026-11-27T17:25:38+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-normativa-general-para-el-tratamiento-de-datos-crediticios-r-f241f51d.html"
+    },
+    "https://dpoec.com/proteccion-datos-salud-ecuador-spdp-2026-0055-r/": {
+      "guid": "https://dpoec.com/proteccion-datos-salud-ecuador-spdp-2026-0055-r/",
+      "fuente": "dpoec.com",
+      "titulo": "Normativa General para el Tratamiento de Datos Crediticios, Resolución N° SPDP-SPD-2026-0052-R",
+      "fecha_publicacion_iso": "2026-11-27T17:25:38+00:00",
+      "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
+      "ruta_noticia": "/noticia/2026-12-15-normativa-general-para-el-tratamiento-de-datos-crediticios-r-f241f51d.html"
     }
   }
 }
