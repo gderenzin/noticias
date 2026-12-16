@@ -43199,6 +43199,590 @@
       "fecha_publicacion_iso": "2026-12-15T13:00:00+00:00",
       "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
       "ruta_noticia": "/noticia/2026-12-16-lg-probe-puts-south-korea-s-industrial-cyber-defenses-under-46a42850.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-16T19:04:36+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-b8d645fa.html"
+    },
+    "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models": {
+      "guid": "https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models",
+      "fuente": "The Record",
+      "titulo": "States sue AI giants to halt development of new models",
+      "fecha_publicacion_iso": "2026-12-16T18:54:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-states-sue-ai-giants-to-halt-development-of-new-models-d6014188.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+      "fuente": "BleepingComputer",
+      "titulo": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+      "fecha_publicacion_iso": "2026-12-16T18:15:05+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-24-year-old-oracle24shell-database-flaw-lets-remote-hackers-d48dfdfb.html"
+    },
+    "https://therecord.media/omaha-and-county-offices-closed-cyberattack": {
+      "guid": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
+      "fuente": "The Record",
+      "titulo": "City of Omaha and surrounding county government offices closed after cyberattack",
+      "fecha_publicacion_iso": "2026-12-16T17:24:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-city-of-omaha-and-surrounding-county-government-offices-clos-d9835619.html"
+    },
+    "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html": {
+      "guid": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+      "fecha_publicacion_iso": "2026-12-16T17:00:55+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-germany-sends-security-alerts-to-keenadu-infected-android-de-9aeecdeb.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+      "fecha_publicacion_iso": "2026-12-16T16:56:17+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-breach-julia-programming-language-ci-systems-steal-a-6d181fba.html"
+    },
+    "https://cyberscoop.com/four-states-sue-openai-anthropic-google-deepseek-ai-hacking-safeguards/": {
+      "guid": "https://cyberscoop.com/?p=92005",
+      "fuente": "CyberScoop",
+      "titulo": "Four states sued AI companies, citing ‘reckless’ agentic hacking spree",
+      "fecha_publicacion_iso": "2026-12-16T16:47:08+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-four-states-sued-ai-companies-citing-reckless-agentic-hackin-22d90cee.html"
+    },
+    "https://cyberscoop.com/unit-42-com-extortion-group-inception-artex-ai-framework/": {
+      "guid": "https://cyberscoop.com/?p=92004",
+      "fuente": "CyberScoop",
+      "titulo": "Com-linked extortion group shows signs of using ARTEX",
+      "fecha_publicacion_iso": "2026-12-16T16:43:53+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-com-linked-extortion-group-shows-signs-of-using-artex-98248a07.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/vulnerabilidades-criticas-de.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5109289440551763356",
+      "fuente": "Segu-Info",
+      "titulo": "Vulnerabilidades críticas de ModSecurity permiten filtrar secretos en servidores Apache",
+      "fecha_publicacion_iso": "2026-12-16T16:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-vulnerabilidades-criticas-de-modsecurity-permiten-filtrar-se-f6d70315.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "fuente": "Dark Reading",
+      "titulo": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
+      "fecha_publicacion_iso": "2026-12-16T15:48:55+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-operation-fake-badge-targets-israelis-for-remote-system-take-e4df2e47.html"
+    },
+    "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html": {
+      "guid": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+      "fecha_publicacion_iso": "2026-12-16T15:16:11+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-new-pendlock-rust-backdoor-runs-only-on-attacker-approved-co-e6870311.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "fuente": "BleepingComputer",
+      "titulo": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+      "fecha_publicacion_iso": "2026-12-16T15:00:10+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-the-real-challenge-isnt-the-deadline-its-knowing-your-exposu-d258602b.html"
+    },
+    "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help": {
+      "guid": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "fuente": "Dark Reading",
+      "titulo": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
+      "fecha_publicacion_iso": "2026-12-16T14:46:24+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-privacy-is-hard-nist-updates-framework-to-make-it-easier-f8741f93.html"
+    },
+    "https://therecord.media/czech-republic-cyberattack-babis": {
+      "guid": "https://therecord.media/czech-republic-cyberattack-babis",
+      "fuente": "The Record",
+      "titulo": "Czech PM blames years of security failures for Interior Ministry cyberattack",
+      "fecha_publicacion_iso": "2026-12-16T14:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-czech-pm-blames-years-of-security-failures-for-interior-mini-077d449a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394563",
+      "fuente": "Help Net Security",
+      "titulo": "Broadcom expands TrueSource Data Services with risk-based vulnerability management",
+      "fecha_publicacion_iso": "2026-12-16T14:33:20+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-broadcom-expands-truesource-data-services-with-risk-based-vu-6def230c.html"
+    },
+    "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/": {
+      "guid": "https://www.securityweek.com/?p=51533",
+      "fuente": "SecurityWeek",
+      "titulo": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "fecha_publicacion_iso": "2026-12-16T14:22:28+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-recently-patched-fortiweb-vulnerability-comes-under-attack-c267cac1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/16/attackers-use-fortiweb-flaw-cve-2026-142383/",
+      "fuente": "Help Net Security",
+      "titulo": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "fecha_publicacion_iso": "2026-12-16T14:22:28+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-recently-patched-fortiweb-vulnerability-comes-under-attack-c267cac1.html"
+    },
+    "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115": {
+      "guid": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115",
+      "fuente": "The Register - Security",
+      "titulo": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+      "fecha_publicacion_iso": "2026-12-16T14:22:28+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-recently-patched-fortiweb-vulnerability-comes-under-attack-c267cac1.html"
+    },
+    "https://therecord.media/nhs-cyberattack-scotland-ransomware": {
+      "guid": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
+      "fuente": "The Record",
+      "titulo": "Scottish health board warned twice before hackers stole two decades of patient data",
+      "fecha_publicacion_iso": "2026-12-16T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-scottish-health-board-warned-twice-before-hackers-stole-two-358afb00.html"
+    },
+    "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/": {
+      "guid": "https://www.securityweek.com/?p=51530",
+      "fuente": "SecurityWeek",
+      "titulo": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
+      "fecha_publicacion_iso": "2026-12-16T13:05:45+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-oracle-patches-797-vulnerabilities-with-december-2026-cspu-49379f80.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+      "fuente": "BleepingComputer",
+      "titulo": "Webinar: How browser-based attacks bypass traditional security defenses",
+      "fecha_publicacion_iso": "2026-12-16T13:01:09+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-webinar-how-browser-based-attacks-bypass-traditional-securit-795c2344.html"
+    },
+    "https://www.securityweek.com/1-billion-funding-round-lifts-cyera-valuation-to-20-billion/": {
+      "guid": "https://www.securityweek.com/?p=51528",
+      "fuente": "SecurityWeek",
+      "titulo": "$1 Billion Funding Round Lifts Cyera Valuation to $20 Billion",
+      "fecha_publicacion_iso": "2026-12-16T13:00:23+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-1-billion-funding-round-lifts-cyera-valuation-to-20-billion-99032686.html"
+    },
+    "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html": {
+      "guid": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+      "fuente": "The Hacker News",
+      "titulo": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+      "fecha_publicacion_iso": "2026-12-16T12:54:08+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-two-redis-engineers-github-accounts-hijacked-in-attack-targe-d0b6930b.html"
+    },
+    "https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en": {
+      "guid": "6e28c63d-5b59-4780-9503-7b1460564aad",
+      "fuente": "European Data Protection Board (EDPB) - News",
+      "titulo": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "fecha_publicacion_iso": "2026-12-16T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-edpb-adopts-opinion-on-processing-of-personal-data-about-cri-61fecd72.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/aurascape-zero-bypass-ai-security-platform/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394481",
+      "fuente": "Help Net Security",
+      "titulo": "Aurascape extends security policies to shadow AI and autonomous agents",
+      "fecha_publicacion_iso": "2026-12-16T11:46:15+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-aurascape-extends-security-policies-to-shadow-ai-and-autonom-d1fd54da.html"
+    },
+    "https://thehackernews.com/2026/12/rebuild-planet.html": {
+      "guid": "https://thehackernews.com/2026/12/rebuild-planet.html",
+      "fuente": "The Hacker News",
+      "titulo": "Rebuild the planet",
+      "fecha_publicacion_iso": "2026-12-16T11:46:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-rebuild-the-planet-0c401664.html"
+    },
+    "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969": {
+      "guid": "https://www.theregister.com/a/5316969",
+      "fuente": "The Register - Security",
+      "titulo": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
+      "fecha_publicacion_iso": "2026-12-16T11:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cybercrooks-go-shopping-for-customer-data-at-the-range-homeb-fe818681.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/acronis-backup-plugin-cpanel-vulnerabilities-exploited/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394465",
+      "fuente": "Help Net Security",
+      "titulo": "Two more Acronis Backup plugin vulnerabilities exploited in targeted attacks",
+      "fecha_publicacion_iso": "2026-12-16T11:40:32+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-two-more-acronis-backup-plugin-vulnerabilities-exploited-in-9ce49764.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394475",
+      "fuente": "Help Net Security",
+      "titulo": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+      "fecha_publicacion_iso": "2026-12-16T11:36:03+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-harbormind-launches-self-hosted-platform-to-trace-attack-pat-b36cb146.html"
+    },
+    "https://www.securityweek.com/cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-come-forward/": {
+      "guid": "https://www.securityweek.com/?p=51523",
+      "fuente": "SecurityWeek",
+      "titulo": "Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents",
+      "fecha_publicacion_iso": "2026-12-16T11:31:30+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cyberattack-wave-hits-us-insurers-as-metlife-athene-allstate-022f09b6.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/airia-governance-action-center/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394467",
+      "fuente": "Help Net Security",
+      "titulo": "Airia automates routine AI assessments and flags overdue reviews",
+      "fecha_publicacion_iso": "2026-12-16T11:26:25+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-airia-automates-routine-ai-assessments-and-flags-overdue-rev-0c50e8c8.html"
+    },
+    "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/": {
+      "guid": "https://www.securityweek.com/?p=51519",
+      "fuente": "SecurityWeek",
+      "titulo": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
+      "fecha_publicacion_iso": "2026-12-16T11:08:31+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-governors-of-missouri-and-virginia-announce-actions-over-cyb-55f7efff.html"
+    },
+    "https://cyberscoop.com/mergers-acquisitions-cybersecurity-due-diligence-inherited-risk-opinion/": {
+      "guid": "https://cyberscoop.com/?p=91995",
+      "fuente": "CyberScoop",
+      "titulo": "An acquisition is an attack surface you paid for",
+      "fecha_publicacion_iso": "2026-12-16T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-an-acquisition-is-an-attack-surface-you-paid-for-e43ae0ba.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft fixes Windows Hello issues caused by December updates",
+      "fecha_publicacion_iso": "2026-12-16T10:54:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-microsoft-fixes-windows-hello-issues-caused-by-december-upda-caa85775.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "fecha_publicacion_iso": "2026-12-16T10:24:02+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privi-33b1db43.html"
+    },
+    "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
+      "fuente": "SecurityWeek",
+      "titulo": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "fecha_publicacion_iso": "2026-12-16T10:24:02+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privi-33b1db43.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "fuente": "Help Net Security",
+      "titulo": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "fecha_publicacion_iso": "2026-12-16T10:24:02+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-exploit-cvss-10-0-sap-netweaver-flaw-to-target-privi-33b1db43.html"
+    },
+    "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656": {
+      "guid": "https://www.theregister.com/a/5316656",
+      "fuente": "The Register - Security",
+      "titulo": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
+      "fecha_publicacion_iso": "2026-12-16T10:14:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-downing-street-s-first-russian-cyberattack-claim-needs-some-733c2877.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394441",
+      "fuente": "Help Net Security",
+      "titulo": "Allstate blames AI-driven cyberattacks for widespread system outages",
+      "fecha_publicacion_iso": "2026-12-16T09:45:54+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-allstate-blames-ai-driven-cyberattacks-for-widespread-system-6484cc7b.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-advance-de-hp": {
+      "guid": "719834 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Advance de HP",
+      "fecha_publicacion_iso": "2026-12-16T09:44:19+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-multiples-vulnerabilidades-en-advance-de-hp-ea1931f3.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/exposicion-de-una-clave-de-autenticacion-en-recovery-orchestrator-de-veeam": {
+      "guid": "719833 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Exposición de una clave de autenticación en Recovery Orchestrator de Veeam",
+      "fecha_publicacion_iso": "2026-12-16T09:39:07+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-exposicion-de-una-clave-de-autenticacion-en-recovery-orchest-ce17df46.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379": {
+      "guid": "https://www.theregister.com/a/5316379",
+      "fuente": "The Register - Security",
+      "titulo": "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive",
+      "fecha_publicacion_iso": "2026-12-16T09:35:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-airbus-s-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-fin-e73b1b48.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-oracle-1": {
+      "guid": "719832 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Oracle",
+      "fecha_publicacion_iso": "2026-12-16T09:34:44+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-multiples-vulnerabilidades-en-productos-de-oracle-d268128e.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/oracle24shell-vulnerabilidad-critica-en.html",
+      "fuente": "Segu-Info",
+      "titulo": "Múltiples vulnerabilidades en productos de Oracle",
+      "fecha_publicacion_iso": "2026-12-16T09:34:44+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-multiples-vulnerabilidades-en-productos-de-oracle-d268128e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Allstate blames service disruptions on AI-driven cyberattacks",
+      "fecha_publicacion_iso": "2026-12-16T09:34:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-allstate-blames-service-disruptions-on-ai-driven-cyberattack-a8fd15d0.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms": {
+      "guid": "719831 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Pandora ITSM de Pandora FMS",
+      "fecha_publicacion_iso": "2026-12-16T09:28:35+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-multiples-vulnerabilidades-en-pandora-itsm-de-pandora-fms-e699e8e7.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-la-pila-de-los-routers-vigor-de-draytek": {
+      "guid": "719830 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Desbordamiento de búfer en la pila de los routers Vigor de DrayTek",
+      "fecha_publicacion_iso": "2026-12-16T09:21:24+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-desbordamiento-de-bufer-en-la-pila-de-los-routers-vigor-de-d-9cc46241.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/inyeccion-de-codigo-en-gitlab": {
+      "guid": "719829 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Inyección de código en GitLab",
+      "fecha_publicacion_iso": "2026-12-16T09:16:13+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-inyeccion-de-codigo-en-gitlab-bfb1d3bd.html"
+    },
+    "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Inyección de código en GitLab",
+      "fecha_publicacion_iso": "2026-12-16T09:16:13+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-inyeccion-de-codigo-en-gitlab-bfb1d3bd.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/askeal-starter/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394436",
+      "fuente": "Help Net Security",
+      "titulo": "Askeal Starter brings AI and curated OSINT to security teams",
+      "fecha_publicacion_iso": "2026-12-16T09:08:17+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-askeal-starter-brings-ai-and-curated-osint-to-security-teams-3a0b9250.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/cross-site-scripting-xss-almacenado-en-el-chatbot-de-maven-agi-integrado-en-clio": {
+      "guid": "719791 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Cross-Site Scripting (XSS) almacenado en el chatbot de Maven AGI integrado en Clio",
+      "fecha_publicacion_iso": "2026-12-16T08:58:43+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cross-site-scripting-xss-almacenado-en-el-chatbot-de-maven-a-94e7d64d.html"
+    },
+    "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906": {
+      "guid": "https://www.theregister.com/a/5316906",
+      "fuente": "The Register - Security",
+      "titulo": "Security through obscurity is over: All software must now be open source",
+      "fecha_publicacion_iso": "2026-12-16T08:32:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-security-through-obscurity-is-over-all-software-must-now-be-8863e1e6.html"
+    },
+    "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html": {
+      "guid": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
+      "fuente": "The Hacker News",
+      "titulo": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "fecha_publicacion_iso": "2026-12-16T07:14:09+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-new-randreaper-uefi-wiper-targets-israeli-defense-linked-fir-c8ae2705.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
+      "fuente": "BleepingComputer",
+      "titulo": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
+      "fecha_publicacion_iso": "2026-12-16T07:14:09+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-new-randreaper-uefi-wiper-targets-israeli-defense-linked-fir-c8ae2705.html"
+    },
+    "https://www.theregister.com/networks/2026/12/16/some-ripe-atlas-location-reports-have-been-off-the-map-for-years/5316927": {
+      "guid": "https://www.theregister.com/a/5316927",
+      "fuente": "The Register - Security",
+      "titulo": "Some RIPE Atlas location reports have been off the map for years",
+      "fecha_publicacion_iso": "2026-12-16T06:13:40+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-some-ripe-atlas-location-reports-have-been-off-the-map-for-y-b1aec8f6.html"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/16/openai-floats-a-technique-that-makes-exploits-become-more-effective-as-they-run/5316880": {
+      "guid": "https://www.theregister.com/a/5316880",
+      "fuente": "The Register - Security",
+      "titulo": "OpenAI floats a technique that makes exploits become more effective as they run",
+      "fecha_publicacion_iso": "2026-12-16T00:27:41+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-openai-floats-a-technique-that-makes-exploits-become-more-ef-0abd2288.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "fuente": "Dark Reading",
+      "titulo": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "fecha_publicacion_iso": "2026-12-15T22:23:42+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-ibm-resets-pqc-timeline-moves-trust-roots-up-fd161846.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858": {
+      "guid": "https://www.theregister.com/a/5316858",
+      "fuente": "The Register - Security",
+      "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "fecha_publicacion_iso": "2026-12-15T22:21:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-803a3ef1.html"
+    },
+    "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/": {
+      "guid": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
+      "fuente": "SecurityWeek",
+      "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "fecha_publicacion_iso": "2026-12-15T22:21:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-803a3ef1.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "fecha_publicacion_iso": "2026-12-15T22:21:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-803a3ef1.html"
+    },
+    "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/": {
+      "guid": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
+      "fuente": "SecurityWeek",
+      "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "fecha_publicacion_iso": "2026-12-15T22:21:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-803a3ef1.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets",
+      "fecha_publicacion_iso": "2026-12-15T22:21:04+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-803a3ef1.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850": {
+      "guid": "https://www.theregister.com/a/5316850",
+      "fuente": "The Register - Security",
+      "titulo": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
+      "fecha_publicacion_iso": "2026-12-15T21:58:23+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-a9145b12.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807": {
+      "guid": "https://www.theregister.com/a/5316807",
+      "fuente": "The Register - Security",
+      "titulo": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "fecha_publicacion_iso": "2026-12-15T19:44:59+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-nemesiis-worm-comes-alive-hunts-and-infects-unpatched-micros-0b9df5d6.html"
+    },
+    "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920": {
+      "guid": "https://www.theregister.com/security/2026/12/16/security-vendor-trend-micros-japanese-operation-succumbs-to-nemesiis-attack/5316920",
+      "fuente": "The Register - Security",
+      "titulo": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "fecha_publicacion_iso": "2026-12-15T19:44:59+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-nemesiis-worm-comes-alive-hunts-and-infects-unpatched-micros-0b9df5d6.html"
+    },
+    "https://therecord.media/nemesiis-autohunt": {
+      "guid": "https://therecord.media/nemesiis-autohunt",
+      "fuente": "The Record",
+      "titulo": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "fecha_publicacion_iso": "2026-12-15T19:44:59+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-nemesiis-worm-comes-alive-hunts-and-infects-unpatched-micros-0b9df5d6.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+      "fuente": "Help Net Security",
+      "titulo": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "fecha_publicacion_iso": "2026-12-15T19:44:59+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-nemesiis-worm-comes-alive-hunts-and-infects-unpatched-micros-0b9df5d6.html"
+    },
+    "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/": {
+      "guid": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
+      "fuente": "SecurityWeek",
+      "titulo": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
+      "fecha_publicacion_iso": "2026-12-15T19:44:59+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-nemesiis-worm-comes-alive-hunts-and-infects-unpatched-micros-0b9df5d6.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780": {
+      "guid": "https://www.theregister.com/a/5316780",
+      "fuente": "The Register - Security",
+      "titulo": "MacBook jiggles caught on sensors let researchers log keystrokes",
+      "fecha_publicacion_iso": "2026-12-15T17:59:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-macbook-jiggles-caught-on-sensors-let-researchers-log-keystr-3c81b638.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702": {
+      "guid": "https://www.theregister.com/a/5316702",
+      "fuente": "The Register - Security",
+      "titulo": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
+      "fecha_publicacion_iso": "2026-12-15T17:33:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-mailbird-tells-windows-users-to-reinstall-os-after-malware-f-1d17647e.html"
+    },
+    "https://corralrosales.com/normativa-general-para-el-tratamiento-de-datos-personales-relativos-a-la-salud-y-su-ciclo-de-vida-en-los-sectores-publico-y-privado-resolucion-n-o-spdp-spd-2026-0055-r/": {
+      "guid": "https://corralrosales.com/?p=47318",
+      "fuente": "CorralRosales",
+      "titulo": "Normativa General para el Tratamiento de Datos Personales Relativos a la Salud y su Ciclo de Vida en los Sectores Público y Privado – Resolución N.º SPDP-SPD-2026-0055-R",
+      "fecha_publicacion_iso": "2026-12-15T17:11:34+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-normativa-general-para-el-tratamiento-de-datos-personales-re-9d0aabc9.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696": {
+      "guid": "https://www.theregister.com/a/5316696",
+      "fuente": "The Register - Security",
+      "titulo": "Apple delays Watch features that overheard more than wearers bargained for",
+      "fecha_publicacion_iso": "2026-12-15T15:46:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-apple-delays-watch-features-that-overheard-more-than-wearers-20b1a4cf.html"
+    },
+    "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723": {
+      "guid": "https://www.theregister.com/a/5316723",
+      "fuente": "The Register - Security",
+      "titulo": "Data-grabbing grinches target Sainsbury's Christmas food orders",
+      "fecha_publicacion_iso": "2026-12-15T14:51:57+00:00",
+      "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-data-grabbing-grinches-target-sainsbury-s-christmas-food-ord-3f7ff0ea.html"
     }
   }
 }
