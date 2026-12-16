@@ -42855,6 +42855,350 @@
       "fecha_publicacion_iso": "2026-11-27T17:25:38+00:00",
       "fecha_agregada_iso": "2026-12-15T13:25:39.781923+00:00",
       "ruta_noticia": "/noticia/2026-12-15-normativa-general-para-el-tratamiento-de-datos-crediticios-r-f241f51d.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo": {
+      "guid": "c6f48f93-9369-4d19-835b-8619600e5392",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "Grabar el evento escolar no es lo mismo que publicarlo",
+      "fecha_publicacion_iso": "2026-12-16T07:43:31+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-grabar-el-evento-escolar-no-es-lo-mismo-que-publicarlo-07ba893f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/greg-frank-mace-ai-agent-audit-logs/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394043",
+      "fuente": "Help Net Security",
+      "titulo": "Three things a CISO should do when an AI agent goes live in 30 days",
+      "fecha_publicacion_iso": "2026-12-16T07:30:24+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-three-things-a-ciso-should-do-when-an-ai-agent-goes-live-in-b07ea17c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/0security-open-source-ai-security-agents/": {
+      "guid": "https://www.helpnetsecurity.com/?p=393749",
+      "fuente": "Help Net Security",
+      "titulo": "0security: Open-source AI security agents",
+      "fecha_publicacion_iso": "2026-12-16T07:00:57+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-0security-open-source-ai-security-agents-f44ed288.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/google-ai-use-at-work/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394376",
+      "fuente": "Help Net Security",
+      "titulo": "One in ten chats with Google’s AI is about work, and your security team may not know",
+      "fecha_publicacion_iso": "2026-12-16T06:30:10+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-one-in-ten-chats-with-googles-ai-is-about-work-and-your-secu-0409798d.html"
+    },
+    "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
+      "fecha_publicacion_iso": "2026-12-16T06:26:32+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-24-year-old-oracle24shell-database-flaw-lets-attackers-run-s-14465fb7.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/employee-built-ai-apps-video/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394195",
+      "fuente": "Help Net Security",
+      "titulo": "How to secure employee-built AI apps without banning them",
+      "fecha_publicacion_iso": "2026-12-16T06:00:47+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-how-to-secure-employee-built-ai-apps-without-banning-them-08ce4932.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+      "fecha_publicacion_iso": "2026-12-16T05:46:48+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cisa-flags-critical-vmware-vcenter-and-onlyoffice-flaws-expl-7241a00f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/cyber-threat-alliance-report-cyber-threat-attribution/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394360",
+      "fuente": "Help Net Security",
+      "titulo": "Cyberattack attribution has a consistency problem",
+      "fecha_publicacion_iso": "2026-12-16T05:30:47+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cyberattack-attribution-has-a-consistency-problem-33bb5d46.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/16/bloom-unauthorized-ai-commands-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394329",
+      "fuente": "Help Net Security",
+      "titulo": "Unapproved AI commands wipe directories, drop databases and overwrite shared code",
+      "fecha_publicacion_iso": "2026-12-16T05:00:17+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-unapproved-ai-commands-wipe-directories-drop-databases-and-o-9bbc09d9.html"
+    },
+    "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/": {
+      "guid": "https://krebsonsecurity.com/?p=74668",
+      "fuente": "Krebs on Security",
+      "titulo": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "fecha_publicacion_iso": "2026-12-16T03:00:29+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-ai-attack-tools-are-making-margin-calls-on-tech-debt-8d286c5d.html"
+    },
+    "http://www.elladodelmal.com/2026/12/cinco-mil-anos-tirando-huesos-el.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5582342835739215455",
+      "fuente": "El Lado del Mal",
+      "titulo": "Cinco mil años tirando huesos. El impacto de los Sucesos Aleatorios en la Historia de la Humanidad.",
+      "fecha_publicacion_iso": "2026-12-16T00:10:09+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cinco-mil-anos-tirando-huesos-el-impacto-de-los-sucesos-alea-5c040e8c.html"
+    },
+    "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem": {
+      "guid": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
+      "fuente": "Dark Reading",
+      "titulo": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
+      "fecha_publicacion_iso": "2026-12-15T22:27:20+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-kryptos-logic-s-ties-to-intellexa-reveals-scope-of-spyware-e-8909b372.html"
+    },
+    "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain": {
+      "guid": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
+      "fuente": "Dark Reading",
+      "titulo": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
+      "fecha_publicacion_iso": "2026-12-15T22:06:45+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-agentic-attack-on-german-engine-diagnostics-rapidly-infects-01973062.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/redsys-espana-confirma-robo-de-datos-de.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2198925609683451892",
+      "fuente": "Segu-Info",
+      "titulo": "Redsys e INDRA (España) confirman ciberataques y robos de tarjetas",
+      "fecha_publicacion_iso": "2026-12-15T20:55:48+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-redsys-e-indra-espana-confirman-ciberataques-y-robos-de-tarj-0b38804b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+      "fecha_publicacion_iso": "2026-12-15T20:53:52+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-breach-redsys-payment-gateway-500-000-credit-cards-e-6ffc6b38.html"
+    },
+    "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/": {
+      "guid": "6b21484adbbe007ca98532e2",
+      "fuente": "Wired - Security",
+      "titulo": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
+      "fecha_publicacion_iso": "2026-12-15T20:01:22+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-border-patrol-agent-charged-with-murder-in-alex-prettis-kill-ed787272.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+      "fuente": "BleepingComputer",
+      "titulo": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+      "fecha_publicacion_iso": "2026-12-15T20:00:03+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-ai-powered-attack-hijacked-deutz-serdia-updates-to-push-info-44d51d42.html"
+    },
+    "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services": {
+      "guid": "https://therecord.media/myanmar-scam-centers-chinese-national-charged-internet-services",
+      "fuente": "The Record",
+      "titulo": "Chinese national charged for providing internet services to Myanmar scam compounds",
+      "fecha_publicacion_iso": "2026-12-15T19:31:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-chinese-national-charged-for-providing-internet-services-to-3c273fc1.html"
+    },
+    "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals": {
+      "guid": "https://therecord.media/metlife-confirms-cyberattack-that-exposed-data-on-employee-benefits-portals",
+      "fuente": "The Record",
+      "titulo": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "fecha_publicacion_iso": "2026-12-15T18:26:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-metlife-confirms-cyberattack-that-exposed-data-on-employee-b-5707298e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+      "fuente": "BleepingComputer",
+      "titulo": "MetLife confirms cyberattack that exposed data on employee benefits portals",
+      "fecha_publicacion_iso": "2026-12-15T18:26:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-metlife-confirms-cyberattack-that-exposed-data-on-employee-b-5707298e.html"
+    },
+    "https://cyberscoop.com/doj-treasury-sanctions-charges-southeast-asia-scam-compounds-laos-mobile/": {
+      "guid": "https://cyberscoop.com/?p=91991",
+      "fuente": "CyberScoop",
+      "titulo": "Justice, Treasury strike out at Southeast Asia scam compound abetters",
+      "fecha_publicacion_iso": "2026-12-15T17:51:08+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-justice-treasury-strike-out-at-southeast-asia-scam-compound-647656fb.html"
+    },
+    "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers": {
+      "guid": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers",
+      "fuente": "Dark Reading",
+      "titulo": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
+      "fecha_publicacion_iso": "2026-12-15T17:46:26+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-self-spreading-nemesiis-worm-targeting-vulnerable-servers-49454a89.html"
+    },
+    "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/": {
+      "guid": "https://www.securityweek.com/?p=51509",
+      "fuente": "SecurityWeek",
+      "titulo": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
+      "fecha_publicacion_iso": "2026-12-15T17:26:33+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-doppel-hits-1-25-billion-valuation-with-150-million-series-d-7a0e6cce.html"
+    },
+    "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/": {
+      "guid": "6b21664880a2c080c0200276",
+      "fuente": "Wired - Security",
+      "titulo": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+      "fecha_publicacion_iso": "2026-12-15T17:24:20+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-kash-patel-can-thank-democrats-if-congress-renews-the-fbis-w-16d92582.html"
+    },
+    "https://www.securityweek.com/aurascape-raises-55-million-in-series-b-funding/": {
+      "guid": "https://www.securityweek.com/?p=51507",
+      "fuente": "SecurityWeek",
+      "titulo": "Aurascape Raises $55 Million in Series B Funding",
+      "fecha_publicacion_iso": "2026-12-15T16:32:56+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-aurascape-raises-55-million-in-series-b-funding-5e88928f.html"
+    },
+    "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html": {
+      "guid": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+      "fuente": "The Hacker News",
+      "titulo": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
+      "fecha_publicacion_iso": "2026-12-15T16:22:43+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-bex-supply-chain-attack-dumps-production-secrets-into-public-9381a719.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "fecha_publicacion_iso": "2026-12-15T16:18:25+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat-1e485053.html"
+    },
+    "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365": {
+      "guid": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
+      "fuente": "Dark Reading",
+      "titulo": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+      "fecha_publicacion_iso": "2026-12-15T16:18:25+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automat-1e485053.html"
+    },
+    "https://therecord.media/radnet-radiology-company-reports-cyberattacks": {
+      "guid": "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+      "fuente": "The Record",
+      "titulo": "Healthcare imaging giant RadNet reports multiple AI-backed cyber intrusions",
+      "fecha_publicacion_iso": "2026-12-15T16:11:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-healthcare-imaging-giant-radnet-reports-multiple-ai-backed-c-16dcfae3.html"
+    },
+    "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html": {
+      "guid": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+      "fuente": "The Hacker News",
+      "titulo": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
+      "fecha_publicacion_iso": "2026-12-15T16:10:25+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-flawed-signatures-let-researchers-recover-678-bitcoin-taproo-5276f906.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Trend Micro discloses data breach after NemesIIS attacks",
+      "fecha_publicacion_iso": "2026-12-15T16:00:30+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-trend-micro-discloses-data-breach-after-nemesiis-attacks-af19ba0e.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales": {
+      "guid": "445f80ff-1168-4acb-87e7-f60b27699e66",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales",
+      "fecha_publicacion_iso": "2026-12-15T15:12:43+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-la-aepd-recuerda-la-necesidad-de-reforzar-las-medidas-de-seg-d88c2fc6.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "fuente": "BleepingComputer",
+      "titulo": "Cloud security: Credentials can be rotated, but trust can't",
+      "fecha_publicacion_iso": "2026-12-15T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cloud-security-credentials-can-be-rotated-but-trust-can-t-b5ee0d0d.html"
+    },
+    "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html": {
+      "guid": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
+      "fecha_publicacion_iso": "2026-12-15T14:27:17+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-apple-ios-27-3-brings-back-icloud-private-relay-bug-exposing-16cdedc1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/radcom-neura-rca/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394375",
+      "fuente": "Help Net Security",
+      "titulo": "RADCOM Neura automates network troubleshooting with packet-level analysis",
+      "fecha_publicacion_iso": "2026-12-15T14:24:40+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-radcom-neura-automates-network-troubleshooting-with-packet-l-2fe24b4c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/pkware-data-exposure-map/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394369",
+      "fuente": "Help Net Security",
+      "titulo": "PKWARE offers free data exposure map to guide post-quantum migration",
+      "fecha_publicacion_iso": "2026-12-15T14:10:50+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-pkware-offers-free-data-exposure-map-to-guide-post-quantum-m-abd402c5.html"
+    },
+    "https://therecord.media/ukraine-sbu-operation-against-scam-centers": {
+      "guid": "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
+      "fuente": "The Record",
+      "titulo": "Ukraine busts call center networks that used deepfakes, dating scams to steal money",
+      "fecha_publicacion_iso": "2026-12-15T14:05:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-ukraine-busts-call-center-networks-that-used-deepfakes-datin-170308b9.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/viatrix-cloud-native-security-fabric-10-2/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394363",
+      "fuente": "Help Net Security",
+      "titulo": "Aviatrix makes post-quantum encryption the default for cloud connections",
+      "fecha_publicacion_iso": "2026-12-15T14:03:46+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-aviatrix-makes-post-quantum-encryption-the-default-for-cloud-f1e99543.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/15/act-security-pickbucket-flaw/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394212",
+      "fuente": "Help Net Security",
+      "titulo": "Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+      "fecha_publicacion_iso": "2026-12-15T14:00:18+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-act-security-uncovers-pickbucket-flaw-in-30-s3-compatible-st-baa14783.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/certbot-actualiza-p-256-por-p-384-en.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2750423180963741639",
+      "fuente": "Segu-Info",
+      "titulo": "Certbot: actualiza P-256 por P-384 en millones de sitios",
+      "fecha_publicacion_iso": "2026-12-15T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-certbot-actualiza-p-256-por-p-384-en-millones-de-sitios-9970488d.html"
+    },
+    "https://www.securityweek.com/cyberattack-leaves-shelves-empty-and-halts-online-shopping-at-australias-woolworths-grocery-stores/": {
+      "guid": "https://www.securityweek.com/?p=51501",
+      "fuente": "SecurityWeek",
+      "titulo": "Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+      "fecha_publicacion_iso": "2026-12-15T13:24:51+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cyberattack-leaves-shelves-empty-and-halts-online-shopping-a-7b41a388.html"
+    },
+    "https://www.securityweek.com/eu-sanctions-iranian-hackers-over-supermarket-refrigerator-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51502",
+      "fuente": "SecurityWeek",
+      "titulo": "EU Sanctions Iranian Hackers Over Supermarket Refrigerator Attacks",
+      "fecha_publicacion_iso": "2026-12-15T13:19:29+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-eu-sanctions-iranian-hackers-over-supermarket-refrigerator-a-5ace6f63.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses",
+      "fuente": "Dark Reading",
+      "titulo": "LG Probe Puts South Korea's Industrial Cyber Defenses Under Scrutiny",
+      "fecha_publicacion_iso": "2026-12-15T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-16T08:09:37.216556+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-lg-probe-puts-south-korea-s-industrial-cyber-defenses-under-46a42850.html"
     }
   }
 }
