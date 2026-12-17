@@ -43783,6 +43783,126 @@
       "fecha_publicacion_iso": "2026-12-15T14:51:57+00:00",
       "fecha_agregada_iso": "2026-12-16T19:39:26.552559+00:00",
       "ruta_noticia": "/noticia/2026-12-16-data-grabbing-grinches-target-sainsbury-s-christmas-food-ord-3f7ff0ea.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "fuente": "BleepingComputer",
+      "titulo": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "fecha_publicacion_iso": "2026-12-17T01:34:34+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-us-justice-department-confirms-cyberattack-amid-ai-hacking-w-25817a02.html"
+    },
+    "http://www.elladodelmal.com/2026/12/entrevista-daniel-alfocea-cr0hn-sobre.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-240889286179201909",
+      "fuente": "El Lado del Mal",
+      "titulo": "Entrevista a Daniel Alfocea \"Cr0hn\" sobre IA & Ciberseguridad",
+      "fecha_publicacion_iso": "2026-12-16T23:29:40+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-entrevista-a-daniel-alfocea-cr0hn-sobre-ia-ciberseguridad-cd1f2ae3.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "fecha_publicacion_iso": "2026-12-16T22:32:21+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-luxury-watchmaker-omega-discloses-data-breach-impacting-cust-fe64bcef.html"
+    },
+    "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks": {
+      "guid": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "fuente": "Dark Reading",
+      "titulo": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "fecha_publicacion_iso": "2026-12-16T22:23:17+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-insurance-sector-s-cybersecurity-challenges-spiral-amid-spat-0254b078.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hostelworld data breach exposes guest bookings, contact details",
+      "fecha_publicacion_iso": "2026-12-16T21:37:40+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hostelworld-data-breach-exposes-guest-bookings-contact-detai-0e570f4b.html"
+    },
+    "https://cyberscoop.com/eset-randreaper-uefi-wiper-malware-israeli-firm-iran-aligned/": {
+      "guid": "https://cyberscoop.com/?p=92023",
+      "fuente": "CyberScoop",
+      "titulo": "ESET identifies new wiper malware targeting Israeli critical infrastructure",
+      "fecha_publicacion_iso": "2026-12-16T21:09:31+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-eset-identifies-new-wiper-malware-targeting-israeli-critical-4f3db813.html"
+    },
+    "https://therecord.media/warner-senate-intelligence-ai": {
+      "guid": "https://therecord.media/warner-senate-intelligence-ai",
+      "fuente": "The Record",
+      "titulo": "Warner plans AI focus as Senate Intel Committee chair",
+      "fecha_publicacion_iso": "2026-12-16T21:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-warner-plans-ai-focus-as-senate-intel-committee-chair-404e8f36.html"
+    },
+    "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS": {
+      "guid": "https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS",
+      "fuente": "The Record",
+      "titulo": "CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug",
+      "fecha_publicacion_iso": "2026-12-16T20:52:00+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cisa-cyber-researchers-warn-of-ransomware-gangs-using-nemesi-ab60c85c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+      "fuente": "BleepingComputer",
+      "titulo": "Resy dining reservation service taken offline after security incident",
+      "fecha_publicacion_iso": "2026-12-16T20:46:03+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-resy-dining-reservation-service-taken-offline-after-security-15568c30.html"
+    },
+    "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai": {
+      "guid": "https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai",
+      "fuente": "The Record",
+      "titulo": "Australia grapples with dozens of cyberattacks as PM blames AI",
+      "fecha_publicacion_iso": "2026-12-16T20:43:00+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-australia-grapples-with-dozens-of-cyberattacks-as-pm-blames-341b9d0a.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+      "fecha_publicacion_iso": "2026-12-16T20:42:34+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-05223b70.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
+      "fuente": "Dark Reading",
+      "titulo": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+      "fecha_publicacion_iso": "2026-12-16T20:38:20+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-randreaper-uefi-wiper-targets-israeli-security-ecosystem-548c8e10.html"
+    },
+    "https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/": {
+      "guid": "https://cyberscoop.com/?p=92011",
+      "fuente": "CyberScoop",
+      "titulo": "Google debuts Titanium, a restricted-access AI model for cyber defense",
+      "fecha_publicacion_iso": "2026-12-16T19:52:28+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-google-debuts-titanium-a-restricted-access-ai-model-for-cybe-5ad8f160.html"
+    },
+    "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html": {
+      "guid": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "fecha_publicacion_iso": "2026-12-16T19:26:51+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-new-linux-dirty-wrap-exploit-lets-unprivileged-users-gain-ro-69f115ac.html"
+    },
+    "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html": {
+      "guid": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+      "fuente": "The Hacker News",
+      "titulo": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+      "fecha_publicacion_iso": "2026-12-16T18:49:03+00:00",
+      "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
+      "ruta_noticia": "/noticia/2026-12-16-cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-85e72630.html"
     }
   }
 }
