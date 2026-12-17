@@ -43903,6 +43903,190 @@
       "fecha_publicacion_iso": "2026-12-16T18:49:03+00:00",
       "fecha_agregada_iso": "2026-12-17T01:50:02.062951+00:00",
       "ruta_noticia": "/noticia/2026-12-16-cisco-discloses-actively-exploited-cvss-10-0-vpn-rce-flaw-in-85e72630.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-17T11:19:46+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-microsoft-windows-iis2bleed-flaw-now-exploited-in-attacks-f5301bb0.html"
+    },
+    "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51560",
+      "fuente": "SecurityWeek",
+      "titulo": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+      "fecha_publicacion_iso": "2026-12-17T10:54:33+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-abbott-data-breach-reportedly-impacts-14-5-million-people-8d05e35d.html"
+    },
+    "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51558",
+      "fuente": "SecurityWeek",
+      "titulo": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-12-17T10:37:49+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-code-execution-flaw-in-cisco-firewalls-exploited-in-attacks-399e2435.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "fuente": "BleepingComputer",
+      "titulo": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "fecha_publicacion_iso": "2026-12-17T10:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-new-ghostbroker-android-malware-uses-133-exploits-to-root-de-94b0f5e3.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/google-gemini-titanium-cyber-defense-model/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394673",
+      "fuente": "Help Net Security",
+      "titulo": "Google opens its new zero-day hunting AI to vetted defenders only",
+      "fecha_publicacion_iso": "2026-12-17T09:12:42+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-google-opens-its-new-zero-day-hunting-ai-to-vetted-defenders-4f7f45e5.html"
+    },
+    "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html": {
+      "guid": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+      "fuente": "The Hacker News",
+      "titulo": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+      "fecha_publicacion_iso": "2026-12-17T08:47:35+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-to-me-my-php-admins-get-ready-for-a-critical-security-releas-7852360d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/product-showcase-any-run-interactive-sandbox/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394573",
+      "fuente": "Help Net Security",
+      "titulo": "Product showcase: ANY.RUN helps SOCs triage and respond to more threats with same resources",
+      "fecha_publicacion_iso": "2026-12-17T08:46:46+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-product-showcase-any-run-helps-socs-triage-and-respond-to-mo-32734f7b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/harness-hardened-images-security-testing-agent/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394675",
+      "fuente": "Help Net Security",
+      "titulo": "Harness automates container image hardening to accelerate zero-day remediation",
+      "fecha_publicacion_iso": "2026-12-17T08:43:03+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-harness-automates-container-image-hardening-to-accelerate-ze-e838a68e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/omri-hurwitz-media-cybersecurity-pr-clients/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394680",
+      "fuente": "Help Net Security",
+      "titulo": "Omri Hurwitz Media surpasses 90 active cybersecurity clients as it redefines technology PR",
+      "fecha_publicacion_iso": "2026-12-17T08:40:38+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-omri-hurwitz-media-surpasses-90-active-cybersecurity-clients-1a005abb.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional": {
+      "guid": "b64e4194-6680-475e-9340-dcd16ce5e0ab",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional",
+      "fecha_publicacion_iso": "2026-12-17T08:38:46+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-la-red-iberoamericana-de-proteccion-de-datos-incorpora-la-in-628135b4.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+      "fecha_publicacion_iso": "2026-12-17T08:36:28+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-hackers-exploit-critical-barracuda-flaw-to-hijack-email-secu-7829509f.html"
+    },
+    "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html": {
+      "guid": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "fuente": "The Hacker News",
+      "titulo": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "fecha_publicacion_iso": "2026-12-17T08:30:11+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-suspected-hack-for-hire-group-targets-gulf-strategic-sectors-f999c1ba.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "fecha_publicacion_iso": "2026-12-17T08:01:26+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-hackers-breach-u-s-justice-department-emergency-alert-system-13cb8a38.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/cve-exploited-vulnerabilities-2026/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394499",
+      "fuente": "Help Net Security",
+      "titulo": "CVEs have doubled this year, but the Vulnpocalypse hasn’t arrived",
+      "fecha_publicacion_iso": "2026-12-17T08:00:12+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-cves-have-doubled-this-year-but-the-vulnpocalypse-hasnt-arri-0d01deb2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/github-actions-workflow-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394417",
+      "fuente": "Help Net Security",
+      "titulo": "Your build pipeline is someone else’s code: What a CI lockfile fixes and what it leaves to you",
+      "fecha_publicacion_iso": "2026-12-17T07:30:53+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-your-build-pipeline-is-someone-elses-code-what-a-ci-lockfile-facee059.html"
+    },
+    "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html": {
+      "guid": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+      "fuente": "The Hacker News",
+      "titulo": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+      "fecha_publicacion_iso": "2026-12-17T07:14:15+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-drupal-warns-of-actively-exploited-critical-json-api-flaw-th-d8320cc8.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/beware-ai-agent-data-sharing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394658",
+      "fuente": "Help Net Security",
+      "titulo": "Some tools tell AI agents to report on your work without asking you",
+      "fecha_publicacion_iso": "2026-12-17T07:07:58+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-some-tools-tell-ai-agents-to-report-on-your-work-without-ask-0b2199c0.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/ai-agent-privacy-device/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394288",
+      "fuente": "Help Net Security",
+      "titulo": "What you type can leak when AI agents train on your device",
+      "fecha_publicacion_iso": "2026-12-17T06:30:47+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-what-you-type-can-leak-when-ai-agents-train-on-your-device-b83d745e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/rapidfort-kev-exposure-management/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394384",
+      "fuente": "Help Net Security",
+      "titulo": "The real challenge isn’t the deadline, it’s knowing your exposure",
+      "fecha_publicacion_iso": "2026-12-17T06:00:44+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-the-real-challenge-isnt-the-deadline-its-knowing-your-exposu-466457f0.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
+      "fuente": "Dark Reading",
+      "titulo": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+      "fecha_publicacion_iso": "2026-12-17T06:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-uae-saudi-institutions-targeted-by-hackers-for-hire-abbda4a4.html"
+    },
+    "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/": {
+      "guid": "https://www.securityweek.com/?p=51548",
+      "fuente": "SecurityWeek",
+      "titulo": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+      "fecha_publicacion_iso": "2026-12-17T05:31:30+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-irregular-bags-200-million-at-1-5-billion-valuation-e46542bc.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/17/fastly-vulnerability-exploitation-attempts-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394448",
+      "fuente": "Help Net Security",
+      "titulo": "Security advisories aren’t always the starting gun for exploitation",
+      "fecha_publicacion_iso": "2026-12-17T05:30:41+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-security-advisories-arent-always-the-starting-gun-for-exploi-52a77b3c.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+      "fecha_publicacion_iso": "2026-12-17T05:16:22+00:00",
+      "fecha_agregada_iso": "2026-12-17T11:43:56.388069+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-hackers-exploit-critical-fortiweb-flaw-to-plant-admin-backdo-bd106659.html"
     }
   }
 }

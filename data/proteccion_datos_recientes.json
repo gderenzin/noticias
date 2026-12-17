@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional",
+    "fuente": "AEPD (España) - Notas de prensa",
+    "idioma": "es",
+    "url_fuente_feed": "https://www.aepd.es/noticias/feed.xml",
+    "dominio_fuente": "aepd.es",
+    "enlace": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional",
+    "guid": "b64e4194-6680-475e-9340-dcd16ce5e0ab",
+    "fecha_publicacion_iso": "2026-12-17T08:38:46+00:00",
+    "fecha_publicacion_original": "Thu, 17 Dec 2026 09:38:46 +0100",
+    "extracto_original": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional AEPD Jue, 17/12/2026 La Red pasa a denominarse Red Iberoamericana de Protección de Datos e Inteligencia Artificial (RIPD-IA) a propuesta de la Agencia Española de Protección de Datos, que ostenta la Secretaría Permanente, reforzando su posicionamiento ante los retos que plantea esta tecnología La AEPD liderará junto con Brasil un nuevo grupo de trabajo sobre experimentación regulatoria, sandboxes y espacios de innovación, con especial atención a la inteligencia artificial Quito (Ecuador) acogerá en 2027 el próximo Encuentro Iberoamericano, iniciando una nueva etapa caracterizada por la itinerancia de las reuniones anuales",
+    "contenido_ampliado": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional AEPD Jue, 17/12/2026 La Red pasa a denominarse Red Iberoamericana de Protección de Datos e Inteligencia Artificial (RIPD-IA) a propuesta de la Agencia Española de Protección de Datos, que ostenta la Secretaría Permanente, reforzando su posicionamiento ante los retos que plantea esta tecnología La AEPD liderará junto con Brasil un nuevo grupo de trabajo sobre experimentación regulatoria, sandboxes y espacios de innovación, con especial atención a la inteligencia artificial Quito (Ecuador) acogerá en 2027 el próximo Encuentro Iberoamericano, iniciando una nueva etapa caracterizada por la itinerancia de las reuniones anuales…",
+    "imagen_url": null,
+    "categoria": "proteccion_datos",
+    "imagen_local": "/imagenes/2026-12-17/card_47f44dfd1e.jpg",
+    "resumen_ia": null,
+    "resumen_ia_ok": false,
+    "imagen_es_generica": true,
+    "ruta_noticia": "/noticia/2026-12-17-la-red-iberoamericana-de-proteccion-de-datos-incorpora-la-in-628135b4.html"
+  },
+  {
     "titulo": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
     "fuente": "European Data Protection Board (EDPB) - News",
     "idioma": "en",
@@ -384,25 +404,5 @@
     "resumen_ia_ok": true,
     "imagen_es_generica": true,
     "ruta_noticia": "/noticia/2026-11-26-hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gd-458cfaad.html"
-  },
-  {
-    "titulo": "La AEPD celebra su primera jornada con espacio propio en las Jornadas STIC, dedicada a la ciberseguridad y la protección de datos",
-    "fuente": "AEPD (España) - Notas de prensa",
-    "idioma": "es",
-    "url_fuente_feed": "https://www.aepd.es/noticias/feed.xml",
-    "dominio_fuente": "aepd.es",
-    "enlace": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-celebra-primera-jornada-con-espacio-propio-jornadas-stic",
-    "guid": "80efc79a-6bb1-410e-aadc-4ec220f1d66a",
-    "fecha_publicacion_iso": "2026-11-24T13:03:13+00:00",
-    "fecha_publicacion_original": "Tue, 24 Nov 2026 14:03:13 +0100",
-    "extracto_original": "La AEPD celebra su primera jornada con espacio propio en las Jornadas STIC, dedicada a la ciberseguridad y la protección de datos AEPD Mar, 24/11/2026 El presidente de la Agencia, Lorenzo Cotino, ha puesto en valor el trabajo de la AEPD en inteligencia artificial como primera institución del sector público en lanzar e implementar una política de IA El adjunto, Francisco Pérez Bes, ha recordado que, cuando un incidente compromete información personal, también están en juego los derechos y las libertades de las personas La Agencia ha compartido con las asociaciones profesionales reflexiones sobre el nuevo ‘Estatuto del delegado de protección de datos’",
-    "contenido_ampliado": "La AEPD celebra su primera jornada con espacio propio en las Jornadas STIC, dedicada a la ciberseguridad y la protección de datos AEPD Mar, 24/11/2026 El presidente de la Agencia, Lorenzo Cotino, ha puesto en valor el trabajo de la AEPD en inteligencia artificial como primera institución del sector público en lanzar e implementar una política de IA El adjunto, Francisco Pérez Bes, ha recordado que, cuando un incidente compromete información personal, también están en juego los derechos y las libertades de las personas La Agencia ha compartido con las asociaciones profesionales reflexiones sobre el nuevo ‘Estatuto del delegado de protección de datos’…",
-    "imagen_url": null,
-    "categoria": "proteccion_datos",
-    "imagen_local": "/imagenes/2026-11-24/card_6655477fc6.jpg",
-    "resumen_ia": null,
-    "resumen_ia_ok": false,
-    "imagen_es_generica": true,
-    "ruta_noticia": "/noticia/2026-11-24-la-aepd-celebra-su-primera-jornada-con-espacio-propio-en-las-d4659122.html"
   }
 ]
