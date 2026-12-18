@@ -44455,6 +44455,150 @@
       "fecha_publicacion_iso": "2026-12-17T03:56:04+00:00",
       "fecha_agregada_iso": "2026-12-17T18:37:36.780014+00:00",
       "ruta_noticia": "/noticia/2026-12-17-redis-recovering-after-attackers-creamed-creds-boosted-backu-09d7dbc5.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072": {
+      "guid": "https://www.theregister.com/a/5317072",
+      "fuente": "The Register - Security",
+      "titulo": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+      "fecha_publicacion_iso": "2026-12-18T00:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-8fc32429.html"
+    },
+    "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544": {
+      "guid": "https://www.theregister.com/a/5317544",
+      "fuente": "The Register - Security",
+      "titulo": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+      "fecha_publicacion_iso": "2026-12-17T23:32:20+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-cisco-inferno-10-0-rated-firewall-flaw-already-under-attack-e5b5ba88.html"
+    },
+    "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/": {
+      "guid": "https://cyberscoop.com/?p=92042",
+      "fuente": "CyberScoop",
+      "titulo": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+      "fecha_publicacion_iso": "2026-12-17T23:20:14+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-russian-man-gets-100-months-in-prison-for-role-in-oil-and-ga-3101a052.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "fuente": "Dark Reading",
+      "titulo": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "fecha_publicacion_iso": "2026-12-17T22:35:32+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-abbott-suffers-14m-data-breach-amp-class-1-device-recall-45b9ec99.html"
+    },
+    "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534": {
+      "guid": "https://www.theregister.com/a/5317534",
+      "fuente": "The Register - Security",
+      "titulo": "Inception joins the ARTEX hacking party",
+      "fecha_publicacion_iso": "2026-12-17T22:28:50+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-inception-joins-the-artex-hacking-party-1841d98a.html"
+    },
+    "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one": {
+      "guid": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "fuente": "Dark Reading",
+      "titulo": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "fecha_publicacion_iso": "2026-12-17T21:30:07+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-what-we-missed-chinese-code-found-in-air-force-s-platform-on-166f2de1.html"
+    },
+    "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387": {
+      "guid": "https://www.theregister.com/a/5317387",
+      "fuente": "The Register - Security",
+      "titulo": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+      "fecha_publicacion_iso": "2026-12-17T21:06:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-openai-s-gpt-6-3-astra-guesses-iphone-pins-from-videos-of-th-cf5b9fac.html"
+    },
+    "http://www.elladodelmal.com/2026/12/openai-gpt-63-astra-weaponiza-los.html": {
+      "guid": "http://www.elladodelmal.com/2026/12/openai-gpt-63-astra-weaponiza-los.html",
+      "fuente": "El Lado del Mal",
+      "titulo": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+      "fecha_publicacion_iso": "2026-12-17T21:06:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-openai-s-gpt-6-3-astra-guesses-iphone-pins-from-videos-of-th-cf5b9fac.html"
+    },
+    "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/": {
+      "guid": "6b241dd500ac678aae52ed70",
+      "fuente": "Wired - Security",
+      "titulo": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "fecha_publicacion_iso": "2026-12-17T20:47:10+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-an-american-accused-of-hacking-motorola-vanished-in-a-plane-c785dd58.html"
+    },
+    "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494": {
+      "guid": "https://www.theregister.com/a/5317494",
+      "fuente": "The Register - Security",
+      "titulo": "Imagine a social network without the surveillance",
+      "fecha_publicacion_iso": "2026-12-17T20:32:23+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-imagine-a-social-network-without-the-surveillance-5647344e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "fuente": "BleepingComputer",
+      "titulo": "Booking.com warns of third-party breach exposing ID verification data",
+      "fecha_publicacion_iso": "2026-12-17T20:19:23+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-booking-com-warns-of-third-party-breach-exposing-id-verifica-03ae1b5c.html"
+    },
+    "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-17T19:48:21+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-critical-node-js-26-json-parse-flaw-could-allow-unauthentica-abc6c2fe.html"
+    },
+    "https://cyberscoop.com/iranian-hackers-fake-cbs-news-atlantic-council-randapp-dotnetagent/": {
+      "guid": "https://cyberscoop.com/?p=92034",
+      "fuente": "CyberScoop",
+      "titulo": "Iranian espionage campaign targeting academics, former officials tracks alongside war",
+      "fecha_publicacion_iso": "2026-12-17T19:41:41+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-iranian-espionage-campaign-targeting-academics-former-offici-6ced31b4.html"
+    },
+    "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat": {
+      "guid": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+      "fuente": "The Record",
+      "titulo": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "fecha_publicacion_iso": "2026-12-17T19:33:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-spyware-maker-candiru-developed-zero-click-exploit-targeting-06bbc34d.html"
+    },
+    "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501": {
+      "guid": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501",
+      "fuente": "The Register - Security",
+      "titulo": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+      "fecha_publicacion_iso": "2026-12-17T19:33:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-spyware-maker-candiru-developed-zero-click-exploit-targeting-06bbc34d.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+      "fuente": "BleepingComputer",
+      "titulo": "Redis suffers security breach exposing customer database backups",
+      "fecha_publicacion_iso": "2026-12-17T19:24:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-redis-suffers-security-breach-exposing-customer-database-bac-2dd4c319.html"
+    },
+    "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+      "fecha_publicacion_iso": "2026-12-17T18:55:47+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-threatsday-18-second-account-hijack-ai-powered-bank-hacks-10-dc804eb1.html"
+    },
+    "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/": {
+      "guid": "https://www.securityweek.com/?p=51571",
+      "fuente": "SecurityWeek",
+      "titulo": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+      "fecha_publicacion_iso": "2026-12-17T18:35:51+00:00",
+      "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
+      "ruta_noticia": "/noticia/2026-12-17-php-security-updates-resolve-critical-code-execution-vulnera-1f016bd4.html"
     }
   }
 }
