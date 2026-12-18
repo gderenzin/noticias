@@ -44671,6 +44671,430 @@
       "fecha_publicacion_iso": "2026-12-18T01:00:00+00:00",
       "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
       "ruta_noticia": "/noticia/2026-12-18-how-ai-enables-proactive-prevention-introducing-frontier-vir-bbec9b24.html"
+    },
+    "https://therecord.media/british-tax-agency-hacked-and-never-told-victims": {
+      "guid": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "fuente": "The Record",
+      "titulo": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+      "fecha_publicacion_iso": "2026-12-18T15:22:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-british-tax-agency-was-hacked-and-never-told-8-5-million-peo-92642746.html"
+    },
+    "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions": {
+      "guid": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+      "fuente": "The Record",
+      "titulo": "Polish energy giants report cyberattacks, warn of service disruptions, possible data theft",
+      "fecha_publicacion_iso": "2026-12-18T15:21:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-polish-energy-giants-report-cyberattacks-warn-of-service-dis-cd999295.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
+      "fuente": "BleepingComputer",
+      "titulo": "Chatbots Are Your Frontline and Your Biggest Risk",
+      "fecha_publicacion_iso": "2026-12-18T15:00:10+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-chatbots-are-your-frontline-and-your-biggest-risk-21ab7510.html"
+    },
+    "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk": {
+      "guid": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+      "fuente": "Dark Reading",
+      "titulo": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+      "fecha_publicacion_iso": "2026-12-18T15:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-time-to-ownership-is-your-largest-hidden-delay-in-reducing-r-6538180a.html"
+    },
+    "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/": {
+      "guid": "https://www.securityweek.com/?p=51589",
+      "fuente": "SecurityWeek",
+      "titulo": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+      "fecha_publicacion_iso": "2026-12-18T14:36:17+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-in-other-news-deloitte-breach-affects-390k-googles-gemini-ti-890f0950.html"
+    },
+    "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/": {
+      "guid": "https://www.securityweek.com/?p=51587",
+      "fuente": "SecurityWeek",
+      "titulo": "Fake Job Interview Led to 1Password Data Breach",
+      "fecha_publicacion_iso": "2026-12-18T14:31:09+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-fake-job-interview-led-to-1password-data-breach-4c319c4a.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662": {
+      "guid": "https://www.theregister.com/a/5317662",
+      "fuente": "The Register - Security",
+      "titulo": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+      "fecha_publicacion_iso": "2026-12-18T14:27:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-1password-to-ditch-corporate-linux-devices-after-bogus-job-i-73562f1d.html"
+    },
+    "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front": {
+      "guid": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
+      "fuente": "The Record",
+      "titulo": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+      "fecha_publicacion_iso": "2026-12-18T14:20:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-f0c924e3.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+      "fuente": "Dark Reading",
+      "titulo": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+      "fecha_publicacion_iso": "2026-12-18T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-amid-increasing-attacks-small-businesses-need-more-governmen-24098f0a.html"
+    },
+    "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/": {
+      "guid": "https://www.securityweek.com/?p=51585",
+      "fuente": "SecurityWeek",
+      "titulo": "Microsoft Security Scan Triggered Major Azure Outage",
+      "fecha_publicacion_iso": "2026-12-18T12:53:57+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-microsoft-security-scan-triggered-major-azure-outage-f0555062.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/dirty-wrap-vulnerabilidad-en-linux.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5817798449922984141",
+      "fuente": "Segu-Info",
+      "titulo": "Dirty Wrap: vulnerabilidad en Linux permite a usuarios locales obtener root (CVE-2026-145930)",
+      "fecha_publicacion_iso": "2026-12-18T12:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-dirty-wrap-vulnerabilidad-en-linux-permite-a-usuarios-locale-6f9a1a7c.html"
+    },
+    "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/": {
+      "guid": "https://www.securityweek.com/?p=51583",
+      "fuente": "SecurityWeek",
+      "titulo": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+      "fecha_publicacion_iso": "2026-12-18T12:20:42+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-palo-alto-networks-confirms-clutch-security-deal-following-r-9616900b.html"
+    },
+    "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "fecha_publicacion_iso": "2026-12-18T12:02:23+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-critical-litellm-proxy-flaws-enable-admin-takeover-and-ai-pr-3ae866df.html"
+    },
+    "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en": {
+      "guid": "bd0ad699-aa60-4ee7-9f70-1db729f553d7",
+      "fuente": "European Data Protection Board (EDPB) - News",
+      "titulo": "End of year message from EDPB Chair Anu Talus",
+      "fecha_publicacion_iso": "2026-12-18T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-end-of-year-message-from-edpb-chair-anu-talus-4b15f1f7.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639": {
+      "guid": "https://www.theregister.com/a/5317639",
+      "fuente": "The Register - Security",
+      "titulo": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
+      "fecha_publicacion_iso": "2026-12-18T11:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-three-uk-councils-suffer-disruption-amid-suspected-nemesiis-3ddfa121.html"
+    },
+    "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html": {
+      "guid": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "fuente": "The Hacker News",
+      "titulo": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+      "fecha_publicacion_iso": "2026-12-18T11:37:38+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-suspected-iranian-hackers-use-fake-atlantic-council-and-cbs-12db1dfe.html"
+    },
+    "https://therecord.media/british-brands-report-wave-of-christmas-breaches": {
+      "guid": "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+      "fuente": "The Record",
+      "titulo": "More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads",
+      "fecha_publicacion_iso": "2026-12-18T11:26:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-more-than-20-brands-hit-in-10-days-as-britains-christmas-cyb-da5dc26b.html"
+    },
+    "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html": {
+      "guid": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "fuente": "The Hacker News",
+      "titulo": "How to Prove Your AI Guardrails Stop Real Attacks",
+      "fecha_publicacion_iso": "2026-12-18T11:25:19+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-how-to-prove-your-ai-guardrails-stop-real-attacks-8a086d7a.html"
+    },
+    "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html": {
+      "guid": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+      "fecha_publicacion_iso": "2026-12-18T11:13:35+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-apache-traffic-server-patches-39-vulnerabilities-including-t-e1dc9bae.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394872",
+      "fuente": "Help Net Security",
+      "titulo": "Persona introduces spoken authorization to defend against phishing and injection attacks",
+      "fecha_publicacion_iso": "2026-12-18T11:05:52+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-persona-introduces-spoken-authorization-to-defend-against-ph-22db0bef.html"
+    },
+    "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/": {
+      "guid": "https://www.securityweek.com/?p=51579",
+      "fuente": "SecurityWeek",
+      "titulo": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+      "fecha_publicacion_iso": "2026-12-18T11:04:15+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-second-anthropic-found-drupal-flaw-comes-under-attack-c738d75e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/red-hat-pqc-readiness-review/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394860",
+      "fuente": "Help Net Security",
+      "titulo": "Red Hat offers free readiness review to kick-start post-quantum migration",
+      "fecha_publicacion_iso": "2026-12-18T10:56:09+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-red-hat-offers-free-readiness-review-to-kick-start-post-quan-551c0f15.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394838",
+      "fuente": "Help Net Security",
+      "titulo": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+      "fecha_publicacion_iso": "2026-12-18T10:55:29+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-russian-cybercriminal-who-funded-scada-attacks-on-oil-and-ga-5a757784.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/fiorano-ai-shield/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394851",
+      "fuente": "Help Net Security",
+      "titulo": "Fiorano AI Shield detects malicious requests before they reach critical business systems",
+      "fecha_publicacion_iso": "2026-12-18T10:49:58+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-fiorano-ai-shield-detects-malicious-requests-before-they-rea-bece2f2d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/gitlab-19-7-new-capabilities/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394840",
+      "fuente": "Help Net Security",
+      "titulo": "GitLab 19.7 adds safeguards for agent-driven software development",
+      "fecha_publicacion_iso": "2026-12-18T10:40:22+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-gitlab-19-7-adds-safeguards-for-agent-driven-software-develo-48dc0547.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+      "fuente": "BleepingComputer",
+      "titulo": "Deloitte data breach exposed info of nearly 390,000 employees",
+      "fecha_publicacion_iso": "2026-12-18T10:20:40+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-deloitte-data-breach-exposed-info-of-nearly-390-000-employee-f23de448.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/vishing-phishing-kit-us-uk-banks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394828",
+      "fuente": "Help Net Security",
+      "titulo": "Cloaked phishing kit built for live vishing calls targets customers of some 40 banks",
+      "fecha_publicacion_iso": "2026-12-18T10:12:36+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-cloaked-phishing-kit-built-for-live-vishing-calls-targets-cu-e45d0a08.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/nist-deepfake-detection-framework/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394799",
+      "fuente": "Help Net Security",
+      "titulo": "NIST wants forensic labs’ deepfake findings to stand up in court",
+      "fecha_publicacion_iso": "2026-12-18T10:01:21+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-nist-wants-forensic-labs-deepfake-findings-to-stand-up-in-co-fa6c219e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/upwind-ai-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394792",
+      "fuente": "Help Net Security",
+      "titulo": "Upwind positions itself for the next phase of AI security as the market consolidates",
+      "fecha_publicacion_iso": "2026-12-18T09:50:34+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-upwind-positions-itself-for-the-next-phase-of-ai-security-as-d5da60d9.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394797",
+      "fuente": "Help Net Security",
+      "titulo": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
+      "fecha_publicacion_iso": "2026-12-18T09:46:05+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-booking-com-discloses-second-breach-this-year-customers-id-v-a9c06c4d.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-keycloak-y-red-hat-single-sign": {
+      "guid": "721772 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Omisión de autenticación en Keycloak y Red Hat Single Sign-On",
+      "fecha_publicacion_iso": "2026-12-18T09:39:31+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-omision-de-autenticacion-en-keycloak-y-red-hat-single-sign-o-00693cbc.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-broadcom-2": {
+      "guid": "721770 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Broadcom",
+      "fecha_publicacion_iso": "2026-12-18T09:34:07+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-multiples-vulnerabilidades-en-productos-de-broadcom-a7892153.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos": {
+      "guid": "2f6e8852-694c-403d-ad83-754787ecaa54",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos",
+      "fecha_publicacion_iso": "2026-12-18T09:30:30+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-la-aepd-comparte-con-jueces-ucranianos-su-experiencia-en-la-be8fd349.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266": {
+      "guid": "https://www.theregister.com/a/5317266",
+      "fuente": "The Register - Security",
+      "titulo": "Blue Badge holders' personal details exposed in parking supplier breach",
+      "fecha_publicacion_iso": "2026-12-18T09:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-blue-badge-holders-personal-details-exposed-in-parking-suppl-0edb0622.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-samba": {
+      "guid": "721769 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Samba",
+      "fecha_publicacion_iso": "2026-12-18T09:24:46+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-multiples-vulnerabilidades-en-samba-d160b2de.html"
+    },
+    "https://therecord.media/crypto-thefts-hit-record-ten-billion": {
+      "guid": "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+      "fuente": "The Record",
+      "titulo": "Crypto thefts top record $10 billion in 2026, with North Korea behind most losses",
+      "fecha_publicacion_iso": "2026-12-18T09:17:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-crypto-thefts-top-record-10-billion-in-2026-with-north-korea-8f64ba14.html"
+    },
+    "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/": {
+      "guid": "https://www.securityweek.com/?p=51576",
+      "fuente": "SecurityWeek",
+      "titulo": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "fecha_publicacion_iso": "2026-12-18T09:12:30+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-barracuda-warns-of-third-exploited-esg-vulnerability-since-n-ad4e33f9.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "fecha_publicacion_iso": "2026-12-18T09:12:30+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-barracuda-warns-of-third-exploited-esg-vulnerability-since-n-ad4e33f9.html"
+    },
+    "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+      "fuente": "SecurityWeek",
+      "titulo": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "fecha_publicacion_iso": "2026-12-18T09:12:30+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-barracuda-warns-of-third-exploited-esg-vulnerability-since-n-ad4e33f9.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/18/barracuda-esg-flaw-exploited-cve-2026-151754/",
+      "fuente": "Help Net Security",
+      "titulo": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+      "fecha_publicacion_iso": "2026-12-18T09:12:30+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-barracuda-warns-of-third-exploited-esg-vulnerability-since-n-ad4e33f9.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio": {
+      "guid": "721766 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en FUEL CMS de Daylight Studio",
+      "fecha_publicacion_iso": "2026-12-18T09:07:36+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-multiples-vulnerabilidades-en-fuel-cms-de-daylight-studio-9596a018.html"
+    },
+    "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51574",
+      "fuente": "SecurityWeek",
+      "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "fecha_publicacion_iso": "2026-12-18T09:06:31+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-sonicwall-fixes-sma-1000-flaw-after-suspected-attacks-8dd5a2de.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall": {
+      "guid": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/omision-de-autenticacion-en-sma-1000-de-sonicwall",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "fecha_publicacion_iso": "2026-12-18T09:06:31+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-sonicwall-fixes-sma-1000-flaw-after-suspected-attacks-8dd5a2de.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+      "fecha_publicacion_iso": "2026-12-18T09:06:31+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-sonicwall-fixes-sma-1000-flaw-after-suspected-attacks-8dd5a2de.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/corrupcion-de-memoria-en-nodejs": {
+      "guid": "721773 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Corrupción de memoria en Node.js",
+      "fecha_publicacion_iso": "2026-12-18T09:06:01+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-corrupcion-de-memoria-en-node-js-2f8ccaaf.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-critica-en-jsonparse-de.html",
+      "fuente": "Segu-Info",
+      "titulo": "Corrupción de memoria en Node.js",
+      "fecha_publicacion_iso": "2026-12-18T09:06:01+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-corrupcion-de-memoria-en-node-js-2f8ccaaf.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/desbordamiento-de-bufer-en-ci-server-de-yokogawa": {
+      "guid": "721801 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Desbordamiento de búfer en CI Server de Yokogawa",
+      "fecha_publicacion_iso": "2026-12-18T09:00:09+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-desbordamiento-de-bufer-en-ci-server-de-yokogawa-5740da24.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-php-1": {
+      "guid": "721800 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en PHP",
+      "fecha_publicacion_iso": "2026-12-18T09:00:08+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-multiples-vulnerabilidades-en-php-f1fc559c.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-mitel-1": {
+      "guid": "721799 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de Mitel",
+      "fecha_publicacion_iso": "2026-12-18T09:00:06+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-multiples-vulnerabilidades-en-productos-de-mitel-f7672d9a.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "fecha_publicacion_iso": "2026-12-18T08:56:08+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-cisa-flags-21-flaws-under-active-attack-including-pingam-bar-73d77e45.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "fuente": "BleepingComputer",
+      "titulo": "1Password links November security breach to fake job interview",
+      "fecha_publicacion_iso": "2026-12-18T08:13:51+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-1password-links-november-security-breach-to-fake-job-intervi-d188e571.html"
+    },
+    "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html": {
+      "guid": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "fuente": "The Hacker News",
+      "titulo": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "fecha_publicacion_iso": "2026-12-18T06:04:58+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-1password-hack-began-with-a-fake-job-interview-and-led-to-cu-1cd8a463.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+      "fecha_publicacion_iso": "2026-12-18T06:00:54+00:00",
+      "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-hackers-exploit-two-more-acronis-backup-flaws-in-cpanel-priv-2621a255.html"
     }
   }
 }
