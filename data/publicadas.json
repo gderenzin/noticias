@@ -45095,6 +45095,86 @@
       "fecha_publicacion_iso": "2026-12-18T06:00:54+00:00",
       "fecha_agregada_iso": "2026-12-18T15:54:30.132101+00:00",
       "ruta_noticia": "/noticia/2026-12-18-hackers-exploit-two-more-acronis-backup-flaws-in-cpanel-priv-2621a255.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+      "fuente": "BleepingComputer",
+      "titulo": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+      "fecha_publicacion_iso": "2026-12-18T20:12:09+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-polish-energy-giants-hit-by-cyberattacks-disrupting-gas-stat-8e659293.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+      "fuente": "BleepingComputer",
+      "titulo": "Side-channel attack could leak 1Password vault data to any site",
+      "fecha_publicacion_iso": "2026-12-18T19:54:51+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-side-channel-attack-could-leak-1password-vault-data-to-any-s-80944e86.html"
+    },
+    "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack": {
+      "guid": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "fuente": "Dark Reading",
+      "titulo": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "fecha_publicacion_iso": "2026-12-18T18:38:26+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-max-severity-cisco-barracuda-edge-device-flaws-under-attack-60eaf6cc.html"
+    },
+    "https://therecord.media/italy-social-media-ban-children": {
+      "guid": "https://therecord.media/italy-social-media-ban-children",
+      "fuente": "The Record",
+      "titulo": "Italy passes social media bill for young teens, joining wave of countries banning access",
+      "fecha_publicacion_iso": "2026-12-18T18:32:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-italy-passes-social-media-bill-for-young-teens-joining-wave-842f889b.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773": {
+      "guid": "https://www.theregister.com/a/5317773",
+      "fuente": "The Register - Security",
+      "titulo": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "fecha_publicacion_iso": "2026-12-18T18:06:04+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-five-charged-with-selling-us-security-clearances-to-fed-jobs-f134227a.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/hackeo-1password-de-una-falsa.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2091435753125744024",
+      "fuente": "Segu-Info",
+      "titulo": "Hackeo a 1Password: de una falsa entrevista laboral al compromiso del entorno de producción",
+      "fecha_publicacion_iso": "2026-12-18T18:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-hackeo-a-1password-de-una-falsa-entrevista-laboral-al-compro-a8046cb1.html"
+    },
+    "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html": {
+      "guid": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "fecha_publicacion_iso": "2026-12-18T17:45:31+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-new-rust-based-suomirat-backdoor-with-worming-capabilities-d-3f7cfb7c.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "fecha_publicacion_iso": "2026-12-18T17:44:35+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-inclu-76687b0f.html"
+    },
+    "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/": {
+      "guid": "https://cyberscoop.com/?p=92045",
+      "fuente": "CyberScoop",
+      "titulo": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+      "fecha_publicacion_iso": "2026-12-18T17:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-microsoft-joins-tech-industry-push-for-faster-post-quantum-e-e3744912.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "fuente": "Dark Reading",
+      "titulo": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+      "fecha_publicacion_iso": "2026-12-17T22:55:02+00:00",
+      "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-lg-3818f512.html"
     }
   }
 }
