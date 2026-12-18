@@ -44599,6 +44599,78 @@
       "fecha_publicacion_iso": "2026-12-17T18:35:51+00:00",
       "fecha_agregada_iso": "2026-12-18T00:34:44.963054+00:00",
       "ruta_noticia": "/noticia/2026-12-17-php-security-updates-resolve-critical-code-execution-vulnera-1f016bd4.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/ben-skean-360-privacy-family-office-scam/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394098",
+      "fuente": "Help Net Security",
+      "titulo": "The scam invoice that got almost everything right",
+      "fecha_publicacion_iso": "2026-12-18T06:30:04+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-the-scam-invoice-that-got-almost-everything-right-6932a3b5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/third-party-vendor-risk-video/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394216",
+      "fuente": "Help Net Security",
+      "titulo": "Three controls to consider for third-party vendor risk",
+      "fecha_publicacion_iso": "2026-12-18T06:00:16+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-three-controls-to-consider-for-third-party-vendor-risk-fd0cb1ee.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/patch-ot-vulnerabilities/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394388",
+      "fuente": "Help Net Security",
+      "titulo": "Old OT vulnerabilities can stay dangerous for years",
+      "fecha_publicacion_iso": "2026-12-18T05:30:07+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-old-ot-vulnerabilities-can-stay-dangerous-for-years-16a4b538.html"
+    },
+    "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "fecha_publicacion_iso": "2026-12-18T05:21:43+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-critical-servicenow-ai-platform-bug-exploited-in-attacks-all-e20f692d.html"
+    },
+    "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html": {
+      "guid": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "fuente": "The Hacker News",
+      "titulo": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "fecha_publicacion_iso": "2026-12-18T05:21:26+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-sonicwall-warns-of-suspected-exploitation-attempts-targeting-7ad7d1ad.html"
+    },
+    "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html": {
+      "guid": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "fuente": "The Hacker News",
+      "titulo": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "fecha_publicacion_iso": "2026-12-18T05:18:19+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-four-critical-vmware-flaws-could-enable-vm-escape-and-arbitr-559a1aa0.html"
+    },
+    "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592": {
+      "guid": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
+      "fuente": "The Register - Security",
+      "titulo": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "fecha_publicacion_iso": "2026-12-18T05:18:19+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-four-critical-vmware-flaws-could-enable-vm-escape-and-arbitr-559a1aa0.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394307",
+      "fuente": "Help Net Security",
+      "titulo": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "fecha_publicacion_iso": "2026-12-18T05:00:58+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-steal-a-session-and-many-ztna-setups-wont-ask-who-you-are-ag-5c56bf98.html"
+    },
+    "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061": {
+      "guid": "https://www.theregister.com/a/5317061",
+      "fuente": "The Register - Security",
+      "titulo": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+      "fecha_publicacion_iso": "2026-12-18T01:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-18T06:35:54.627420+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-how-ai-enables-proactive-prevention-introducing-frontier-vir-bbec9b24.html"
     }
   }
 }
