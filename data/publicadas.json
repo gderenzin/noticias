@@ -45175,6 +45175,38 @@
       "fecha_publicacion_iso": "2026-12-17T22:55:02+00:00",
       "fecha_agregada_iso": "2026-12-18T21:10:45.041054+00:00",
       "ruta_noticia": "/noticia/2026-12-18-lg-3818f512.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "fuente": "BleepingComputer",
+      "titulo": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+      "fecha_publicacion_iso": "2026-12-18T22:41:27+00:00",
+      "fecha_agregada_iso": "2026-12-19T00:29:38.976537+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-quest-diagnostics-breach-exposes-health-data-of-2-45-million-f2bf7c7c.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "fuente": "Dark Reading",
+      "titulo": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "fecha_publicacion_iso": "2026-12-18T21:36:22+00:00",
+      "fecha_agregada_iso": "2026-12-19T00:29:38.976537+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-hackers-hit-2-polish-energy-companies-cause-disruption-7174ad18.html"
+    },
+    "http://www.elladodelmal.com/2026/12/un-rato-con-more-para-hablar-de-curro.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-511250155093736063",
+      "fuente": "El Lado del Mal",
+      "titulo": "Un rato con More para hablar de curro",
+      "fecha_publicacion_iso": "2026-12-18T21:12:58+00:00",
+      "fecha_agregada_iso": "2026-12-19T00:29:38.976537+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-un-rato-con-more-para-hablar-de-curro-43db428d.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+      "fuente": "BleepingComputer",
+      "titulo": "FreshBooks takes accounting platform offline after security threat",
+      "fecha_publicacion_iso": "2026-12-18T21:11:31+00:00",
+      "fecha_agregada_iso": "2026-12-19T00:29:38.976537+00:00",
+      "ruta_noticia": "/noticia/2026-12-18-freshbooks-takes-accounting-platform-offline-after-security-96d4e41f.html"
     }
   }
 }
