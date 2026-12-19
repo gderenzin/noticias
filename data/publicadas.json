@@ -45207,6 +45207,70 @@
       "fecha_publicacion_iso": "2026-12-18T21:11:31+00:00",
       "fecha_agregada_iso": "2026-12-19T00:29:38.976537+00:00",
       "ruta_noticia": "/noticia/2026-12-18-freshbooks-takes-accounting-platform-offline-after-security-96d4e41f.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/como-armar-tu-propio-anti-bots-y.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-116985426640682522",
+      "fuente": "Segu-Info",
+      "titulo": "Cómo armar tu propio anti-bots y agentes IA en Cloudflare Free (sin instalar agentes)",
+      "fecha_publicacion_iso": "2026-12-19T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-como-armar-tu-propio-anti-bots-y-agentes-ia-en-cloudflare-fr-fc6e2e0b.html"
+    },
+    "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/": {
+      "guid": "6b2547b82d22a721668ea80d",
+      "fuente": "Wired - Security",
+      "titulo": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+      "fecha_publicacion_iso": "2026-12-19T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-celebrities-arent-the-worst-part-of-the-border-control-data-45e0d3d1.html"
+    },
+    "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51598",
+      "fuente": "SecurityWeek",
+      "titulo": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-12-19T12:58:06+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attack-bfbb9f36.html"
+    },
+    "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/": {
+      "guid": "https://www.securityweek.com/?p=51596",
+      "fuente": "SecurityWeek",
+      "titulo": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "fecha_publicacion_iso": "2026-12-19T12:24:27+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-russian-jailed-in-us-for-role-in-ics-hacking-spree-c4a250f1.html"
+    },
+    "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848": {
+      "guid": "https://www.theregister.com/a/5317848",
+      "fuente": "The Register - Security",
+      "titulo": "Never-before-seen cyberweapon used in US water system attacks",
+      "fecha_publicacion_iso": "2026-12-19T10:39:00+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-never-before-seen-cyberweapon-used-in-us-water-system-attack-6e2189de.html"
+    },
+    "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html": {
+      "guid": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "fecha_publicacion_iso": "2026-12-19T07:23:54+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-google-finds-new-way-to-trigger-critical-linux-kernel-flaw-w-a325a7c3.html"
+    },
+    "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html": {
+      "guid": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "fuente": "The Hacker News",
+      "titulo": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "fecha_publicacion_iso": "2026-12-19T06:57:04+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-five-fake-meta-muse-apps-on-apple-s-app-store-hijack-faceboo-2bccd793.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "fecha_publicacion_iso": "2026-12-19T06:49:06+00:00",
+      "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-hackers-exploit-two-acronis-backup-plugin-flaws-threatening-fb7a1aea.html"
     }
   }
 }
