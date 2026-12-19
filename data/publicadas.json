@@ -45271,6 +45271,22 @@
       "fecha_publicacion_iso": "2026-12-19T06:49:06+00:00",
       "fecha_agregada_iso": "2026-12-19T15:00:35.779878+00:00",
       "ruta_noticia": "/noticia/2026-12-19-hackers-exploit-two-acronis-backup-plugin-flaws-threatening-fb7a1aea.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "fuente": "BleepingComputer",
+      "titulo": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "fecha_publicacion_iso": "2026-12-19T15:26:32+00:00",
+      "fecha_agregada_iso": "2026-12-19T20:17:06.412207+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-fake-fixes-in-openai-codex-claude-code-github-issues-push-ma-f595eb26.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "fuente": "BleepingComputer",
+      "titulo": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "fecha_publicacion_iso": "2026-12-19T15:17:34+00:00",
+      "fecha_agregada_iso": "2026-12-19T20:17:06.412207+00:00",
+      "ruta_noticia": "/noticia/2026-12-19-konami-breach-impacts-up-to-2-24-million-accounts-dating-bac-dd53c142.html"
     }
   }
 }
