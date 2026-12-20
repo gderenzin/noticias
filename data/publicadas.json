@@ -45287,6 +45287,30 @@
       "fecha_publicacion_iso": "2026-12-19T15:17:34+00:00",
       "fecha_agregada_iso": "2026-12-19T20:17:06.412207+00:00",
       "ruta_noticia": "/noticia/2026-12-19-konami-breach-impacts-up-to-2-24-million-accounts-dating-bac-dd53c142.html"
+    },
+    "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/": {
+      "guid": "https://www.securityweek.com/?p=51600",
+      "fuente": "SecurityWeek",
+      "titulo": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "fecha_publicacion_iso": "2026-12-20T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-20T15:19:35.881512+00:00",
+      "ruta_noticia": "/noticia/2026-12-20-mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-d79cdbe8.html"
+    },
+    "http://www.elladodelmal.com/2026/12/diciembre-2026-33-brechas-en-18-dias.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-7836904107289894492",
+      "fuente": "El Lado del Mal",
+      "titulo": "Diciembre 2026: 33 brechas en 18 días. Qué sucede en España este mes y cómo pararlo por capas",
+      "fecha_publicacion_iso": "2026-12-20T09:08:44+00:00",
+      "fecha_agregada_iso": "2026-12-20T15:19:35.881512+00:00",
+      "ruta_noticia": "/noticia/2026-12-20-diciembre-2026-33-brechas-en-18-dias-que-sucede-en-espana-es-aed3ff38.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394876",
+      "fuente": "Help Net Security",
+      "titulo": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+      "fecha_publicacion_iso": "2026-12-20T09:00:32+00:00",
+      "fecha_agregada_iso": "2026-12-20T15:19:35.881512+00:00",
+      "ruta_noticia": "/noticia/2026-12-20-week-in-review-deloitte-breach-exposes-staff-data-nemesiis-a-6898a356.html"
     }
   }
 }
