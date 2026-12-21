@@ -45359,6 +45359,62 @@
       "fecha_publicacion_iso": "2026-12-20T20:52:37+00:00",
       "fecha_agregada_iso": "2026-12-21T00:25:41.450746+00:00",
       "ruta_noticia": "/noticia/2026-12-20-senate-gop-signals-davies-nomination-for-national-cyber-dire-a94fb8c5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/ankita-gupta-akto-ai-agent-monitoring/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394233",
+      "fuente": "Help Net Security",
+      "titulo": "Your compromised AI agent may look like a productive one",
+      "fecha_publicacion_iso": "2026-12-21T07:00:30+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-your-compromised-ai-agent-may-look-like-a-productive-one-f47e5974.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/redamon-open-source-ai-penetration-testing/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394256",
+      "fuente": "Help Net Security",
+      "titulo": "RedAmon: Open-source AI penetration testing",
+      "fecha_publicacion_iso": "2026-12-21T06:30:56+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-redamon-open-source-ai-penetration-testing-c6ecb454.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/research-gpu-side-channel-attack/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394514",
+      "fuente": "Help Net Security",
+      "titulo": "Your browser tabs can spy on each other through the GPU",
+      "fecha_publicacion_iso": "2026-12-21T06:00:02+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-your-browser-tabs-can-spy-on-each-other-through-the-gpu-547b566a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/customer-account-takeover-fraud/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394279",
+      "fuente": "Help Net Security",
+      "titulo": "Why fake a customer when you can hijack a real one?",
+      "fecha_publicacion_iso": "2026-12-21T05:30:52+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-why-fake-a-customer-when-you-can-hijack-a-real-one-e6898011.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/employee-ai-use-sensitive-data/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394270",
+      "fuente": "Help Net Security",
+      "titulo": "Signs of sensitive data keep turning up in workplace AI prompts",
+      "fecha_publicacion_iso": "2026-12-21T05:00:17+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-signs-of-sensitive-data-keep-turning-up-in-workplace-ai-prom-e50011ef.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "fuente": "BleepingComputer",
+      "titulo": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+      "fecha_publicacion_iso": "2026-12-21T03:53:54+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-critical-keycloak-flaw-reportedly-exploited-to-hijack-accoun-922b2197.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/github-ai-scan-cryptography-default/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394928",
+      "fuente": "Help Net Security",
+      "titulo": "GitHub AI Scan now flags weak cryptography by default",
+      "fecha_publicacion_iso": "2026-12-21T03:34:26+00:00",
+      "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-github-ai-scan-now-flags-weak-cryptography-by-default-a5bf198d.html"
     }
   }
 }
