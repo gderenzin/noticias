@@ -45415,6 +45415,342 @@
       "fecha_publicacion_iso": "2026-12-21T03:34:26+00:00",
       "fecha_agregada_iso": "2026-12-21T07:17:32.987767+00:00",
       "ruta_noticia": "/noticia/2026-12-21-github-ai-scan-now-flags-weak-cryptography-by-default-a5bf198d.html"
+    },
+    "http://www.elladodelmal.com/2026/12/como-crear-juegos-en-z80-para-amstrad.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-7121328559468246565",
+      "fuente": "El Lado del Mal",
+      "titulo": "Cómo crear juegos en Z80 para AMSTRAD CPC 6128 con Muse: Vibe-Coding jueguitos del Tetris, Street Fighter y Doom \"likes\" en 8bits.",
+      "fecha_publicacion_iso": "2026-12-21T18:30:24+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-como-crear-juegos-en-z80-para-amstrad-cpc-6128-con-muse-vibe-d2d30799.html"
+    },
+    "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/": {
+      "guid": "https://www.securityweek.com/?p=51641",
+      "fuente": "SecurityWeek",
+      "titulo": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
+      "fecha_publicacion_iso": "2026-12-21T16:59:49+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migr-a9305b21.html"
+    },
+    "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/": {
+      "guid": "6b292dac58cb94aeb5a211da",
+      "fuente": "Wired - Security",
+      "titulo": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "fecha_publicacion_iso": "2026-12-21T16:23:31+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-d114c7af.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "fuente": "BleepingComputer",
+      "titulo": "LastPass warns of new phishing attacks targeting master passwords",
+      "fecha_publicacion_iso": "2026-12-21T16:01:21+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-lastpass-warns-of-new-phishing-attacks-targeting-master-pass-1467247a.html"
+    },
+    "https://cyberscoop.com/satya-nadella-microsoft-ai-cyber-defense-economics-permanent-tax/": {
+      "guid": "https://cyberscoop.com/?p=92056",
+      "fuente": "CyberScoop",
+      "titulo": "Microsoft’s Nadella says cyber defense is becoming a ‘permanent tax’ on the world",
+      "fecha_publicacion_iso": "2026-12-21T15:53:57+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-microsofts-nadella-says-cyber-defense-is-becoming-a-permanen-431743ba.html"
+    },
+    "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control": {
+      "guid": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "fuente": "Dark Reading",
+      "titulo": "How SelectQuote Turned Compliance Into Better Access Control",
+      "fecha_publicacion_iso": "2026-12-21T15:27:39+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-how-selectquote-turned-compliance-into-better-access-control-00627859.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+      "fuente": "BleepingComputer",
+      "titulo": "Coinbase data breach exposes customer KYC verification information",
+      "fecha_publicacion_iso": "2026-12-21T15:26:55+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-coinbase-data-breach-exposes-customer-kyc-verification-infor-cee293d6.html"
+    },
+    "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html": {
+      "guid": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "fuente": "The Hacker News",
+      "titulo": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
+      "fecha_publicacion_iso": "2026-12-21T15:10:41+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-recap-wechat-0-click-microsoft-365-spoofing-redis-hack-ai-pa-2bfa370f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "fuente": "BleepingComputer",
+      "titulo": "Why Infostealer-Stolen Passwords Outlive the Infection",
+      "fecha_publicacion_iso": "2026-12-21T15:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-why-infostealer-stolen-passwords-outlive-the-infection-d98fb7b1.html"
+    },
+    "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted": {
+      "guid": "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+      "fuente": "The Record",
+      "titulo": "Hackers target Libyan state-owned telecom provider, disrupting government services",
+      "fecha_publicacion_iso": "2026-12-21T15:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-hackers-target-libyan-state-owned-telecom-provider-disruptin-52d266e1.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395082",
+      "fuente": "Help Net Security",
+      "titulo": "China-linked attackers used AI agents to target nearly 300 organizations",
+      "fecha_publicacion_iso": "2026-12-21T14:34:12+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-china-linked-attackers-used-ai-agents-to-target-nearly-300-o-ebe5bb6f.html"
+    },
+    "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call": {
+      "guid": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+      "fuente": "Dark Reading",
+      "titulo": "America's Cybersecurity Wake-Up Call",
+      "fecha_publicacion_iso": "2026-12-21T14:00:24+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-america-s-cybersecurity-wake-up-call-7ed4470b.html"
+    },
+    "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/": {
+      "guid": "https://www.securityweek.com/?p=51553",
+      "fuente": "SecurityWeek",
+      "titulo": "2026: The Year Cybersecurity Changed Speed",
+      "fecha_publicacion_iso": "2026-12-21T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-2026-the-year-cybersecurity-changed-speed-9c1d6579.html"
+    },
+    "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51634",
+      "fuente": "SecurityWeek",
+      "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "fecha_publicacion_iso": "2026-12-21T13:45:35+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-quest-diagnostics-data-breach-impacts-2-45-million-people-aeb5948d.html"
+    },
+    "https://therecord.media/quest-cyberattack-data-sec": {
+      "guid": "https://therecord.media/quest-cyberattack-data-sec",
+      "fuente": "The Record",
+      "titulo": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
+      "fecha_publicacion_iso": "2026-12-21T13:45:35+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-quest-diagnostics-data-breach-impacts-2-45-million-people-aeb5948d.html"
+    },
+    "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/": {
+      "guid": "https://www.securityweek.com/?p=51631",
+      "fuente": "SecurityWeek",
+      "titulo": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
+      "fecha_publicacion_iso": "2026-12-21T13:10:55+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-max-severity-vulnerabilities-patched-in-apache-traffic-serve-30b0043a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/poland-energy-companies-cyberattacks-orlen-tauron/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395042",
+      "fuente": "Help Net Security",
+      "titulo": "Cyberattacks hit two Polish energy firms, causing service disruptions and possible data theft",
+      "fecha_publicacion_iso": "2026-12-21T12:59:31+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-cyberattacks-hit-two-polish-energy-firms-causing-service-dis-7143ae51.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/google-descubre-una-nueva-forma-de.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2459676968885610714",
+      "fuente": "Segu-Info",
+      "titulo": "Google descubre una nueva forma de activar una vulnerabilidad crítica en el kernel de Linux (CVE-2026-98432)",
+      "fecha_publicacion_iso": "2026-12-21T12:58:00+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-google-descubre-una-nueva-forma-de-activar-una-vulnerabilida-51844f49.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "fuente": "BleepingComputer",
+      "titulo": "Nestlé data breach exposed information of 1 million accounts",
+      "fecha_publicacion_iso": "2026-12-21T12:56:24+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-nestle-data-breach-exposed-information-of-1-million-accounts-fc6d92de.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los": {
+      "guid": "f15d8c88-7f4f-4f7f-a4c5-cdf34cfac362",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques",
+      "fecha_publicacion_iso": "2026-12-21T12:52:18+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-la-aepd-publica-recomendaciones-y-recursos-para-proteger-los-176eac41.html"
+    },
+    "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html": {
+      "guid": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "fuente": "The Hacker News",
+      "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "fecha_publicacion_iso": "2026-12-21T12:29:54+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-nearly-5-000-fake-ai-agent-skills-flood-skills-sh-rankings-t-e28c0645.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/mas-de-5000-skills-falsos-inundan.html": {
+      "guid": "http://blog.segu-info.com.ar/2026/12/mas-de-5000-skills-falsos-inundan.html",
+      "fuente": "Segu-Info",
+      "titulo": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "fecha_publicacion_iso": "2026-12-21T12:29:54+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-nearly-5-000-fake-ai-agent-skills-flood-skills-sh-rankings-t-e28c0645.html"
+    },
+    "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html": {
+      "guid": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+      "fuente": "The Hacker News",
+      "titulo": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
+      "fecha_publicacion_iso": "2026-12-21T12:21:36+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-attackers-run-malicious-code-in-gemini-cli-and-other-builds-448dec40.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "European railway operator Eurostar discloses data breach",
+      "fecha_publicacion_iso": "2026-12-21T11:38:02+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-european-railway-operator-eurostar-discloses-data-breach-3be4202b.html"
+    },
+    "https://therecord.media/eurostar-cyberattack-europe-trains": {
+      "guid": "https://therecord.media/eurostar-cyberattack-europe-trains",
+      "fuente": "The Record",
+      "titulo": "European railway operator Eurostar discloses data breach",
+      "fecha_publicacion_iso": "2026-12-21T11:38:02+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-european-railway-operator-eurostar-discloses-data-breach-3be4202b.html"
+    },
+    "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix": {
+      "guid": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+      "fuente": "Dark Reading",
+      "titulo": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
+      "fecha_publicacion_iso": "2026-12-21T11:30:35+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-f-3b559a86.html"
+    },
+    "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html": {
+      "guid": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+      "fuente": "The Hacker News",
+      "titulo": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
+      "fecha_publicacion_iso": "2026-12-21T11:30:25+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-investment-scam-spreads-android-rooting-and-ios-malware-targ-993e626f.html"
+    },
+    "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html": {
+      "guid": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+      "fuente": "The Hacker News",
+      "titulo": "Your Post-Quantum Migration Needs Five Deadlines",
+      "fecha_publicacion_iso": "2026-12-21T11:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-your-post-quantum-migration-needs-five-deadlines-5d21b2cf.html"
+    },
+    "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/": {
+      "guid": "https://www.securityweek.com/?p=51629",
+      "fuente": "SecurityWeek",
+      "titulo": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+      "fecha_publicacion_iso": "2026-12-21T11:17:50+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-openai-agents-went-off-script-as-anthropic-limits-ai-researc-207bd46d.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+      "fuente": "Dark Reading",
+      "titulo": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+      "fecha_publicacion_iso": "2026-12-21T11:14:11+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-r-4781ef22.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
+      "fuente": "Dark Reading",
+      "titulo": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+      "fecha_publicacion_iso": "2026-12-21T11:05:15+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-6db80059.html"
+    },
+    "https://www.wired.com/story/credit-card-skimmer-attacks-on-e-commerce-are-back-in-a-big-way/": {
+      "guid": "6b257837454a7adc709e62c5",
+      "fuente": "Wired - Security",
+      "titulo": "Credit Card Skimmer Attacks on Ecommerce Are Back in a Big Way",
+      "fecha_publicacion_iso": "2026-12-21T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-credit-card-skimmer-attacks-on-ecommerce-are-back-in-a-big-w-658acd41.html"
+    },
+    "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/": {
+      "guid": "https://www.securityweek.com/?p=51627",
+      "fuente": "SecurityWeek",
+      "titulo": "British Tax Agency Data Breach Impacts 8.5 Million",
+      "fecha_publicacion_iso": "2026-12-21T10:40:10+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-british-tax-agency-data-breach-impacts-8-5-million-4ce86ff3.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia": {
+      "guid": "c8301f37-bd67-48b2-af99-46f920239bd0",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’",
+      "fecha_publicacion_iso": "2026-12-21T09:54:22+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-la-agencia-espanola-de-proteccion-de-datos-y-el-colegio-de-a-86031b3b.html"
+    },
+    "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51620",
+      "fuente": "SecurityWeek",
+      "titulo": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+      "fecha_publicacion_iso": "2026-12-21T09:50:31+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-guitar-center-data-breach-hits-nearly-4-4-million-people-87a8c49e.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-hpe-6": {
+      "guid": "722868 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de HPE",
+      "fecha_publicacion_iso": "2026-12-21T09:13:46+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-multiples-vulnerabilidades-en-productos-de-hpe-e968ada2.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/uso-de-una-semilla-predecible-en-productos-de-connectwise": {
+      "guid": "722867 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Uso de una semilla predecible en productos de ConnectWise",
+      "fecha_publicacion_iso": "2026-12-21T09:07:17+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-uso-de-una-semilla-predecible-en-productos-de-connectwise-c4616e2e.html"
+    },
+    "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/": {
+      "guid": "https://www.securityweek.com/?p=51616",
+      "fuente": "SecurityWeek",
+      "titulo": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+      "fecha_publicacion_iso": "2026-12-21T08:37:18+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-congress-rushes-to-tighten-ai-export-controls-in-aftermath-o-1834648a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/native-instruments-data-breach/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394949",
+      "fuente": "Help Net Security",
+      "titulo": "Native Instruments discloses customer data breach caused by an unrevoked credential",
+      "fecha_publicacion_iso": "2026-12-21T08:28:26+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-native-instruments-discloses-customer-data-breach-caused-by-2bf8e3b8.html"
+    },
+    "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/": {
+      "guid": "https://www.securityweek.com/?p=51613",
+      "fuente": "SecurityWeek",
+      "titulo": "Konami Data Breach May Affect 2.2 Million Records",
+      "fecha_publicacion_iso": "2026-12-21T08:26:35+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-konami-data-breach-may-affect-2-2-million-records-6943de7b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/21/konami-data-breach-2-24-million-accounts/",
+      "fuente": "Help Net Security",
+      "titulo": "Konami Data Breach May Affect 2.2 Million Records",
+      "fecha_publicacion_iso": "2026-12-21T08:26:35+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-konami-data-breach-may-affect-2-2-million-records-6943de7b.html"
+    },
+    "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html": {
+      "guid": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
+      "fuente": "The Hacker News",
+      "titulo": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+      "fecha_publicacion_iso": "2026-12-21T07:27:23+00:00",
+      "fecha_agregada_iso": "2026-12-21T19:02:02.319720+00:00",
+      "ruta_noticia": "/noticia/2026-12-21-fbi-exposes-north-korea-linked-fake-blockchain-firm-linked-t-f22b26f9.html"
     }
   }
 }
