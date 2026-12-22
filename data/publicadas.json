@@ -46159,6 +46159,230 @@
       "fecha_publicacion_iso": "2026-12-22T00:00:00+00:00",
       "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
       "ruta_noticia": "/noticia/2026-12-22-british-tax-agency-rejects-hack-cover-up-claims-after-8-5-mi-cfa918e7.html"
+    },
+    "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/": {
+      "guid": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "fuente": "BleepingComputer",
+      "titulo": "German police investigate teen behind AI-built Prime Market drug platform",
+      "fecha_publicacion_iso": "2026-12-22T18:50:58+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-german-police-investigate-teen-behind-ai-built-prime-market-2011bb0e.html"
+    },
+    "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children": {
+      "guid": "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
+      "fuente": "The Record",
+      "titulo": "FTC sues Roblox, alleging it failed to protect children from predators",
+      "fecha_publicacion_iso": "2026-12-22T18:14:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ftc-sues-roblox-alleging-it-failed-to-protect-children-from-a93e102c.html"
+    },
+    "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/": {
+      "guid": "6b256733d011319caec61ee3",
+      "fuente": "Wired - Security",
+      "titulo": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "fecha_publicacion_iso": "2026-12-22T18:00:43+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-theres-good-news-and-bad-news-in-anthropics-new-open-source-670cdb9d.html"
+    },
+    "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html": {
+      "guid": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "fecha_publicacion_iso": "2026-12-22T17:42:41+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-hacker-breaches-w3c-via-critical-html-validator-flaw-steals-b0131a48.html"
+    },
+    "https://therecord.media/uk-labor-party-data-breach": {
+      "guid": "https://therecord.media/uk-labor-party-data-breach",
+      "fuente": "The Record",
+      "titulo": "UK Labour Party confirms member data ‘accessed’ in cyber incident",
+      "fecha_publicacion_iso": "2026-12-22T17:39:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-uk-labour-party-confirms-member-data-accessed-in-cyber-incid-3e9c6ee4.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/gpt-63-astra-utilizo-anos-de.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5268228860311456433",
+      "fuente": "Segu-Info",
+      "titulo": "GPT-6.3 Astra utilizó años de actualizaciones de Windows para lograr la recuperación de BitLocker",
+      "fecha_publicacion_iso": "2026-12-22T17:38:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-gpt-6-3-astra-utilizo-anos-de-actualizaciones-de-windows-par-fb7f667f.html"
+    },
+    "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html": {
+      "guid": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "fuente": "The Hacker News",
+      "titulo": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "fecha_publicacion_iso": "2026-12-22T17:31:20+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-new-demon-cookies-phishing-kit-enables-microsoft-365-account-4e3d8306.html"
+    },
+    "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/": {
+      "guid": "https://cyberscoop.com/?p=92086",
+      "fuente": "CyberScoop",
+      "titulo": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "fecha_publicacion_iso": "2026-12-22T17:06:17+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-flaws-including-one-suspected-in-target-e4f9a260.html"
+    },
+    "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/": {
+      "guid": "https://www.securityweek.com/?p=51664",
+      "fuente": "SecurityWeek",
+      "titulo": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "fecha_publicacion_iso": "2026-12-22T16:33:51+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-hackers-accessed-data-of-26-5-million-yazio-users-d64fa613.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "fuente": "BleepingComputer",
+      "titulo": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "fecha_publicacion_iso": "2026-12-22T16:32:08+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-vercel-removes-9-100-malicious-ai-skills-stealing-windows-cr-b40b8947.html"
+    },
+    "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development": {
+      "guid": "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
+      "fuente": "The Record",
+      "titulo": "UK PM tells ministers to move faster on cyber defense as AI risk accelerates",
+      "fecha_publicacion_iso": "2026-12-22T16:20:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-uk-pm-tells-ministers-to-move-faster-on-cyber-defense-as-ai-dfc21351.html"
+    },
+    "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/": {
+      "guid": "https://cyberscoop.com/?p=92083",
+      "fuente": "CyberScoop",
+      "titulo": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "fecha_publicacion_iso": "2026-12-22T15:46:05+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ivanti-takes-itsm-cloud-offline-after-automated-attack-using-54f41632.html"
+    },
+    "https://dpoec.com/desarrollo-software-ia-proteccion-datos-ecuador/": {
+      "guid": "https://dpoec.com/?p=1329",
+      "fuente": "dpoec.com",
+      "titulo": "¿UTILIZAS IA PARA EL DESARROLLO DE SOFTWARE? ¡ESTO TE INTERESA!",
+      "fecha_publicacion_iso": "2026-12-22T15:33:42+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-utilizas-ia-para-el-desarrollo-de-software-esto-te-interesa-5000180b.html"
+    },
+    "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity": {
+      "guid": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity",
+      "fuente": "The Record",
+      "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "fecha_publicacion_iso": "2026-12-22T15:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-usps-says-it-contained-cyberattack-after-finding-suspicious-e492fc31.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "fuente": "BleepingComputer",
+      "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "fecha_publicacion_iso": "2026-12-22T15:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-usps-says-it-contained-cyberattack-after-finding-suspicious-e492fc31.html"
+    },
+    "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/": {
+      "guid": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+      "fuente": "CyberScoop",
+      "titulo": "USPS says it contained cyberattack after finding suspicious activity on servers",
+      "fecha_publicacion_iso": "2026-12-22T15:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-usps-says-it-contained-cyberattack-after-finding-suspicious-e492fc31.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "fecha_publicacion_iso": "2026-12-22T14:53:38+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-hackers-abuse-pymilvus-release-pipeline-to-target-cloud-and-7633dadf.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395220",
+      "fuente": "Help Net Security",
+      "titulo": "Archetyp dark web drug market founder sentenced to nine years in prison",
+      "fecha_publicacion_iso": "2026-12-22T14:48:47+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-archetyp-dark-web-drug-market-founder-sentenced-to-nine-year-e76e79ef.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/abstract-agentic-detection-and-response/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395219",
+      "fuente": "Help Net Security",
+      "titulo": "Abstract introduces real-time detection and response for AI-driven threats",
+      "fecha_publicacion_iso": "2026-12-22T14:34:10+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-abstract-introduces-real-time-detection-and-response-for-ai-22bb18a4.html"
+    },
+    "https://www.securityweek.com/game-over-continue/": {
+      "guid": "https://www.securityweek.com/?p=51661",
+      "fuente": "SecurityWeek",
+      "titulo": "Game Over: Continue?",
+      "fecha_publicacion_iso": "2026-12-22T14:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-game-over-continue-3909bd12.html"
+    },
+    "https://therecord.media/russia-pharmacies-cyberattack-outage": {
+      "guid": "https://therecord.media/russia-pharmacies-cyberattack-outage",
+      "fuente": "The Record",
+      "titulo": "Suspected cyberattack disrupts major Russian pharmacy chains",
+      "fecha_publicacion_iso": "2026-12-22T14:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-suspected-cyberattack-disrupts-major-russian-pharmacy-chains-57db85a0.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/yodeck-breach-customer-data-exposed/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395198",
+      "fuente": "Help Net Security",
+      "titulo": "Attackers breach Yodeck cloud, push malware to devices running customers’ screens",
+      "fecha_publicacion_iso": "2026-12-22T13:48:11+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-attackers-breach-yodeck-cloud-push-malware-to-devices-runnin-ed76901c.html"
+    },
+    "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/": {
+      "guid": "https://www.securityweek.com/?p=51659",
+      "fuente": "SecurityWeek",
+      "titulo": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "fecha_publicacion_iso": "2026-12-22T13:47:29+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-so-31d8be9b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395202",
+      "fuente": "Help Net Security",
+      "titulo": "Airia expands AI control plane with agent identity and delegation controls",
+      "fecha_publicacion_iso": "2026-12-22T13:33:50+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-airia-expands-ai-control-plane-with-agent-identity-and-deleg-8f415bf0.html"
+    },
+    "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/": {
+      "guid": "https://www.securityweek.com/?p=51656",
+      "fuente": "SecurityWeek",
+      "titulo": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "fecha_publicacion_iso": "2026-12-22T13:33:46+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-australia-says-criminal-groups-not-state-actors-are-behind-a-d9ba1ab2.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/openwrt-corrige-una-vulnerabilidad-que.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2344547460304661990",
+      "fuente": "Segu-Info",
+      "titulo": "OpenWrt corrige una vulnerabilidad que permite acceso root y presente desde hace 13 años",
+      "fecha_publicacion_iso": "2026-12-22T13:26:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-openwrt-corrige-una-vulnerabilidad-que-permite-acceso-root-y-ce059ebd.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/brava-security-voyage/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395151",
+      "fuente": "Help Net Security",
+      "titulo": "Brava Voyage brings real-world SecOps to the CTF arena",
+      "fecha_publicacion_iso": "2026-12-22T13:00:15+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-brava-voyage-brings-real-world-secops-to-the-ctf-arena-775e77cd.html"
+    },
+    "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement": {
+      "guid": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "fuente": "Dark Reading",
+      "titulo": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "fecha_publicacion_iso": "2026-12-21T23:18:38+00:00",
+      "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ai-auditors-are-training-up-to-find-proof-of-governance-in-a-cf3c713a.html"
     }
   }
 }
