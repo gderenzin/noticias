@@ -45887,6 +45887,278 @@
       "fecha_publicacion_iso": "2026-12-21T15:26:55+00:00",
       "fecha_agregada_iso": "2026-12-22T02:44:01.757583+00:00",
       "ruta_noticia": "/noticia/2026-12-21-coinbase-discloses-vendor-data-breach-exposing-kyc-verificat-7bc36d9f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/microsoft-ceo-satya-nadella-ai-cyberattack-defense-costs/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395147",
+      "fuente": "Help Net Security",
+      "titulo": "Microsoft CEO warns AI could drive up the price of staying safe",
+      "fecha_publicacion_iso": "2026-12-22T12:27:55+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-microsoft-ceo-warns-ai-could-drive-up-the-price-of-staying-s-b09f43da.html"
+    },
+    "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/": {
+      "guid": "https://www.securityweek.com/?p=51654",
+      "fuente": "SecurityWeek",
+      "titulo": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "fecha_publicacion_iso": "2026-12-22T12:26:58+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-1-million-email-addresses-exposed-in-nestle-data-breach-fa2ba818.html"
+    },
+    "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies": {
+      "guid": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies",
+      "fuente": "The Record",
+      "titulo": "AI agents used in hacking campaign targeting US, European defense industries",
+      "fecha_publicacion_iso": "2026-12-22T12:19:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ai-agents-used-in-hacking-campaign-targeting-us-european-def-c13c539a.html"
+    },
+    "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/": {
+      "guid": "https://www.securityweek.com/?p=51652",
+      "fuente": "SecurityWeek",
+      "titulo": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "fecha_publicacion_iso": "2026-12-22T12:18:55+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-cyberattack-disrupts-healthcare-platform-used-by-65-000-us-p-83ae15a0.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "fuente": "BleepingComputer",
+      "titulo": "Archetyp dark web marketplace admin gets nine years in prison",
+      "fecha_publicacion_iso": "2026-12-22T12:17:34+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-archetyp-dark-web-marketplace-admin-gets-nine-years-in-priso-34a0837d.html"
+    },
+    "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "fecha_publicacion_iso": "2026-12-22T12:01:04+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-anthropic-and-openai-launch-new-ai-models-with-stronger-offe-8823f98b.html"
+    },
+    "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html": {
+      "guid": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "fuente": "The Hacker News",
+      "titulo": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "fecha_publicacion_iso": "2026-12-22T12:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-tophant-s-mopmonk-security-llm-lifts-deepseek-score-by-58-on-1d74cd32.html"
+    },
+    "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108": {
+      "guid": "https://www.theregister.com/a/5318108",
+      "fuente": "The Register - Security",
+      "titulo": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+      "fecha_publicacion_iso": "2026-12-22T11:26:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ivanti-down-and-out-pulls-it-service-management-cloud-offlin-276592fd.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/anthropic-introduces-claude-opus-5-6-and-sonnet-5-6/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395145",
+      "fuente": "Help Net Security",
+      "titulo": "Anthropic puts limits on Claude Opus 5.6’s hacking skills",
+      "fecha_publicacion_iso": "2026-12-22T11:20:48+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-anthropic-puts-limits-on-claude-opus-5-6s-hacking-skills-5b80696d.html"
+    },
+    "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/": {
+      "guid": "https://cyberscoop.com/?p=92060",
+      "fuente": "CyberScoop",
+      "titulo": "Beijing is recruiting the engineers behind American AI",
+      "fecha_publicacion_iso": "2026-12-22T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-beijing-is-recruiting-the-engineers-behind-american-ai-935ffd84.html"
+    },
+    "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/": {
+      "guid": "https://www.securityweek.com/?p=51648",
+      "fuente": "SecurityWeek",
+      "titulo": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "fecha_publicacion_iso": "2026-12-22T10:50:26+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-45768f51.html"
+    },
+    "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51646",
+      "fuente": "SecurityWeek",
+      "titulo": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "fecha_publicacion_iso": "2026-12-22T09:44:41+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberatta-03beff68.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
+      "fecha_publicacion_iso": "2026-12-22T09:44:41+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberatta-03beff68.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/openai-gpt-6-2-cyber/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395121",
+      "fuente": "Help Net Security",
+      "titulo": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code",
+      "fecha_publicacion_iso": "2026-12-22T09:30:18+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-openais-gpt-6-2-cyber-finds-and-fixes-vulnerabilities-withou-f5f9100b.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-paquete-php-de-synology": {
+      "guid": "723589 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en el paquete PHP de Synology",
+      "fecha_publicacion_iso": "2026-12-22T09:08:57+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-multiples-vulnerabilidades-en-el-paquete-php-de-synology-a2a7c5a7.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-sonatype": {
+      "guid": "723590 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Invalidación incorrecta de sesión en Nexus Repository 3 de Sonatype",
+      "fecha_publicacion_iso": "2026-12-22T08:58:26+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-invalidacion-incorrecta-de-sesion-en-nexus-repository-3-de-s-1c1f1e0b.html"
+    },
+    "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html": {
+      "guid": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
+      "fuente": "The Hacker News",
+      "titulo": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
+      "fecha_publicacion_iso": "2026-12-22T08:51:20+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-openwrt-patches-13-year-old-router-web-interface-flaw-that-c-6897a54d.html"
+    },
+    "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html": {
+      "guid": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "fuente": "The Hacker News",
+      "titulo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "fecha_publicacion_iso": "2026-12-22T07:33:08+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-mo-bc872b7e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "fuente": "BleepingComputer",
+      "titulo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "fecha_publicacion_iso": "2026-12-22T07:33:08+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-mo-bc872b7e.html"
+    },
+    "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/": {
+      "guid": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "fuente": "SecurityWeek",
+      "titulo": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+      "fecha_publicacion_iso": "2026-12-22T07:33:08+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-u-s-unseals-shinyhunters-indictment-over-alleged-hacks-of-mo-bc872b7e.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/ai-models-offensive-cyber-capabilities/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395100",
+      "fuente": "Help Net Security",
+      "titulo": "Open-weight AI models are just a few months behind the best closed ones at hacking",
+      "fecha_publicacion_iso": "2026-12-22T07:17:13+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-open-weight-ai-models-are-just-a-few-months-behind-the-best-d00d83c2.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/ricardo-amper-incode-ai-agent-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394615",
+      "fuente": "Help Net Security",
+      "titulo": "Approving AI requests all day? The fix is fewer approvals, not more attention",
+      "fecha_publicacion_iso": "2026-12-22T07:00:22+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-approving-ai-requests-all-day-the-fix-is-fewer-approvals-not-0eee89c5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/ai-agent-package-installs-danger/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394649",
+      "fuente": "Help Net Security",
+      "titulo": "Your AI agent installed a package, but who checked what came with it?",
+      "fecha_publicacion_iso": "2026-12-22T06:30:51+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-your-ai-agent-installed-a-package-but-who-checked-what-came-dff66d2a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/rapidfort-federal-authorization-to-operate/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394491",
+      "fuente": "Help Net Security",
+      "titulo": "Federal Authorization to Operate (ATO) is a decision about trust",
+      "fecha_publicacion_iso": "2026-12-22T06:00:13+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-federal-authorization-to-operate-ato-is-a-decision-about-tru-f1d27c1c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/product-showcase-certo-antispy/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395057",
+      "fuente": "Help Net Security",
+      "titulo": "Product showcase: Certo AntiSpy checks for spyware and security slip-ups",
+      "fecha_publicacion_iso": "2026-12-22T05:30:08+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-product-showcase-certo-antispy-checks-for-spyware-and-securi-74701c96.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/cybersecurity-jobs-available-right-now-december-22-2026/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395033",
+      "fuente": "Help Net Security",
+      "titulo": "Cybersecurity jobs available right now: December 22, 2026",
+      "fecha_publicacion_iso": "2026-12-22T05:00:03+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-cybersecurity-jobs-available-right-now-december-22-2026-f6656cc0.html"
+    },
+    "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html": {
+      "guid": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "fecha_publicacion_iso": "2026-12-22T02:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-zero-day-vulnerability-suspected-of-exp-faf1780d.html"
+    },
+    "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/": {
+      "guid": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+      "fuente": "SecurityWeek",
+      "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "fecha_publicacion_iso": "2026-12-22T02:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-zero-day-vulnerability-suspected-of-exp-faf1780d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/": {
+      "guid": "https://www.helpnetsecurity.com/2026/12/22/iphone-exploit-kits-coruna-darksword-crypto-theft/",
+      "fuente": "Help Net Security",
+      "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "fecha_publicacion_iso": "2026-12-22T02:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-zero-day-vulnerability-suspected-of-exp-faf1780d.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "fecha_publicacion_iso": "2026-12-22T02:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-zero-day-vulnerability-suspected-of-exp-faf1780d.html"
+    },
+    "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126": {
+      "guid": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "fuente": "The Register - Security",
+      "titulo": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+      "fecha_publicacion_iso": "2026-12-22T02:39:40+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-apple-patches-iphone-zero-day-vulnerability-suspected-of-exp-faf1780d.html"
+    },
+    "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html": {
+      "guid": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "fecha_publicacion_iso": "2026-12-22T02:28:11+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-microsoft-links-ivanti-credential-abuse-to-suspected-ai-assi-abccb1d5.html"
+    },
+    "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html": {
+      "guid": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "fuente": "The Hacker News",
+      "titulo": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+      "fecha_publicacion_iso": "2026-12-22T02:26:28+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-clickdimensions-takes-platform-offline-as-hackers-abuse-app-42169fa8.html"
+    },
+    "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism": {
+      "guid": "https://therecord.media/hmrc-denies-cover-up-amid-breach-criticism",
+      "fuente": "The Record",
+      "titulo": "British tax agency rejects hack ‘cover-up’ claims after 8.5 million people’s data stolen",
+      "fecha_publicacion_iso": "2026-12-22T00:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-22T12:49:07.908691+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-british-tax-agency-rejects-hack-cover-up-claims-after-8-5-mi-cfa918e7.html"
     }
   }
 }
