@@ -46383,6 +46383,54 @@
       "fecha_publicacion_iso": "2026-12-21T23:18:38+00:00",
       "fecha_agregada_iso": "2026-12-22T19:58:06.848752+00:00",
       "ruta_noticia": "/noticia/2026-12-22-ai-auditors-are-training-up-to-find-proof-of-governance-in-a-cf3c713a.html"
+    },
+    "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208": {
+      "guid": "https://www.theregister.com/a/5318208",
+      "fuente": "The Register - Security",
+      "titulo": "If someone you love is freaking out about AI, have them read this article",
+      "fecha_publicacion_iso": "2026-12-22T22:48:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-if-someone-you-love-is-freaking-out-about-ai-have-them-read-2c315887.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "fuente": "BleepingComputer",
+      "titulo": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "fecha_publicacion_iso": "2026-12-22T22:32:06+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-insurance-giant-sompo-warns-of-breach-exposing-27-6-million-51f151ad.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "fuente": "Dark Reading",
+      "titulo": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "fecha_publicacion_iso": "2026-12-22T22:27:55+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-alleged-shinyhunters-members-breachforums-founders-indicted-27073030.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "fecha_publicacion_iso": "2026-12-22T21:25:12+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-hackers-breach-microsoft-cloud-partner-environments-at-dicke-084bd074.html"
+    },
+    "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages": {
+      "guid": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "fuente": "Dark Reading",
+      "titulo": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "fecha_publicacion_iso": "2026-12-22T19:22:06+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-zero-click-rce-chain-opens-devices-to-takeover-via-google-me-b872206f.html"
+    },
+    "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach": {
+      "guid": "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
+      "fuente": "The Record",
+      "titulo": "Guitar Center says 4.3 million had payment card info stolen during Black Friday breach",
+      "fecha_publicacion_iso": "2026-12-22T18:51:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
+      "ruta_noticia": "/noticia/2026-12-22-guitar-center-says-4-3-million-had-payment-card-info-stolen-8f586e49.html"
     }
   }
 }
