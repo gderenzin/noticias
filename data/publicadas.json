@@ -46431,6 +46431,222 @@
       "fecha_publicacion_iso": "2026-12-22T18:51:00+00:00",
       "fecha_agregada_iso": "2026-12-23T01:26:11.637980+00:00",
       "ruta_noticia": "/noticia/2026-12-22-guitar-center-says-4-3-million-had-payment-card-info-stolen-8f586e49.html"
+    },
+    "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/": {
+      "guid": "https://www.securityweek.com/?p=51697",
+      "fuente": "SecurityWeek",
+      "titulo": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+      "fecha_publicacion_iso": "2026-12-23T11:49:58+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk-9b0c765a.html"
+    },
+    "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html": {
+      "guid": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "fuente": "The Hacker News",
+      "titulo": "Why Helpdesk Verification Has to Work Both Ways",
+      "fecha_publicacion_iso": "2026-12-23T11:43:04+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-why-helpdesk-verification-has-to-work-both-ways-08dce0da.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+      "fecha_publicacion_iso": "2026-12-23T11:41:17+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-hackers-deploy-darksword-on-news-sites-to-steal-iphone-passw-519f9684.html"
+    },
+    "https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/": {
+      "guid": "6b1afa2afce813970d6c840a",
+      "fuente": "Wired - Security",
+      "titulo": "The Internet Is Barreling Toward Cyber-Conflict ‘Hell’",
+      "fecha_publicacion_iso": "2026-12-23T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-the-internet-is-barreling-toward-cyber-conflict-hell-0bb70d7b.html"
+    },
+    "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html": {
+      "guid": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "fuente": "The Hacker News",
+      "titulo": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "fecha_publicacion_iso": "2026-12-23T10:00:46+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-scylla-attacker-got-back-in-using-stolen-credentials-scyllad-a6a7ee3f.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395275",
+      "fuente": "Help Net Security",
+      "titulo": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+      "fecha_publicacion_iso": "2026-12-23T09:58:27+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-alleged-shinyhunters-members-accused-of-hacking-over-60-comp-2deba116.html"
+    },
+    "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/": {
+      "guid": "https://www.securityweek.com/?p=51695",
+      "fuente": "SecurityWeek",
+      "titulo": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "fecha_publicacion_iso": "2026-12-23T09:22:29+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-38749b40.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+      "fecha_publicacion_iso": "2026-12-23T09:22:29+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-38749b40.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395255",
+      "fuente": "Help Net Security",
+      "titulo": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+      "fecha_publicacion_iso": "2026-12-23T09:18:19+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-ai-driven-attack-forces-ivanti-to-shut-down-its-cloud-itsm-p-56b179f4.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-dynamo-de-nvidia": {
+      "guid": "725032 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en Dynamo de NVIDIA",
+      "fecha_publicacion_iso": "2026-12-23T09:17:18+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-multiples-vulnerabilidades-en-dynamo-de-nvidia-71e0b7f3.html"
+    },
+    "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/": {
+      "guid": "https://www.securityweek.com/?p=51693",
+      "fuente": "SecurityWeek",
+      "titulo": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "fecha_publicacion_iso": "2026-12-23T09:15:10+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-voya-financial-discloses-data-breach-impacting-thousands-00e330a8.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "fuente": "BleepingComputer",
+      "titulo": "Voya Financial Discloses Data Breach Impacting Thousands",
+      "fecha_publicacion_iso": "2026-12-23T09:15:10+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-voya-financial-discloses-data-breach-impacting-thousands-00e330a8.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/condicion-de-carrera-en-grafana": {
+      "guid": "724973 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Condición de carrera en Grafana",
+      "fecha_publicacion_iso": "2026-12-23T09:11:06+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-condicion-de-carrera-en-grafana-c507da97.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/google-deepmind-oversight-agent/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395254",
+      "fuente": "Help Net Security",
+      "titulo": "Google DeepMind adds security checks between AI agents and their actions",
+      "fecha_publicacion_iso": "2026-12-23T09:06:57+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-google-deepmind-adds-security-checks-between-ai-agents-and-t-4665d610.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/gestion-incorrecta-de-mayusculas-y-minusculas-en-ops-manager-de-mongodb": {
+      "guid": "724972 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Gestión incorrecta de mayúsculas y minúsculas en Ops Manager de MongoDB",
+      "fecha_publicacion_iso": "2026-12-23T09:03:52+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-gestion-incorrecta-de-mayusculas-y-minusculas-en-ops-manager-e51b7da7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "fuente": "BleepingComputer",
+      "titulo": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "fecha_publicacion_iso": "2026-12-23T08:30:49+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-3645aa37.html"
+    },
+    "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html": {
+      "guid": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "fuente": "The Hacker News",
+      "titulo": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "fecha_publicacion_iso": "2026-12-23T08:21:46+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-whatsapp-begins-rolling-out-hybrid-post-quantum-encryption-f-e5428efa.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395241",
+      "fuente": "Help Net Security",
+      "titulo": "Defending against agentic attacks without replacing your security stack",
+      "fecha_publicacion_iso": "2026-12-23T08:08:56+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-defending-against-agentic-attacks-without-replacing-your-sec-d40165a8.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "fecha_publicacion_iso": "2026-12-23T08:06:55+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-hackers-behind-ivanti-breach-signed-in-to-microsoft-tenants-d99de709.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/chris-newton-smith-io-unapproved-ai-tools/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394781",
+      "fuente": "Help Net Security",
+      "titulo": "Someone pasted confidential data into a chatbot? Here’s what to ask first",
+      "fecha_publicacion_iso": "2026-12-23T07:00:10+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-someone-pasted-confidential-data-into-a-chatbot-heres-what-t-b0bb7cf0.html"
+    },
+    "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/": {
+      "guid": "6b23b674937e836bbabb557b",
+      "fuente": "Wired - Security",
+      "titulo": "Meet the EU’s Russia Hawk Who Wants to Target Crypto to Put Putin in His Place",
+      "fecha_publicacion_iso": "2026-12-23T07:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-p-bcee4e2d.html"
+    },
+    "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51688",
+      "fuente": "SecurityWeek",
+      "titulo": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+      "fecha_publicacion_iso": "2026-12-23T06:47:22+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-critical-trellix-vulnerabilities-linked-to-zero-day-attacks-8e0376cb.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394638",
+      "fuente": "Help Net Security",
+      "titulo": "GHOSTS: Free user simulation framework for cyber training and exercise",
+      "fecha_publicacion_iso": "2026-12-23T06:30:17+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-ghosts-free-user-simulation-framework-for-cyber-training-and-b11aed23.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394681",
+      "fuente": "Help Net Security",
+      "titulo": "A 90-day plan for securing enterprise AI",
+      "fecha_publicacion_iso": "2026-12-23T06:00:30+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-a-90-day-plan-for-securing-enterprise-ai-27a15028.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394399",
+      "fuente": "Help Net Security",
+      "titulo": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+      "fecha_publicacion_iso": "2026-12-23T05:30:12+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-blame-for-ai-agent-misbehavior-falls-on-vendors-and-staff-al-9bbc0a38.html"
+    },
+    "http://www.elladodelmal.com/2026/12/es-windows-hello-un-mfa-controles.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5004394683336749852",
+      "fuente": "El Lado del Mal",
+      "titulo": "¿Es Windows Hello un MFA? Controles ISO/IEC 27001 & MITRE ATT&CK",
+      "fecha_publicacion_iso": "2026-12-23T05:01:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-es-windows-hello-un-mfa-controles-iso-iec-27001-mitre-att-ck-e6f3edb8.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394322",
+      "fuente": "Help Net Security",
+      "titulo": "They had backups, but 54% got only part of their data back",
+      "fecha_publicacion_iso": "2026-12-23T05:00:01+00:00",
+      "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-they-had-backups-but-54-got-only-part-of-their-data-back-743a3d8e.html"
     }
   }
 }
