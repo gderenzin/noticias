@@ -46647,6 +46647,166 @@
       "fecha_publicacion_iso": "2026-12-23T05:00:01+00:00",
       "fecha_agregada_iso": "2026-12-23T12:24:16.442125+00:00",
       "ruta_noticia": "/noticia/2026-12-23-they-had-backups-but-54-got-only-part-of-their-data-back-743a3d8e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "fuente": "BleepingComputer",
+      "titulo": "W3C resets all account passwords after hackers breach its systems",
+      "fecha_publicacion_iso": "2026-12-23T18:33:14+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-w3c-resets-all-account-passwords-after-hackers-breach-its-sy-c14f20ea.html"
+    },
+    "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/": {
+      "guid": "https://cyberscoop.com/?p=92110",
+      "fuente": "CyberScoop",
+      "titulo": "House leaders press financial industry on quantum-era encryption",
+      "fecha_publicacion_iso": "2026-12-23T18:15:10+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-house-leaders-press-financial-industry-on-quantum-era-encryp-00371fc7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "fuente": "BleepingComputer",
+      "titulo": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "fecha_publicacion_iso": "2026-12-23T17:40:49+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-digicert-barnes-noble-sites-compromised-to-steal-credit-card-eddce57f.html"
+    },
+    "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza": {
+      "guid": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "fuente": "Dark Reading",
+      "titulo": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "fecha_publicacion_iso": "2026-12-23T17:05:31+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-syncpress-campaign-kicks-off-wordpress-attackapalooza-e6213f20.html"
+    },
+    "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/": {
+      "guid": "https://cyberscoop.com/?p=92106",
+      "fuente": "CyberScoop",
+      "titulo": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+      "fecha_publicacion_iso": "2026-12-23T16:55:31+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-palo-alto-networks-to-buy-offensive-ai-security-startup-terr-98d411f5.html"
+    },
+    "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html": {
+      "guid": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "fuente": "The Hacker News",
+      "titulo": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "fecha_publicacion_iso": "2026-12-23T16:50:51+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-new-wa-sync-malware-steals-whatsapp-web-sessions-browser-coo-8c199f24.html"
+    },
+    "https://therecord.media/fidelity-uk-investment-platform-data-breach": {
+      "guid": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "fuente": "The Record",
+      "titulo": "Fidelity becomes latest UK investment platform to report data breach",
+      "fecha_publicacion_iso": "2026-12-23T16:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-fidelity-becomes-latest-uk-investment-platform-to-report-dat-e893e1ee.html"
+    },
+    "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "fecha_publicacion_iso": "2026-12-23T16:09:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-critical-mongodb-ops-manager-flaw-lets-unauthenticated-attac-280c9be8.html"
+    },
+    "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html": {
+      "guid": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "fuente": "The Hacker News",
+      "titulo": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+      "fecha_publicacion_iso": "2026-12-23T15:43:25+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-grafana-patches-critical-sql-expressions-flaw-that-could-let-def381b6.html"
+    },
+    "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html": {
+      "guid": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "fuente": "The Hacker News",
+      "titulo": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+      "fecha_publicacion_iso": "2026-12-23T15:29:06+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-attacker-uses-ai-to-hijack-five-gaming-and-software-download-f53af1ab.html"
+    },
+    "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us": {
+      "guid": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
+      "fuente": "The Record",
+      "titulo": "Suspected scam compound boss extradited to US from Japan",
+      "fecha_publicacion_iso": "2026-12-23T15:20:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-suspected-scam-compound-boss-extradited-to-us-from-japan-924d711e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+      "fecha_publicacion_iso": "2026-12-23T15:00:10+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-infratrust-warns-of-exploited-network-device-flaws-ai-powere-df314480.html"
+    },
+    "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm": {
+      "guid": "https://therecord.media/hackers-test-bank-accounts-after-cyberattack-on-french-accounting-firm",
+      "fuente": "The Record",
+      "titulo": "Hackers test bank accounts after cyberattack on French accounting software firm",
+      "fecha_publicacion_iso": "2026-12-23T14:33:00+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-hackers-test-bank-accounts-after-cyberattack-on-french-accou-8601db45.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "fuente": "BleepingComputer",
+      "titulo": "Game marketplace itch.io discloses data breach affecting early users",
+      "fecha_publicacion_iso": "2026-12-23T13:54:39+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-game-marketplace-itch-io-discloses-data-breach-affecting-ear-b818d4dd.html"
+    },
+    "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/": {
+      "guid": "https://www.securityweek.com/?p=51700",
+      "fuente": "SecurityWeek",
+      "titulo": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+      "fecha_publicacion_iso": "2026-12-23T13:49:52+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-ai-assisted-campaign-targets-aerospace-and-defense-firms-in-3d71f1d3.html"
+    },
+    "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html": {
+      "guid": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "fuente": "The Hacker News",
+      "titulo": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+      "fecha_publicacion_iso": "2026-12-23T12:56:04+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-dnssec-flaw-let-attackers-trick-major-dns-resolvers-into-aut-09d44830.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/548-cve-del-kernel-de-linux-destaca-una.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-826209350898256578",
+      "fuente": "Segu-Info",
+      "titulo": "548 CVE del kernel de Linux; destaca una vulnerabilidad de lectura de memoria local del kernel que tiene 14 años de antigüedad",
+      "fecha_publicacion_iso": "2026-12-23T12:31:42+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-548-cve-del-kernel-de-linux-destaca-una-vulnerabilidad-de-le-ab1dfd15.html"
+    },
+    "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html": {
+      "guid": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "fuente": "The Hacker News",
+      "titulo": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "fecha_publicacion_iso": "2026-12-23T12:16:48+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-548-linux-kernel-cves-land-in-one-day-led-by-14-year-old-loc-56c3806d.html"
+    },
+    "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html": {
+      "guid": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "fuente": "The Hacker News",
+      "titulo": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "fecha_publicacion_iso": "2026-12-23T12:09:21+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-redis-confirms-stolen-credentials-were-used-to-gain-unauthor-f8548b41.html"
+    },
+    "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations": {
+      "guid": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "fuente": "Dark Reading",
+      "titulo": "Identity Security 2027: Four Predictions and Recommendations",
+      "fecha_publicacion_iso": "2026-12-22T21:30:16+00:00",
+      "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-identity-security-2027-four-predictions-and-recommendations-ffa48b80.html"
     }
   }
 }
