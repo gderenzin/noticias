@@ -46807,6 +46807,54 @@
       "fecha_publicacion_iso": "2026-12-22T21:30:16+00:00",
       "fecha_agregada_iso": "2026-12-23T19:38:23.366140+00:00",
       "ruta_noticia": "/noticia/2026-12-23-identity-security-2027-four-predictions-and-recommendations-ffa48b80.html"
+    },
+    "https://therecord.media/moneygram-new-york-state-5-million-settlement": {
+      "guid": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
+      "fuente": "The Record",
+      "titulo": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
+      "fecha_publicacion_iso": "2026-12-23T21:25:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-moneygram-agrees-to-5-million-settlement-after-2024-cyberatt-bbafc4e6.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "fuente": "BleepingComputer",
+      "titulo": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "fecha_publicacion_iso": "2026-12-23T20:56:29+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-casio-says-yotpo-breach-exposed-1-35-million-customer-record-213f4ab6.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Australian agencies pause online services over holidays to thwart hackers",
+      "fecha_publicacion_iso": "2026-12-23T20:19:22+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-australian-agencies-pause-online-services-over-holidays-to-t-32a32698.html"
+    },
+    "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks": {
+      "guid": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "fuente": "Dark Reading",
+      "titulo": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "fecha_publicacion_iso": "2026-12-23T20:00:16+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-carnegie-mellon-duke-face-ai-assisted-cyberattacks-5e71ec48.html"
+    },
+    "https://therecord.media/omaha-cyberattack-ransomware-nebraska": {
+      "guid": "https://therecord.media/omaha-cyberattack-ransomware-nebraska",
+      "fuente": "The Record",
+      "titulo": "City of Omaha confirms ransomware attack as states declare cyber emergencies",
+      "fecha_publicacion_iso": "2026-12-23T20:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-city-of-omaha-confirms-ransomware-attack-as-states-declare-c-0754c253.html"
+    },
+    "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "fecha_publicacion_iso": "2026-12-23T19:36:16+00:00",
+      "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
+      "ruta_noticia": "/noticia/2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-81ab2af2.html"
     }
   }
 }
