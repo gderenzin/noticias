@@ -46967,6 +46967,118 @@
       "fecha_publicacion_iso": "2026-12-24T00:00:00+00:00",
       "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
       "ruta_noticia": "/noticia/2026-12-24-spacex-confirms-it-imposed-speed-limit-that-cut-off-ukrainia-f9723d4f.html"
+    },
+    "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/": {
+      "guid": "https://cyberscoop.com/?p=92145",
+      "fuente": "CyberScoop",
+      "titulo": "Exposed servers reveal how AI agents are going after the US government",
+      "fecha_publicacion_iso": "2026-12-24T18:55:23+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-exposed-servers-reveal-how-ai-agents-are-going-after-the-us-47d94a49.html"
+    },
+    "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html": {
+      "guid": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "fuente": "The Hacker News",
+      "titulo": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "fecha_publicacion_iso": "2026-12-24T16:02:30+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-papercut-warns-of-ai-generated-attacks-targeting-internet-fa-c56c5ab2.html"
+    },
+    "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking": {
+      "guid": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "fuente": "The Record",
+      "titulo": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "fecha_publicacion_iso": "2026-12-24T15:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-pentagon-turns-to-private-sector-to-bolster-offensive-cyber-ebb75d44.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "fuente": "Dark Reading",
+      "titulo": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "fecha_publicacion_iso": "2026-12-24T14:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-the-case-for-boring-cybersecurity-why-the-basics-still-do-th-fa02de0b.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "fecha_publicacion_iso": "2026-12-24T14:09:37+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-hackers-plant-card-skimming-loaders-on-300-payment-pages-inc-36b882b9.html"
+    },
+    "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html": {
+      "guid": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "fuente": "The Hacker News",
+      "titulo": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "fecha_publicacion_iso": "2026-12-24T14:06:20+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-85146fb9.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "fecha_publicacion_iso": "2026-12-24T14:00:43+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-kfc-japan-warns-of-data-breach-affecting-up-to-17-45-million-0bdc250c.html"
+    },
+    "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk": {
+      "guid": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "fuente": "Dark Reading",
+      "titulo": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "fecha_publicacion_iso": "2026-12-24T14:00:33+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-as-ai-finds-more-flaws-insurers-debate-the-breach-risk-bd6b6eea.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/los-responsables-de-proyectos-de-codigo.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5479396141890721662",
+      "fuente": "Segu-Info",
+      "titulo": "\"Los responsables de proyectos de código abierto corrigieron 21.337 vulnerabilidades detectadas por IA\" [Anthropic]",
+      "fecha_publicacion_iso": "2026-12-24T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-los-responsables-de-proyectos-de-codigo-abierto-corrigieron-50cdaea9.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "fecha_publicacion_iso": "2026-12-24T13:02:50+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-atta-a6c398fd.html"
+    },
+    "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/": {
+      "guid": "https://www.securityweek.com/?p=51715",
+      "fuente": "SecurityWeek",
+      "titulo": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "fecha_publicacion_iso": "2026-12-24T12:34:14+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days-b43b7dba.html"
+    },
+    "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51713",
+      "fuente": "SecurityWeek",
+      "titulo": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "fecha_publicacion_iso": "2026-12-24T12:25:47+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-three-movable-type-vulnerabilities-exploited-in-attacks-d701f336.html"
+    },
+    "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control": {
+      "guid": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "fuente": "Dark Reading",
+      "titulo": "F5 Bets Agent Intent Will Become a Critical Security Control",
+      "fecha_publicacion_iso": "2026-12-23T22:51:14+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-f5-bets-agent-intent-will-become-a-critical-security-control-330d95eb.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "fuente": "Dark Reading",
+      "titulo": "Healthcare Gets New AI-Focused Playbooks",
+      "fecha_publicacion_iso": "2026-12-23T18:49:38+00:00",
+      "fecha_agregada_iso": "2026-12-24T19:34:24.956226+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-healthcare-gets-new-ai-focused-playbooks-b2ee2c5e.html"
     }
   }
 }
