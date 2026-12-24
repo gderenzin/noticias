@@ -46855,6 +46855,118 @@
       "fecha_publicacion_iso": "2026-12-23T19:36:16+00:00",
       "fecha_agregada_iso": "2026-12-24T01:29:20.875841+00:00",
       "ruta_noticia": "/noticia/2026-12-23-anthropic-says-open-source-maintainers-patched-21-337-flaws-81ab2af2.html"
+    },
+    "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/": {
+      "guid": "https://www.securityweek.com/?p=51711",
+      "fuente": "SecurityWeek",
+      "titulo": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "fecha_publicacion_iso": "2026-12-24T12:19:04+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-scylladb-cloud-breach-exposes-customer-data-and-source-code-4586c4d4.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "fuente": "BleepingComputer",
+      "titulo": "MongoDB warns of critical flaw enabling admin password resets",
+      "fecha_publicacion_iso": "2026-12-24T09:49:51+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-mongodb-warns-of-critical-flaw-enabling-admin-password-reset-880d98c0.html"
+    },
+    "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html": {
+      "guid": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "fuente": "The Hacker News",
+      "titulo": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "fecha_publicacion_iso": "2026-12-24T09:24:19+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-researchers-uncover-40-hugging-face-repositories-used-to-tes-5d6d007f.html"
+    },
+    "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html": {
+      "guid": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "fuente": "The Hacker News",
+      "titulo": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "fecha_publicacion_iso": "2026-12-24T09:24:16+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-attackers-exploit-3-critical-trellix-hx-flaws-including-a-cv-d888781c.html"
+    },
+    "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/": {
+      "guid": "https://www.securityweek.com/?p=51704",
+      "fuente": "SecurityWeek",
+      "titulo": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+      "fecha_publicacion_iso": "2026-12-24T08:59:53+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-palo-alto-networks-to-acquire-terra-security-in-reported-500-96e5a290.html"
+    },
+    "http://www.elladodelmal.com/2026/12/el-banco-de-la-amistad-siempre-hay.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-6825606770791888646",
+      "fuente": "El Lado del Mal",
+      "titulo": "El Banco de la Amistad: Siempre hay sitio para una persona más. (You are Not Alone)",
+      "fecha_publicacion_iso": "2026-12-24T07:25:57+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-el-banco-de-la-amistad-siempre-hay-sitio-para-una-persona-ma-a0878f4a.html"
+    },
+    "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "fecha_publicacion_iso": "2026-12-24T06:32:03+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-i-380b317e.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "fecha_publicacion_iso": "2026-12-24T06:32:03+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-i-380b317e.html"
+    },
+    "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/": {
+      "guid": "https://www.securityweek.com/?p=51702",
+      "fuente": "SecurityWeek",
+      "titulo": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "fecha_publicacion_iso": "2026-12-24T06:29:15+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-open-source-projects-fix-21-000-issues-reported-by-anthropic-ff47f520.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394879",
+      "fuente": "Help Net Security",
+      "titulo": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "fecha_publicacion_iso": "2026-12-24T06:00:09+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-cybercriminals-find-new-ways-to-weaponize-ai-in-android-malw-e4429cae.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "fecha_publicacion_iso": "2026-12-24T05:48:28+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-hackers-exploit-two-quantum-catdv-zero-days-to-create-admin-c3b19866.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394523",
+      "fuente": "Help Net Security",
+      "titulo": "Healthcare has the worst record on identity recovery testing",
+      "fecha_publicacion_iso": "2026-12-24T05:30:29+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-healthcare-has-the-worst-record-on-identity-recovery-testing-efe381eb.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/24/zimperium-report-mobile-phishing-employee-devices/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394512",
+      "fuente": "Help Net Security",
+      "titulo": "Mobile phishing on employee devices is up 380%",
+      "fecha_publicacion_iso": "2026-12-24T05:00:27+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-mobile-phishing-on-employee-devices-is-up-380-59fa7eed.html"
+    },
+    "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits": {
+      "guid": "https://therecord.media/spacex-confirms-it-imposed-ukraine-starlink-limits",
+      "fuente": "The Record",
+      "titulo": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
+      "fecha_publicacion_iso": "2026-12-24T00:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-24T12:27:58.261944+00:00",
+      "ruta_noticia": "/noticia/2026-12-24-spacex-confirms-it-imposed-speed-limit-that-cut-off-ukrainia-f9723d4f.html"
     }
   }
 }
