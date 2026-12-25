@@ -47111,6 +47111,54 @@
       "fecha_publicacion_iso": "2026-12-24T13:30:00+00:00",
       "fecha_agregada_iso": "2026-12-25T01:20:52.861779+00:00",
       "ruta_noticia": "/noticia/2026-12-24-hacker-couple-stole-ceo-s-business-phone-number-by-sweet-tal-43f16e6a.html"
+    },
+    "http://www.elladodelmal.com/2026/12/cosas-de-2026.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-8199434020477980892",
+      "fuente": "El Lado del Mal",
+      "titulo": "Cosas de 2026",
+      "fecha_publicacion_iso": "2026-12-25T10:28:10+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-cosas-de-2026-7206c1bd.html"
+    },
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html": {
+      "guid": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "fuente": "The Hacker News",
+      "titulo": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "fecha_publicacion_iso": "2026-12-25T10:01:01+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-ae09608f.html"
+    },
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html": {
+      "guid": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "fuente": "The Hacker News",
+      "titulo": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "fecha_publicacion_iso": "2026-12-25T09:15:38+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-researcher-finds-3-wolfssl-client-certificate-bypasses-all-p-97f72a19.html"
+    },
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html": {
+      "guid": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "fuente": "The Hacker News",
+      "titulo": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "fecha_publicacion_iso": "2026-12-25T06:53:34+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-ios-certificate-flaw-could-let-nearby-attackers-force-iphone-7c882282.html"
+    },
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html": {
+      "guid": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "fuente": "The Hacker News",
+      "titulo": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "fecha_publicacion_iso": "2026-12-25T06:09:38+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-leaked-adoptium-key-used-to-sign-temurin-17-marketplace-list-352d4106.html"
+    },
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html": {
+      "guid": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+      "fecha_publicacion_iso": "2026-12-25T05:46:28+00:00",
+      "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-google-uncovers-linux-backdoor-hidden-in-anacron-package-shi-ed64ef50.html"
     }
   }
 }
