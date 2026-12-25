@@ -47159,6 +47159,54 @@
       "fecha_publicacion_iso": "2026-12-25T05:46:28+00:00",
       "fecha_agregada_iso": "2026-12-25T12:13:44.972781+00:00",
       "ruta_noticia": "/noticia/2026-12-25-google-uncovers-linux-backdoor-hidden-in-anacron-package-shi-ed64ef50.html"
+    },
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html": {
+      "guid": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "fuente": "The Hacker News",
+      "titulo": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "fecha_publicacion_iso": "2026-12-25T18:28:52+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-attacker-abuses-universitys-firewall-in-wordpress-campaign-t-e24ba72f.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "fecha_publicacion_iso": "2026-12-25T17:19:21+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-hackers-exploit-coinbase-deposit-processing-bug-to-steal-cor-89c144aa.html"
+    },
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html": {
+      "guid": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "fuente": "The Hacker News",
+      "titulo": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "fecha_publicacion_iso": "2026-12-25T15:53:47+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-e0673355.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "fuente": "BleepingComputer",
+      "titulo": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "fecha_publicacion_iso": "2026-12-25T15:21:32+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-google-finds-year-old-anacron-backdoor-affecting-debian-ubun-4a3ad37d.html"
+    },
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/": {
+      "guid": "https://www.securityweek.com/?p=51706",
+      "fuente": "SecurityWeek",
+      "titulo": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "fecha_publicacion_iso": "2026-12-25T12:33:46+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-in-other-news-rsa-quantum-research-polish-energy-firms-hacke-d40cf565.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/cazar-al-agente-como-detectamos-artex-y.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-7316575773556835789",
+      "fuente": "Segu-Info",
+      "titulo": "Cazar a Artex: cómo detectamos frameworks de pentesting IA en Wazuh",
+      "fecha_publicacion_iso": "2026-12-25T12:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-cazar-a-artex-como-detectamos-frameworks-de-pentesting-ia-en-7c977049.html"
     }
   }
 }
