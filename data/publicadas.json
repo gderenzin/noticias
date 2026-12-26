@@ -47263,6 +47263,14 @@
       "fecha_publicacion_iso": "2026-12-26T08:47:44+00:00",
       "fecha_agregada_iso": "2026-12-26T15:43:17.573321+00:00",
       "ruta_noticia": "/noticia/2026-12-26-nexi-breach-exposes-card-data-from-about-42-000-transactions-b9394972.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "fecha_publicacion_iso": "2026-12-26T16:49:38+00:00",
+      "fecha_agregada_iso": "2026-12-26T20:53:28.846300+00:00",
+      "ruta_noticia": "/noticia/2026-12-26-orlando-health-confirms-disruption-caused-by-ai-powered-arte-ada30f1d.html"
     }
   }
 }
