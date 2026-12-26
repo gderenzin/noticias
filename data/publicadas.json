@@ -47231,6 +47231,38 @@
       "fecha_publicacion_iso": "2026-12-26T05:01:00+00:00",
       "fecha_agregada_iso": "2026-12-26T07:17:23.588951+00:00",
       "ruta_noticia": "/noticia/2026-12-26-nano-banana-3-claude-y-grok-el-bueno-el-feo-y-el-malo-para-c-d18459cb.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "fuente": "BleepingComputer",
+      "titulo": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "fecha_publicacion_iso": "2026-12-26T15:32:34+00:00",
+      "fecha_agregada_iso": "2026-12-26T15:43:17.573321+00:00",
+      "ruta_noticia": "/noticia/2026-12-26-coinbase-confirms-christmas-day-exploit-after-80-million-in-17a9de14.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "fuente": "BleepingComputer",
+      "titulo": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "fecha_publicacion_iso": "2026-12-26T14:31:40+00:00",
+      "fecha_agregada_iso": "2026-12-26T15:43:17.573321+00:00",
+      "ruta_noticia": "/noticia/2026-12-26-kali-linux-2026-4-released-with-5-new-tools-gnome-51-a4d4eb39.html"
+    },
+    "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/": {
+      "guid": "6b1ae0ceb6f3bcdfc936334a",
+      "fuente": "Wired - Security",
+      "titulo": "You’ll Need to Update Your Phone More Often Now",
+      "fecha_publicacion_iso": "2026-12-26T10:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-26T15:43:17.573321+00:00",
+      "ruta_noticia": "/noticia/2026-12-26-youll-need-to-update-your-phone-more-often-now-cca13ec8.html"
+    },
+    "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html": {
+      "guid": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "fuente": "The Hacker News",
+      "titulo": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "fecha_publicacion_iso": "2026-12-26T08:47:44+00:00",
+      "fecha_agregada_iso": "2026-12-26T15:43:17.573321+00:00",
+      "ruta_noticia": "/noticia/2026-12-26-nexi-breach-exposes-card-data-from-about-42-000-transactions-b9394972.html"
     }
   }
 }
