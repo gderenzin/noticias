@@ -47207,6 +47207,14 @@
       "fecha_publicacion_iso": "2026-12-25T12:30:00+00:00",
       "fecha_agregada_iso": "2026-12-25T19:21:13.449084+00:00",
       "ruta_noticia": "/noticia/2026-12-25-cazar-a-artex-como-detectamos-frameworks-de-pentesting-ia-en-7c977049.html"
+    },
+    "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html": {
+      "guid": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "fuente": "The Hacker News",
+      "titulo": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "fecha_publicacion_iso": "2026-12-25T22:10:54+00:00",
+      "fecha_agregada_iso": "2026-12-26T01:10:54.238178+00:00",
+      "ruta_noticia": "/noticia/2026-12-25-interpol-led-cyber-fraud-operation-seizes-142-million-identi-c160a64b.html"
     }
   }
 }
