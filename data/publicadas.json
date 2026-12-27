@@ -47279,6 +47279,30 @@
       "fecha_publicacion_iso": "2026-12-26T23:47:35+00:00",
       "fecha_agregada_iso": "2026-12-27T07:13:21.370350+00:00",
       "ruta_noticia": "/noticia/2026-12-27-akvan-como-crear-una-red-neuronal-de-llm-distribuida-para-cr-c823d613.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Rogers warns of data breach impacting internet and TV customers",
+      "fecha_publicacion_iso": "2026-12-27T15:37:46+00:00",
+      "fecha_agregada_iso": "2026-12-27T16:10:30.599934+00:00",
+      "ruta_noticia": "/noticia/2026-12-27-rogers-warns-of-data-breach-impacting-internet-and-tv-custom-5b681e89.html"
+    },
+    "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834": {
+      "guid": "https://www.theregister.com/a/5309834",
+      "fuente": "The Register - Security",
+      "titulo": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+      "fecha_publicacion_iso": "2026-12-27T14:28:00+00:00",
+      "fecha_agregada_iso": "2026-12-27T16:10:30.599934+00:00",
+      "ruta_noticia": "/noticia/2026-12-27-former-microsoft-tester-recalls-the-bugs-that-kept-windows-p-ffb71331.html"
+    },
+    "https://www.wired.com/story/expired-tired-wired-congressional-subpoenas/": {
+      "guid": "6b1b1918ecd0320f632d06a0",
+      "fuente": "Wired - Security",
+      "titulo": "Trump’s Feds Have Been Overusing Specialized Subpoenas. Now Congress Gets Its Turn",
+      "fecha_publicacion_iso": "2026-12-27T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-27T16:10:30.599934+00:00",
+      "ruta_noticia": "/noticia/2026-12-27-trumps-feds-have-been-overusing-specialized-subpoenas-now-co-f526eced.html"
     }
   }
 }
