@@ -47303,6 +47303,14 @@
       "fecha_publicacion_iso": "2026-12-27T11:00:00+00:00",
       "fecha_agregada_iso": "2026-12-27T16:10:30.599934+00:00",
       "ruta_noticia": "/noticia/2026-12-27-trumps-feds-have-been-overusing-specialized-subpoenas-now-co-f526eced.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "fuente": "BleepingComputer",
+      "titulo": "Vodafone data breach exposes banking details of some UK customers",
+      "fecha_publicacion_iso": "2026-12-27T16:40:59+00:00",
+      "fecha_agregada_iso": "2026-12-27T21:28:21.970236+00:00",
+      "ruta_noticia": "/noticia/2026-12-27-vodafone-data-breach-exposes-banking-details-of-some-uk-cust-7159ae83.html"
     }
   }
 }
