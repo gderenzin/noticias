@@ -47311,6 +47311,110 @@
       "fecha_publicacion_iso": "2026-12-27T16:40:59+00:00",
       "fecha_agregada_iso": "2026-12-27T21:28:21.970236+00:00",
       "ruta_noticia": "/noticia/2026-12-27-vodafone-data-breach-exposes-banking-details-of-some-uk-cust-7159ae83.html"
+    },
+    "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/": {
+      "guid": "https://www.securityweek.com/?p=51723",
+      "fuente": "SecurityWeek",
+      "titulo": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "fecha_publicacion_iso": "2026-12-28T07:50:08+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-ov-61e4b3dd.html"
+    },
+    "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/": {
+      "guid": "https://www.securityweek.com/?p=51721",
+      "fuente": "SecurityWeek",
+      "titulo": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "fecha_publicacion_iso": "2026-12-28T07:27:09+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks-e8b4068b.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394947",
+      "fuente": "Help Net Security",
+      "titulo": "Free open-source scanner finds AWS roles that can make themselves admin",
+      "fecha_publicacion_iso": "2026-12-28T06:30:17+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-free-open-source-scanner-finds-aws-roles-that-can-make-thems-3fd71c4d.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/28/ory-report-firms-ai-agent-permissions/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394555",
+      "fuente": "Help Net Security",
+      "titulo": "Companies give AI agents human-level access, often without a key security control",
+      "fecha_publicacion_iso": "2026-12-28T06:00:46+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-companies-give-ai-agents-human-level-access-often-without-a-c642704b.html"
+    },
+    "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "fecha_publicacion_iso": "2026-12-28T05:46:55+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-critical-cacti-flaw-lets-attackers-create-admin-accounts-wit-ebbd21db.html"
+    },
+    "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/": {
+      "guid": "https://www.securityweek.com/?p=51718",
+      "fuente": "SecurityWeek",
+      "titulo": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "fecha_publicacion_iso": "2026-12-28T05:41:08+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-canadian-telecom-giant-rogers-discloses-second-data-breach-o-92107bb7.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/28/ciso-cybersecurity-insights-interviews/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395083",
+      "fuente": "Help Net Security",
+      "titulo": "CISOs on when to trust AI, which flaws need fixing first and where money should go",
+      "fecha_publicacion_iso": "2026-12-28T05:30:31+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-cisos-on-when-to-trust-ai-which-flaws-need-fixing-first-and-bedd8d78.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/28/storage-data-retention/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394546",
+      "fuente": "Help Net Security",
+      "titulo": "The old data you delete today could be what AI needs tomorrow",
+      "fecha_publicacion_iso": "2026-12-28T05:00:31+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-the-old-data-you-delete-today-could-be-what-ai-needs-tomorro-6c628c13.html"
+    },
+    "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html": {
+      "guid": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "fuente": "The Hacker News",
+      "titulo": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "fecha_publicacion_iso": "2026-12-28T04:34:56+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-cu-b8ecf05d.html"
+    },
+    "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html": {
+      "guid": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "fuente": "The Hacker News",
+      "titulo": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "fecha_publicacion_iso": "2026-12-28T04:16:20+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-critical-apache-activemq-flaw-allows-unauthenticated-rce-on-28c1c0e3.html"
+    },
+    "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html": {
+      "guid": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "fuente": "The Hacker News",
+      "titulo": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "fecha_publicacion_iso": "2026-12-28T03:49:24+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-halo-takes-its-entire-hosted-psa-platform-offline-after-a-no-e0e651f8.html"
+    },
+    "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html": {
+      "guid": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "fuente": "The Hacker News",
+      "titulo": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "fecha_publicacion_iso": "2026-12-28T03:04:29+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-vim-flaw-can-run-commands-when-users-open-a-text-file-despit-1535b36a.html"
+    },
+    "http://www.elladodelmal.com/2026/12/the-newest-uncanny-x-men-limited-series.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-4090622626643509488",
+      "fuente": "El Lado del Mal",
+      "titulo": "The Newest Uncanny X-Men: Limited Series. Mi primer proyecto en Marvel Comics",
+      "fecha_publicacion_iso": "2026-12-27T23:12:39+00:00",
+      "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-the-newest-uncanny-x-men-limited-series-mi-primer-proyecto-e-b2158bd7.html"
     }
   }
 }
