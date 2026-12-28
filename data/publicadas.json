@@ -47415,6 +47415,206 @@
       "fecha_publicacion_iso": "2026-12-27T23:12:39+00:00",
       "fecha_agregada_iso": "2026-12-28T08:07:32.948469+00:00",
       "ruta_noticia": "/noticia/2026-12-28-the-newest-uncanny-x-men-limited-series-mi-primer-proyecto-e-b2158bd7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "fecha_publicacion_iso": "2026-12-28T19:59:35+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-769f87ec.html"
+    },
+    "https://therecord.media/arizona-cyberattack-university-ai": {
+      "guid": "https://therecord.media/arizona-cyberattack-university-ai",
+      "fuente": "The Record",
+      "titulo": "University of Arizona delays classes after cyberattack",
+      "fecha_publicacion_iso": "2026-12-28T19:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-university-of-arizona-delays-classes-after-cyberattack-8fc898b2.html"
+    },
+    "https://dpoec.com/ciberataque-registro-civil-ecuador-proteccion-datos/": {
+      "guid": "https://dpoec.com/?p=1340",
+      "fuente": "dpoec.com",
+      "titulo": "Ciberataque al Registro Civil: ¿qué deben hacer las empresas ecuatorianas?",
+      "fecha_publicacion_iso": "2026-12-28T19:10:14+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-ciberataque-al-registro-civil-que-deben-hacer-las-empresas-e-60bae1b1.html"
+    },
+    "https://therecord.media/cyberattack-disrupts-access-to-science-journals": {
+      "guid": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "fuente": "The Record",
+      "titulo": "Cyberattack disrupts access to hundreds of scientific journals",
+      "fecha_publicacion_iso": "2026-12-28T18:59:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-cyberattack-disrupts-access-to-hundreds-of-scientific-journa-1565bc60.html"
+    },
+    "https://therecord.media/cyberattack-targets-hamburg-hacker-conference": {
+      "guid": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
+      "fuente": "The Record",
+      "titulo": "Cyberattack targets Hamburg hacker conference, sends fake security warnings to attendees",
+      "fecha_publicacion_iso": "2026-12-28T17:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-cyberattack-targets-hamburg-hacker-conference-sends-fake-sec-cc794371.html"
+    },
+    "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html": {
+      "guid": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "fuente": "The Hacker News",
+      "titulo": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "fecha_publicacion_iso": "2026-12-28T17:00:39+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breac-7eaa7eb5.html"
+    },
+    "https://cyberscoop.com/google-gemini-carbon-neon-cryptography-guardrails-pqc/": {
+      "guid": "https://cyberscoop.com/?p=92151",
+      "fuente": "CyberScoop",
+      "titulo": "Google is putting crypto-cracking guardrails on Gemini",
+      "fecha_publicacion_iso": "2026-12-28T16:59:13+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-google-is-putting-crypto-cracking-guardrails-on-gemini-dea7c19d.html"
+    },
+    "https://therecord.media/coinbase-crypto-theft-cyberattack": {
+      "guid": "https://therecord.media/coinbase-crypto-theft-cyberattack",
+      "fuente": "The Record",
+      "titulo": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+      "fecha_publicacion_iso": "2026-12-28T16:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-coinbase-confirms-security-incident-after-84-million-stolen-d9a28384.html"
+    },
+    "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html": {
+      "guid": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "fuente": "The Hacker News",
+      "titulo": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "fecha_publicacion_iso": "2026-12-28T16:27:40+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-react2shell-attacker-steals-litellm-master-key-creates-virtu-9a1e4802.html"
+    },
+    "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html": {
+      "guid": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "fecha_publicacion_iso": "2026-12-28T16:09:24+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-th-9b7b9b9f.html"
+    },
+    "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html": {
+      "guid": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "fuente": "The Hacker News",
+      "titulo": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "fecha_publicacion_iso": "2026-12-28T16:04:50+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-79314947.html"
+    },
+    "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html": {
+      "guid": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "fecha_publicacion_iso": "2026-12-28T15:47:05+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-google-bans-use-of-gemini-to-crack-encryption-following-open-ef7a1a5b.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Mistral AI discloses breach, asks users to rotate credentials",
+      "fecha_publicacion_iso": "2026-12-28T15:45:22+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-mistral-ai-discloses-breach-asks-users-to-rotate-credentials-9f189192.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "fuente": "BleepingComputer",
+      "titulo": "Anthropic removes Claude app system scanner after privacy backlash",
+      "fecha_publicacion_iso": "2026-12-28T15:23:54+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-anthropic-removes-claude-app-system-scanner-after-privacy-ba-90f9ffd6.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/52-dias-bajo-ataque-como-comprometieron.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-6317486189973490847",
+      "fuente": "Segu-Info",
+      "titulo": "52 días bajo ataque: cómo comprometieron Segu-Info (y qué aprendimos)",
+      "fecha_publicacion_iso": "2026-12-28T15:06:33+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-52-dias-bajo-ataque-como-comprometieron-segu-info-y-que-apre-6db672fd.html"
+    },
+    "https://therecord.media/france-cyberattack-ransomware-anubis": {
+      "guid": "https://therecord.media/france-cyberattack-ransomware-anubis",
+      "fuente": "The Record",
+      "titulo": "French law firm whose clients include Telegram’s Durov confirms cyberattack",
+      "fecha_publicacion_iso": "2026-12-28T14:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-french-law-firm-whose-clients-include-telegrams-durov-confir-777d214d.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft to disable Exchange Online basic auth by default in January",
+      "fecha_publicacion_iso": "2026-12-28T14:39:18+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-microsoft-to-disable-exchange-online-basic-auth-by-default-i-f6608a40.html"
+    },
+    "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation": {
+      "guid": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
+      "fuente": "Dark Reading",
+      "titulo": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "fecha_publicacion_iso": "2026-12-28T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-re-evaluating-the-cyber-crystal-ball-did-2026-live-up-to-exp-97aaab84.html"
+    },
+    "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335": {
+      "guid": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335",
+      "fuente": "The Register - Security",
+      "titulo": "Re-Evaluating the Cyber Crystal Ball: Did 2026 Live Up to Expectations?",
+      "fecha_publicacion_iso": "2026-12-28T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-re-evaluating-the-cyber-crystal-ball-did-2026-live-up-to-exp-97aaab84.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft Teams now lets admins block custom file extensions",
+      "fecha_publicacion_iso": "2026-12-28T13:28:56+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-microsoft-teams-now-lets-admins-block-custom-file-extensions-3f75a462.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "fuente": "BleepingComputer",
+      "titulo": "Academic publishing giant Springer Nature hit by cyberattack",
+      "fecha_publicacion_iso": "2026-12-28T12:23:41+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-academic-publishing-giant-springer-nature-hit-by-cyberattack-c16969f7.html"
+    },
+    "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/": {
+      "guid": "https://www.securityweek.com/?p=51739",
+      "fuente": "SecurityWeek",
+      "titulo": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+      "fecha_publicacion_iso": "2026-12-28T12:15:22+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-mistral-ai-discloses-security-breach-affecting-vibe-users-1ebbb40d.html"
+    },
+    "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/": {
+      "guid": "6b203cf817f14b95d31373c4",
+      "fuente": "Wired - Security",
+      "titulo": "The Most Dangerous People on the Internet in 2026",
+      "fecha_publicacion_iso": "2026-12-28T10:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-the-most-dangerous-people-on-the-internet-in-2026-889b886f.html"
+    },
+    "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51731",
+      "fuente": "SecurityWeek",
+      "titulo": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "fecha_publicacion_iso": "2026-12-28T09:57:23+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-uk-telecommunications-company-vodafone-says-digital-business-d95980e3.html"
+    },
+    "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/": {
+      "guid": "https://www.securityweek.com/?p=51727",
+      "fuente": "SecurityWeek",
+      "titulo": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "fecha_publicacion_iso": "2026-12-28T09:04:53+00:00",
+      "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-blackboard-breach-triggers-global-learning-platform-outage-c15e4726.html"
     }
   }
 }
