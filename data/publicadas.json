@@ -47927,6 +47927,182 @@
       "fecha_publicacion_iso": "2026-12-29T03:17:05+00:00",
       "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
       "ruta_noticia": "/noticia/2026-12-29-hackers-breached-ansible-galaxy-and-planted-code-targeting-u-b6e53446.html"
+    },
+    "http://www.elladodelmal.com/2026/12/las-tiras-de-calico-4-ya-lo-puedes.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-4083181488660398839",
+      "fuente": "El Lado del Mal",
+      "titulo": "Las Tiras de Cálico 4: ¡Ya lo puedes comprar en 0xWord!",
+      "fecha_publicacion_iso": "2026-12-29T21:36:09+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-las-tiras-de-calico-4-ya-lo-puedes-comprar-en-0xword-dfd976e2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "fecha_publicacion_iso": "2026-12-29T20:36:45+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-papercut-patches-seven-flaws-exploited-in-zero-day-attacks-d93ab8ba.html"
+    },
+    "https://therecord.media/playstation-privacy-policy-ai": {
+      "guid": "https://therecord.media/playstation-privacy-policy-ai",
+      "fuente": "The Record",
+      "titulo": "Sony notifies players their data may be used for AI training, months after changing privacy policy",
+      "fecha_publicacion_iso": "2026-12-29T19:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-sony-notifies-players-their-data-may-be-used-for-ai-training-748fd4c2.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "fecha_publicacion_iso": "2026-12-29T19:17:32+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent-26f6f61e.html"
+    },
+    "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/": {
+      "guid": "https://cyberscoop.com/?p=92165",
+      "fuente": "CyberScoop",
+      "titulo": "Hackers made off with Google’s AI code, company says in SEC disclosure",
+      "fecha_publicacion_iso": "2026-12-29T17:37:06+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hackers-made-off-with-googles-ai-code-company-says-in-sec-di-a4ded9db.html"
+    },
+    "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/": {
+      "guid": "https://cyberscoop.com/?p=92163",
+      "fuente": "CyberScoop",
+      "titulo": "Following outcry, Anthropic removes encrypted ‘fingerprinting’ feature for user devices",
+      "fecha_publicacion_iso": "2026-12-29T17:34:19+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-following-outcry-anthropic-removes-encrypted-fingerprinting-3f0305e9.html"
+    },
+    "https://therecord.media/starlink-hack-vienna-students": {
+      "guid": "https://therecord.media/starlink-hack-vienna-students",
+      "fuente": "The Record",
+      "titulo": "Two Vienna students hacked a Starlink dish, netting $100,000 SpaceX bounty",
+      "fecha_publicacion_iso": "2026-12-29T16:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-two-vienna-students-hacked-a-starlink-dish-netting-100-000-s-f6d0bd6a.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Wyoming declares state of emergency after flood of cyberattacks",
+      "fecha_publicacion_iso": "2026-12-29T16:32:43+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-wyoming-declares-state-of-emergency-after-flood-of-cyberatta-739dd3f2.html"
+    },
+    "https://therecord.media/wyoming-state-government-cyberattacks": {
+      "guid": "https://therecord.media/wyoming-state-government-cyberattacks",
+      "fuente": "The Record",
+      "titulo": "Wyoming declares state of emergency after flood of cyberattacks",
+      "fecha_publicacion_iso": "2026-12-29T16:32:43+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-wyoming-declares-state-of-emergency-after-flood-of-cyberatta-739dd3f2.html"
+    },
+    "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+      "fecha_publicacion_iso": "2026-12-29T16:11:45+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-anthropic-removes-hidden-claude-desktop-fingerprinting-modul-c8ea47fc.html"
+    },
+    "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html": {
+      "guid": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+      "fuente": "The Hacker News",
+      "titulo": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+      "fecha_publicacion_iso": "2026-12-29T16:07:53+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-qemu-vm-escape-flaw-forces-vps-power-cycles-as-hosting-provi-42c3c152.html"
+    },
+    "https://therecord.media/google-gemini-cyberattack-ai": {
+      "guid": "https://therecord.media/google-gemini-cyberattack-ai",
+      "fuente": "The Record",
+      "titulo": "Testing environment for two AI models penetrated by attacker, Google says",
+      "fecha_publicacion_iso": "2026-12-29T15:45:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-testing-environment-for-two-ai-models-penetrated-by-attacker-31c59dfa.html"
+    },
+    "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/": {
+      "guid": "https://cyberscoop.com/?p=92158",
+      "fuente": "CyberScoop",
+      "titulo": "Hackers breached Citrix’s cloud service for managing work devices",
+      "fecha_publicacion_iso": "2026-12-29T15:34:59+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hackers-breached-citrixs-cloud-service-for-managing-work-dev-5db2b762.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "fecha_publicacion_iso": "2026-12-29T15:00:16+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-brea-3cefd144.html"
+    },
+    "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html": {
+      "guid": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "fecha_publicacion_iso": "2026-12-29T15:00:16+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-brea-3cefd144.html"
+    },
+    "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/": {
+      "guid": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "fuente": "SecurityWeek",
+      "titulo": "Google confirms hackers stole Gemini 4 AI model code in breach",
+      "fecha_publicacion_iso": "2026-12-29T15:00:16+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-google-confirms-hackers-stole-gemini-4-ai-model-code-in-brea-3cefd144.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+      "fuente": "BleepingComputer",
+      "titulo": "Hidden Claude Code data collector used on less than 10% of users",
+      "fecha_publicacion_iso": "2026-12-29T14:43:10+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hidden-claude-code-data-collector-used-on-less-than-10-of-us-aa26a47e.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/umber-finch-spyware-instalado-por.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-2618217065940992954",
+      "fuente": "Segu-Info",
+      "titulo": "Umber Finch: spyware instalado por Claude (listado de datos robados)",
+      "fecha_publicacion_iso": "2026-12-29T14:43:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-umber-finch-spyware-instalado-por-claude-listado-de-datos-ro-156a9d44.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
+      "fuente": "Dark Reading",
+      "titulo": "3 AI Adoption Risks That Can Be Corrected — If You Act Now",
+      "fecha_publicacion_iso": "2026-12-29T14:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-3-ai-adoption-risks-that-can-be-corrected-if-you-act-now-be34ea6a.html"
+    },
+    "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention": {
+      "guid": "https://www.darkreading.com/cyber-risk/panic-prepare-nothing-paradox-crisis-prevention",
+      "fuente": "Dark Reading",
+      "titulo": "Panic, Prepare &amp; Nothing Happens: The Paradox of Crisis Prevention",
+      "fecha_publicacion_iso": "2026-12-29T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-panic-prepare-amp-nothing-happens-the-paradox-of-crisis-prev-b8317179.html"
+    },
+    "https://therecord.media/citrix-cyberattack-breach-cloud": {
+      "guid": "https://therecord.media/citrix-cyberattack-breach-cloud",
+      "fuente": "The Record",
+      "titulo": "Citrix says breach exposed customers’ device management credentials",
+      "fecha_publicacion_iso": "2026-12-29T13:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-citrix-says-breach-exposed-customers-device-management-crede-61da39fb.html"
+    },
+    "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones": {
+      "guid": "661c57f1-a0e4-4b55-b1d8-ad40c17e6c2e",
+      "fuente": "AEPD (España) - Notas de prensa",
+      "titulo": "La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos",
+      "fecha_publicacion_iso": "2026-12-29T09:58:11+00:00",
+      "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-la-aepd-informa-sobre-las-gafas-inteligentes-con-camara-tras-f612f69d.html"
     }
   }
 }
