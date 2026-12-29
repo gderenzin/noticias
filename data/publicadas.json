@@ -47687,6 +47687,246 @@
       "fecha_publicacion_iso": "2026-12-28T09:01:11+00:00",
       "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
       "ruta_noticia": "/noticia/2026-12-28-reflexion-insegura-en-activemq-classic-de-apache-59f3b93d.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/vulnerabilidad-en-la-firma-smb-de.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-5968204860846952311",
+      "fuente": "Segu-Info",
+      "titulo": "Vulnerabilidad en la firma SMB de Windows, detalles y PoC publicados (CVE-2026-126983)",
+      "fecha_publicacion_iso": "2026-12-29T13:30:57+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-vulnerabilidad-en-la-firma-smb-de-windows-detalles-y-poc-pub-939baa6f.html"
+    },
+    "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/": {
+      "guid": "https://www.securityweek.com/?p=51752",
+      "fuente": "SecurityWeek",
+      "titulo": "CISO Conversations: James Blake, CISO of CISOs",
+      "fecha_publicacion_iso": "2026-12-29T13:02:30+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-ciso-conversations-james-blake-ciso-of-cisos-00202d9b.html"
+    },
+    "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/": {
+      "guid": "https://www.securityweek.com/?p=51769",
+      "fuente": "SecurityWeek",
+      "titulo": "Red Hat Investigating Ansible Galaxy Hack",
+      "fecha_publicacion_iso": "2026-12-29T13:00:19+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-red-hat-investigating-ansible-galaxy-hack-77c034d7.html"
+    },
+    "https://therecord.media/russia-ukraine-cyber-arrest-fsb": {
+      "guid": "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
+      "fuente": "The Record",
+      "titulo": "Russia arrests cybersecurity executive suspected of spying for Ukraine",
+      "fecha_publicacion_iso": "2026-12-29T13:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-russia-arrests-cybersecurity-executive-suspected-of-spying-f-64944d28.html"
+    },
+    "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html": {
+      "guid": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+      "fuente": "The Hacker News",
+      "titulo": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+      "fecha_publicacion_iso": "2026-12-29T12:46:39+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-new-bunkerbuster-linux-kernel-flaw-lets-attackers-reach-serv-bed8313f.html"
+    },
+    "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html": {
+      "guid": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "fuente": "The Hacker News",
+      "titulo": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+      "fecha_publicacion_iso": "2026-12-29T12:31:15+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-laravel-livewire-patches-critical-flaw-that-could-let-unauth-eae6832c.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Red Hat takes Ansible Galaxy offline following security breach",
+      "fecha_publicacion_iso": "2026-12-29T12:28:42+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-red-hat-takes-ansible-galaxy-offline-following-security-brea-d7c09a61.html"
+    },
+    "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html": {
+      "guid": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "fuente": "The Hacker News",
+      "titulo": "A Defensive Framework to Mitigate Agentic Attacks",
+      "fecha_publicacion_iso": "2026-12-29T12:15:11+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-a-defensive-framework-to-mitigate-agentic-attacks-4370c708.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
+      "fecha_publicacion_iso": "2026-12-29T12:03:05+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-cisa-warns-of-active-attacks-exploiting-sonicwall-movable-ty-5c20871d.html"
+    },
+    "https://cyberscoop.com/2027-software-vulnerability-remediation-ai-supply-chain-sonatype-op-ed/": {
+      "guid": "https://cyberscoop.com/?p=92131",
+      "fuente": "CyberScoop",
+      "titulo": "In 2027, the hardest part of remediation will be the fix itself",
+      "fecha_publicacion_iso": "2026-12-29T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-in-2027-the-hardest-part-of-remediation-will-be-the-fix-itse-26e30605.html"
+    },
+    "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/": {
+      "guid": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "fuente": "BleepingComputer",
+      "titulo": "Microsoft Defender fails to block malicious sites on iPhones",
+      "fecha_publicacion_iso": "2026-12-29T10:56:50+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-microsoft-defender-fails-to-block-malicious-sites-on-iphones-e710ebdc.html"
+    },
+    "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/": {
+      "guid": "https://www.securityweek.com/?p=51765",
+      "fuente": "SecurityWeek",
+      "titulo": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+      "fecha_publicacion_iso": "2026-12-29T10:50:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-citrix-cloud-service-hacked-via-known-apache-vulnerability-151ac202.html"
+    },
+    "https://www.wired.com/story/the-worst-hacks-of-2026/": {
+      "guid": "6b2052cdb5d925f0d7235a48",
+      "fuente": "Wired - Security",
+      "titulo": "The Worst Hacks of 2026",
+      "fecha_publicacion_iso": "2026-12-29T10:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-the-worst-hacks-of-2026-2da11bd7.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "fecha_publicacion_iso": "2026-12-29T09:16:32+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks-1f8a48d3.html"
+    },
+    "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/": {
+      "guid": "https://www.securityweek.com/?p=51757",
+      "fuente": "SecurityWeek",
+      "titulo": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+      "fecha_publicacion_iso": "2026-12-29T08:22:46+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-industrial-automation-giant-phoenix-contact-hit-by-cyberatta-4d9908f3.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Citrix discloses breach, urges customers to rotate credentials",
+      "fecha_publicacion_iso": "2026-12-29T08:14:58+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-citrix-discloses-breach-urges-customers-to-rotate-credential-524da6f3.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "fecha_publicacion_iso": "2026-12-29T07:50:25+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hackers-exploit-cvss-10-0-bytedance-ui-tars-flaw-still-unpat-10b019e7.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/29/simo-kohonen-defused-ai-agent-attacks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394959",
+      "fuente": "Help Net Security",
+      "titulo": "AI agent attacks are noisy, predictable and beatable, says Defused CEO",
+      "fecha_publicacion_iso": "2026-12-29T07:00:55+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-ai-agent-attacks-are-noisy-predictable-and-beatable-says-def-a60fbad5.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/29/ai-cybersecurity-2026-reports/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395259",
+      "fuente": "Help Net Security",
+      "titulo": "AI is changing cybersecurity from the codebase to the factory floor",
+      "fecha_publicacion_iso": "2026-12-29T06:30:18+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-ai-is-changing-cybersecurity-from-the-codebase-to-the-factor-38188767.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395305",
+      "fuente": "Help Net Security",
+      "titulo": "Product showcase: Straja checks suspicious messages and links for signs of fraud",
+      "fecha_publicacion_iso": "2026-12-29T06:00:41+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-product-showcase-straja-checks-suspicious-messages-and-links-984e8885.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/29/anomali-report-ai-decision-authority-security/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395067",
+      "fuente": "Help Net Security",
+      "titulo": "Automation overtakes humans in responding to high-impact security incidents",
+      "fecha_publicacion_iso": "2026-12-29T05:30:17+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-automation-overtakes-humans-in-responding-to-high-impact-sec-c05b0547.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394599",
+      "fuente": "Help Net Security",
+      "titulo": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "fecha_publicacion_iso": "2026-12-29T05:00:33+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-most-public-safety-workers-worry-about-colleagues-snooping-i-0ce45377.html"
+    },
+    "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html": {
+      "guid": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "fuente": "The Hacker News",
+      "titulo": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "fecha_publicacion_iso": "2026-12-29T04:18:04+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-e81137fb.html"
+    },
+    "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/": {
+      "guid": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
+      "fuente": "SecurityWeek",
+      "titulo": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "fecha_publicacion_iso": "2026-12-29T04:18:04+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-halo-confirms-hackers-are-exploiting-halo2shell-on-unpatched-e81137fb.html"
+    },
+    "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html": {
+      "guid": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "fecha_publicacion_iso": "2026-12-29T04:07:44+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-lantern-vpn-breach-exposed-android-and-linux-signing-keys-di-c9f91b39.html"
+    },
+    "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html": {
+      "guid": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "fuente": "The Hacker News",
+      "titulo": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "fecha_publicacion_iso": "2026-12-29T03:48:40+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-citrix-says-hacker-stole-customer-data-in-endpoint-managemen-94b0dd7a.html"
+    },
+    "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html": {
+      "guid": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "fuente": "The Hacker News",
+      "titulo": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-29T03:36:54+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-papercut-ships-urgent-patches-after-attackers-chain-up-to-4-fe77d07c.html"
+    },
+    "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/": {
+      "guid": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "fuente": "SecurityWeek",
+      "titulo": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "fecha_publicacion_iso": "2026-12-29T03:36:54+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-papercut-ships-urgent-patches-after-attackers-chain-up-to-4-fe77d07c.html"
+    },
+    "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html": {
+      "guid": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "fuente": "The Hacker News",
+      "titulo": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "fecha_publicacion_iso": "2026-12-29T03:18:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-what-happens-when-security-teams-give-ai-a-goal-instead-of-a-fc525412.html"
+    },
+    "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html": {
+      "guid": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "fuente": "The Hacker News",
+      "titulo": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "fecha_publicacion_iso": "2026-12-29T03:17:05+00:00",
+      "fecha_agregada_iso": "2026-12-29T13:34:01.363693+00:00",
+      "ruta_noticia": "/noticia/2026-12-29-hackers-breached-ansible-galaxy-and-planted-code-targeting-u-b6e53446.html"
     }
   }
 }
