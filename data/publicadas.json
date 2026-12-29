@@ -47615,6 +47615,78 @@
       "fecha_publicacion_iso": "2026-12-28T09:04:53+00:00",
       "fecha_agregada_iso": "2026-12-28T20:03:52.291974+00:00",
       "ruta_noticia": "/noticia/2026-12-28-blackboard-breach-triggers-global-learning-platform-outage-c15e4726.html"
+    },
+    "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html": {
+      "guid": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "fuente": "The Hacker News",
+      "titulo": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "fecha_publicacion_iso": "2026-12-29T03:01:25+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-mailcow-warns-of-attacks-targeting-sogo-flaw-that-can-expose-02f577df.html"
+    },
+    "http://www.elladodelmal.com/2026/12/hackeando-el-azar-de-ruletas-rusas-mi.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5302753674868685886",
+      "fuente": "El Lado del Mal",
+      "titulo": "Hackeando el Azar de Ruletas Rusas: Mi viaje de Crupier en un Casino de Cádiz hasta el mito de OpenAI GPT-6.3 Astra",
+      "fecha_publicacion_iso": "2026-12-28T23:03:46+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-hackeando-el-azar-de-ruletas-rusas-mi-viaje-de-crupier-en-un-9ec1c544.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Japan suspends some online services after My Number Portal breach",
+      "fecha_publicacion_iso": "2026-12-28T22:51:08+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-japan-suspends-some-online-services-after-my-number-portal-b-d98d15f2.html"
+    },
+    "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502": {
+      "guid": "https://www.theregister.com/a/5318502",
+      "fuente": "The Register - Security",
+      "titulo": "Anthropic under fire for hoovering up metadata on Claude users",
+      "fecha_publicacion_iso": "2026-12-28T22:03:09+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-anthropic-under-fire-for-hoovering-up-metadata-on-claude-use-44b89d9f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "fuente": "BleepingComputer",
+      "titulo": "Blackboard confirms security breach behind global LMS outage",
+      "fecha_publicacion_iso": "2026-12-28T21:37:41+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-blackboard-confirms-security-breach-behind-global-lms-outage-4d67993b.html"
+    },
+    "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495": {
+      "guid": "https://www.theregister.com/a/5318495",
+      "fuente": "The Register - Security",
+      "titulo": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+      "fecha_publicacion_iso": "2026-12-28T20:40:38+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-termin-db3f0232.html"
+    },
+    "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/": {
+      "guid": "6b329d8fd1b4d4c19df1f09c",
+      "fuente": "Wired - Security",
+      "titulo": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+      "fecha_publicacion_iso": "2026-12-28T20:11:43+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-the-truth-about-cubas-dangerous-drone-program-e9084ce5.html"
+    },
+    "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states": {
+      "guid": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
+      "fuente": "Dark Reading",
+      "titulo": "A Tour of Hacktivism in the United States",
+      "fecha_publicacion_iso": "2026-12-28T14:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-a-tour-of-hacktivism-in-the-united-states-21c9f395.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/reflexion-insegura-en-activemq-classic-de-apache": {
+      "guid": "726892 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Reflexión insegura en ActiveMQ Classic de Apache",
+      "fecha_publicacion_iso": "2026-12-28T09:01:11+00:00",
+      "fecha_agregada_iso": "2026-12-29T03:43:56.445676+00:00",
+      "ruta_noticia": "/noticia/2026-12-28-reflexion-insegura-en-activemq-classic-de-apache-59f3b93d.html"
     }
   }
 }
