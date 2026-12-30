@@ -48351,6 +48351,46 @@
       "fecha_publicacion_iso": "2026-12-30T07:57:59+00:00",
       "fecha_agregada_iso": "2026-12-30T19:26:28.419830+00:00",
       "ruta_noticia": "/noticia/2026-12-30-thousands-of-iphones-infected-with-malware-that-reads-c2-add-48818096.html"
+    },
+    "https://cyberscoop.com/federal-agencies-warn-mitigate-encryption-algorithms-post-quantum-immediately/": {
+      "guid": "https://cyberscoop.com/?p=92179",
+      "fuente": "CyberScoop",
+      "titulo": "Some encryption algorithms need to be mitigated ‘immediately,’ federal agencies warn",
+      "fecha_publicacion_iso": "2026-12-30T22:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-some-encryption-algorithms-need-to-be-mitigated-immediately-8eed2712.html"
+    },
+    "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades": {
+      "guid": "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
+      "fuente": "The Record",
+      "titulo": "Intelligence and security agencies specify four cryptologic algorithms that need attention now",
+      "fecha_publicacion_iso": "2026-12-30T22:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-intelligence-and-security-agencies-specify-four-cryptologic-baa8130d.html"
+    },
+    "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement": {
+      "guid": "https://therecord.media/snapchat-state-attorney-generals-lawsuit-proposed-settlement",
+      "fuente": "The Record",
+      "titulo": "Snap to pay $350 million and make sweeping changes in deal over child safety harms",
+      "fecha_publicacion_iso": "2026-12-30T20:52:00+00:00",
+      "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-snap-to-pay-350-million-and-make-sweeping-changes-in-deal-ov-9328bc38.html"
+    },
+    "https://therecord.media/rhode-island-cancels-court-dates-after-incident": {
+      "guid": "https://therecord.media/rhode-island-cancels-court-dates-after-incident",
+      "fuente": "The Record",
+      "titulo": "Rhode Island cancels New Year court dates after cyberattack",
+      "fecha_publicacion_iso": "2026-12-30T19:55:00+00:00",
+      "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-rhode-island-cancels-new-year-court-dates-after-cyberattack-a0d692c8.html"
+    },
+    "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-productos-de-papercut": {
+      "guid": "728320 at https://www.incibe.es",
+      "fuente": "INCIBE-CERT - Avisos",
+      "titulo": "Múltiples vulnerabilidades en productos de PaperCut",
+      "fecha_publicacion_iso": "2026-12-30T08:28:18+00:00",
+      "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-multiples-vulnerabilidades-en-productos-de-papercut-43ea91c3.html"
     }
   }
 }
