@@ -48103,6 +48103,78 @@
       "fecha_publicacion_iso": "2026-12-29T09:58:11+00:00",
       "fecha_agregada_iso": "2026-12-29T22:45:13.367780+00:00",
       "ruta_noticia": "/noticia/2026-12-29-la-aepd-informa-sobre-las-gafas-inteligentes-con-camara-tras-f612f69d.html"
+    },
+    "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/": {
+      "guid": "https://www.securityweek.com/?p=51774",
+      "fuente": "SecurityWeek",
+      "titulo": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "fecha_publicacion_iso": "2026-12-30T07:23:20+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-eztaxreturn-data-breach-impacts-2-6-million-people-984e0f74.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394552",
+      "fuente": "Help Net Security",
+      "titulo": "Companies gave AI agents power they’re struggling to take back",
+      "fecha_publicacion_iso": "2026-12-30T06:30:40+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-companies-gave-ai-agents-power-theyre-struggling-to-take-bac-6ba2069a.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/30/phisheye-phishing-website-hosting-report/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395028",
+      "fuente": "Help Net Security",
+      "titulo": "Phishers favor free services provided by Google and Cloudflare",
+      "fecha_publicacion_iso": "2026-12-30T06:00:33+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-phishers-favor-free-services-provided-by-google-and-cloudfla-2d22d543.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/30/hottest-cybersecurity-open-source-tools-of-the-month-december-2026/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394997",
+      "fuente": "Help Net Security",
+      "titulo": "Hottest cybersecurity open-source tools of the month: December 2026",
+      "fecha_publicacion_iso": "2026-12-30T05:30:31+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-hottest-cybersecurity-open-source-tools-of-the-month-decembe-9b49ac20.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "fecha_publicacion_iso": "2026-12-30T05:18:45+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-cisa-flags-4-actively-exploited-flaws-in-glpi-carel-and-nu-v-0def7276.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/30/llm-threat-detection-new-attacks/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394584",
+      "fuente": "Help Net Security",
+      "titulo": "Security teams rate human threat hunters above LLMs for catching new attacks",
+      "fecha_publicacion_iso": "2026-12-30T05:00:04+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-security-teams-rate-human-threat-hunters-above-llms-for-catc-34be11e3.html"
+    },
+    "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html": {
+      "guid": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "fuente": "The Hacker News",
+      "titulo": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+      "fecha_publicacion_iso": "2026-12-30T02:38:42+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-apache-software-foundation-breached-via-public-syncope-demo-00f96adf.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
+      "fuente": "Dark Reading",
+      "titulo": "Why One-Size-Fits-All AI Governance Fails in APAC",
+      "fecha_publicacion_iso": "2026-12-30T02:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-why-one-size-fits-all-ai-governance-fails-in-apac-878a53f7.html"
+    },
+    "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/": {
+      "guid": "https://krebsonsecurity.com/?p=74875",
+      "fuente": "Krebs on Security",
+      "titulo": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "fecha_publicacion_iso": "2026-12-29T23:17:21+00:00",
+      "fecha_agregada_iso": "2026-12-30T07:56:26.949395+00:00",
+      "ruta_noticia": "/noticia/2026-12-30-happy-17th-birthday-to-krebsonsecurity-com-46ddb5d5.html"
     }
   }
 }
