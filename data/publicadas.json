@@ -48447,6 +48447,206 @@
       "fecha_publicacion_iso": "2026-12-30T22:47:28+00:00",
       "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
       "ruta_noticia": "/noticia/2026-12-31-nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-crypto-22494c23.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "fuente": "BleepingComputer",
+      "titulo": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "fecha_publicacion_iso": "2026-12-31T16:14:11+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-anthropic-confirms-failed-cyberattacks-amid-google-ai-breach-8270ffa0.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "fuente": "BleepingComputer",
+      "titulo": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "fecha_publicacion_iso": "2026-12-31T15:49:47+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-vail-resorts-data-breach-exposed-personal-info-of-8-9-millio-278b500f.html"
+    },
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html": {
+      "guid": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "fuente": "The Hacker News",
+      "titulo": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "fecha_publicacion_iso": "2026-12-31T15:17:26+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-zerotier-discloses-breach-linked-to-suspected-zero-day-urges-96396d34.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "fuente": "BleepingComputer",
+      "titulo": "Zoho confirms data breach after hackers compromise employee accounts",
+      "fecha_publicacion_iso": "2026-12-31T14:45:30+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-zoho-confirms-data-breach-after-hackers-compromise-employee-59d1c9ef.html"
+    },
+    "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom": {
+      "guid": "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+      "fuente": "The Record",
+      "titulo": "Italian luxury brand Brunello Cucinelli confirms data theft, ransom demand",
+      "fecha_publicacion_iso": "2026-12-31T14:37:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-italian-luxury-brand-brunello-cucinelli-confirms-data-theft-d5f6fd2b.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "fuente": "Dark Reading",
+      "titulo": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "fecha_publicacion_iso": "2026-12-31T14:30:54+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-your-quote-to-cash-system-is-the-worst-place-to-learn-agenti-d00067ab.html"
+    },
+    "https://therecord.media/france-cyberattacks-website-offline": {
+      "guid": "https://therecord.media/france-cyberattacks-website-offline",
+      "fuente": "The Record",
+      "titulo": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+      "fecha_publicacion_iso": "2026-12-31T14:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-france-pulls-the-plug-on-state-websites-amid-unprecedented-h-c2f91f5b.html"
+    },
+    "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026": {
+      "guid": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "fuente": "Dark Reading",
+      "titulo": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "fecha_publicacion_iso": "2026-12-31T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-the-good-news-cybersecurity-s-bright-spots-in-2026-48e72d62.html"
+    },
+    "https://cyberscoop.com/how-to-prioritize-vulnerability-patching-same-day-exploitation-2027/": {
+      "guid": "https://cyberscoop.com/?p=92174",
+      "fuente": "CyberScoop",
+      "titulo": "How to decide what to patch in a same-day exploitation era",
+      "fecha_publicacion_iso": "2026-12-31T14:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-how-to-decide-what-to-patch-in-a-same-day-exploitation-era-42b02de6.html"
+    },
+    "https://therecord.media/spain-football-rfef-cyberattack": {
+      "guid": "https://therecord.media/spain-football-rfef-cyberattack",
+      "fuente": "The Record",
+      "titulo": "Spanish soccer federation hit by cyberattack ahead of winter transfer window",
+      "fecha_publicacion_iso": "2026-12-31T13:15:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-spanish-soccer-federation-hit-by-cyberattack-ahead-of-winter-d16b2ade.html"
+    },
+    "http://blog.segu-info.com.ar/2026/12/confirmado-las-curvas-elipticas-deben.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-1022571088808007937",
+      "fuente": "Segu-Info",
+      "titulo": "Confirmado: ¡las curvas elípticas deben migrarse! Sí, la de Bitcoin también",
+      "fecha_publicacion_iso": "2026-12-31T12:43:40+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-confirmado-las-curvas-elipticas-deben-migrarse-si-la-de-bitc-f86547bb.html"
+    },
+    "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html": {
+      "guid": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "fuente": "The Hacker News",
+      "titulo": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "fecha_publicacion_iso": "2026-12-31T11:54:01+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workfl-c925fe82.html"
+    },
+    "https://cyberscoop.com/ai-velocity-gap-legacy-tech-post-quantum-cryptography-cisco-op-ed/": {
+      "guid": "https://cyberscoop.com/?p=92135",
+      "fuente": "CyberScoop",
+      "titulo": "The velocity gap: AI’s cybersecurity risk is hiding in plain sight",
+      "fecha_publicacion_iso": "2026-12-31T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-the-velocity-gap-ais-cybersecurity-risk-is-hiding-in-plain-s-372ca356.html"
+    },
+    "https://therecord.media/european-banks-shut-online-services-amid-ai-fears": {
+      "guid": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "fuente": "The Record",
+      "titulo": "European banks shut off online services as cyberattacks surge",
+      "fecha_publicacion_iso": "2026-12-31T11:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-european-banks-shut-off-online-services-as-cyberattacks-surg-41958488.html"
+    },
+    "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/": {
+      "guid": "https://www.securityweek.com/?p=51799",
+      "fuente": "SecurityWeek",
+      "titulo": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "fecha_publicacion_iso": "2026-12-31T10:47:21+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-in-other-news-anthropic-foils-cyberattacks-100k-starlink-hac-9de55f85.html"
+    },
+    "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/": {
+      "guid": "https://www.securityweek.com/?p=51796",
+      "fuente": "SecurityWeek",
+      "titulo": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "fecha_publicacion_iso": "2026-12-31T10:30:44+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months-d3b68488.html"
+    },
+    "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/": {
+      "guid": "https://www.securityweek.com/?p=51793",
+      "fuente": "SecurityWeek",
+      "titulo": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "fecha_publicacion_iso": "2026-12-31T10:11:07+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-zoho-customer-data-exfiltrated-in-social-engineering-attack-e539d5c8.html"
+    },
+    "https://www.wired.com/story/the-qr-code-backlash-is-back/": {
+      "guid": "6b1ae4a0389c65409805e81e",
+      "fuente": "Wired - Security",
+      "titulo": "The QR Code Backlash Is Back",
+      "fecha_publicacion_iso": "2026-12-31T10:00:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-the-qr-code-backlash-is-back-c8189353.html"
+    },
+    "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html": {
+      "guid": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "fecha_publicacion_iso": "2026-12-31T08:51:31+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-anthropic-also-faced-cyberattack-similar-to-one-that-led-to-e1859994.html"
+    },
+    "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html": {
+      "guid": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "fecha_publicacion_iso": "2026-12-31T08:48:35+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-cisa-flags-8-actively-exploited-flaws-in-trellix-hx-vmware-v-1ac00fd2.html"
+    },
+    "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html": {
+      "guid": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "fuente": "The Hacker News",
+      "titulo": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "fecha_publicacion_iso": "2026-12-31T08:34:19+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-google-rolls-out-post-quantum-tls-protection-for-supported-a-b0f0f153.html"
+    },
+    "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/": {
+      "guid": "https://www.securityweek.com/?p=51790",
+      "fuente": "SecurityWeek",
+      "titulo": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "fecha_publicacion_iso": "2026-12-31T08:33:19+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-us-government-names-crypto-algorithms-at-risk-from-ai-discov-d5d62ae2.html"
+    },
+    "https://www.theregister.com/security/2026/12/31/phishers-created-fake-video-conference-to-fool-ceo-into-giving-up-his-password/5318643": {
+      "guid": "https://www.theregister.com/a/5318643",
+      "fuente": "The Register - Security",
+      "titulo": "Phishers created fake video conference to fool CEO into giving up his password",
+      "fecha_publicacion_iso": "2026-12-31T08:30:00+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-phishers-created-fake-video-conference-to-fool-ceo-into-givi-a802799f.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "fuente": "BleepingComputer",
+      "titulo": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "fecha_publicacion_iso": "2026-12-31T08:15:23+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-new-vim-flaw-allows-linux-macos-command-execution-when-openi-eec837a8.html"
+    },
+    "http://www.elladodelmal.com/2026/12/vivir-es-urgente.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-8415603287799102184",
+      "fuente": "El Lado del Mal",
+      "titulo": "Vivir es Urgente",
+      "fecha_publicacion_iso": "2026-12-31T07:53:20+00:00",
+      "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-vivir-es-urgente-8064cc9a.html"
     }
   }
 }
