@@ -48391,6 +48391,62 @@
       "fecha_publicacion_iso": "2026-12-30T08:28:18+00:00",
       "fecha_agregada_iso": "2026-12-30T22:48:23.031667+00:00",
       "ruta_noticia": "/noticia/2026-12-30-multiples-vulnerabilidades-en-productos-de-papercut-43ea91c3.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/31/chicane-open-source-deception-proxy-ai-attackers/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394987",
+      "fuente": "Help Net Security",
+      "titulo": "Chicane: Open-source deception proxy for AI attackers",
+      "fecha_publicacion_iso": "2026-12-31T06:00:49+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-chicane-open-source-deception-proxy-for-ai-attackers-d9680ebe.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/31/identity-security-trends-2026-reports/": {
+      "guid": "https://www.helpnetsecurity.com/?p=395209",
+      "fuente": "Help Net Security",
+      "titulo": "The identity security blind spots attackers are counting on",
+      "fecha_publicacion_iso": "2026-12-31T05:30:46+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-the-identity-security-blind-spots-attackers-are-counting-on-a7f3b99c.html"
+    },
+    "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/": {
+      "guid": "https://www.helpnetsecurity.com/?p=394590",
+      "fuente": "Help Net Security",
+      "titulo": "Your AI agent just went rogue, and there’s probably no incident plan",
+      "fecha_publicacion_iso": "2026-12-31T05:00:21+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-your-ai-agent-just-went-rogue-and-theres-probably-no-inciden-5cf0a7f4.html"
+    },
+    "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html": {
+      "guid": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "fuente": "The Hacker News",
+      "titulo": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "fecha_publicacion_iso": "2026-12-31T02:17:50+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-nsa-cisa-urge-immediate-action-on-3-cryptographic-systems-af-d5dcffe0.html"
+    },
+    "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html": {
+      "guid": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "fuente": "The Hacker News",
+      "titulo": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "fecha_publicacion_iso": "2026-12-31T01:18:44+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-zoho-confirms-hackers-stole-customer-data-after-compromising-f4e48ab6.html"
+    },
+    "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html": {
+      "guid": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "fuente": "The Hacker News",
+      "titulo": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "fecha_publicacion_iso": "2026-12-31T01:14:13+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-ai-assisted-hackers-abused-halopsa-ticket-api-weeks-before-h-928245ec.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "fuente": "BleepingComputer",
+      "titulo": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "fecha_publicacion_iso": "2026-12-30T22:47:28+00:00",
+      "fecha_agregada_iso": "2026-12-31T08:01:19.396750+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-crypto-22494c23.html"
     }
   }
 }
