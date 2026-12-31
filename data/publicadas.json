@@ -48647,6 +48647,30 @@
       "fecha_publicacion_iso": "2026-12-31T07:53:20+00:00",
       "fecha_agregada_iso": "2026-12-31T17:14:12.912885+00:00",
       "ruta_noticia": "/noticia/2026-12-31-vivir-es-urgente-8064cc9a.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "fuente": "BleepingComputer",
+      "titulo": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "fecha_publicacion_iso": "2026-12-31T20:56:54+00:00",
+      "fecha_agregada_iso": "2026-12-31T22:42:01.361688+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-virginia-declares-state-of-emergency-over-escalating-ai-cybe-11193879.html"
+    },
+    "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/": {
+      "guid": "https://cyberscoop.com/?p=92184",
+      "fuente": "CyberScoop",
+      "titulo": "First-known exploit chain against Apple’s iOS 27 has some unusual features",
+      "fecha_publicacion_iso": "2026-12-31T18:34:16+00:00",
+      "fecha_agregada_iso": "2026-12-31T22:42:01.361688+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-first-known-exploit-chain-against-apples-ios-27-has-some-unu-d489a311.html"
+    },
+    "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764": {
+      "guid": "https://www.theregister.com/a/5318764",
+      "fuente": "The Register - Security",
+      "titulo": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+      "fecha_publicacion_iso": "2026-12-31T17:17:01+00:00",
+      "fecha_agregada_iso": "2026-12-31T22:42:01.361688+00:00",
+      "ruta_noticia": "/noticia/2026-12-31-nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-e-a38234f0.html"
     }
   }
 }
