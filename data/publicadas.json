@@ -48703,6 +48703,54 @@
       "fecha_publicacion_iso": "2027-01-01T02:03:26+00:00",
       "fecha_agregada_iso": "2027-01-01T08:17:05.298413+00:00",
       "ruta_noticia": "/noticia/2027-01-01-threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ranso-888326b9.html"
+    },
+    "http://blog.segu-info.com.ar/2027/01/consiguen-generar-colisiones.html": {
+      "guid": "tag:blogger.com,1999:blog-14423462.post-7037142970253576723",
+      "fuente": "Segu-Info",
+      "titulo": "Consiguen generar colisiones simultáneas de MD5 y SHA-1 en segundos, por primera vez",
+      "fecha_publicacion_iso": "2027-01-01T14:19:01+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-consiguen-generar-colisiones-simultaneas-de-md5-y-sha-1-en-s-a728292a.html"
+    },
+    "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/": {
+      "guid": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "fuente": "BleepingComputer",
+      "titulo": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "fecha_publicacion_iso": "2027-01-01T13:31:39+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-sessio-639d5646.html"
+    },
+    "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html": {
+      "guid": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "fuente": "The Hacker News",
+      "titulo": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "fecha_publicacion_iso": "2027-01-01T11:30:00+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-ai-powered-autonomous-pentesting-in-2027-why-proof-of-exploi-7eb745ac.html"
+    },
+    "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html": {
+      "guid": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+      "fuente": "The Hacker News",
+      "titulo": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+      "fecha_publicacion_iso": "2027-01-01T11:20:28+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-projectdiscoverys-own-ai-agents-push-credential-stealing-cod-90eb9985.html"
+    },
+    "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html": {
+      "guid": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+      "fuente": "The Hacker News",
+      "titulo": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+      "fecha_publicacion_iso": "2027-01-01T10:32:44+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-anthropic-admits-sharing-claude-chat-titles-with-fraud-detec-0897eed1.html"
+    },
+    "http://www.elladodelmal.com/2027/01/old-habits-die-hard.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-4132212377587612766",
+      "fuente": "El Lado del Mal",
+      "titulo": "Old habits die hard",
+      "fecha_publicacion_iso": "2027-01-01T10:01:57+00:00",
+      "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-old-habits-die-hard-3119aba8.html"
     }
   }
 }
