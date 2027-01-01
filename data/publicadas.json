@@ -48671,6 +48671,38 @@
       "fecha_publicacion_iso": "2026-12-31T17:17:01+00:00",
       "fecha_agregada_iso": "2026-12-31T22:42:01.361688+00:00",
       "ruta_noticia": "/noticia/2026-12-31-nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-e-a38234f0.html"
+    },
+    "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html": {
+      "guid": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "fuente": "The Hacker News",
+      "titulo": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "fecha_publicacion_iso": "2027-01-01T07:02:29+00:00",
+      "fecha_agregada_iso": "2027-01-01T08:17:05.298413+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-foxit-confirms-admin-console-breach-urges-microsoft-entra-us-e11e4fb4.html"
+    },
+    "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html": {
+      "guid": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "fuente": "The Hacker News",
+      "titulo": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "fecha_publicacion_iso": "2027-01-01T06:54:38+00:00",
+      "fecha_agregada_iso": "2027-01-01T08:17:05.298413+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-zapier-breach-exposes-customer-records-and-may-have-compromi-2d88ff37.html"
+    },
+    "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html": {
+      "guid": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "fuente": "The Hacker News",
+      "titulo": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "fecha_publicacion_iso": "2027-01-01T05:47:13+00:00",
+      "fecha_agregada_iso": "2027-01-01T08:17:05.298413+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-cisa-orders-federal-agencies-to-patch-halopsa-by-january-3-a-8b38d9f6.html"
+    },
+    "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html": {
+      "guid": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "fuente": "The Hacker News",
+      "titulo": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "fecha_publicacion_iso": "2027-01-01T02:03:26+00:00",
+      "fecha_agregada_iso": "2027-01-01T08:17:05.298413+00:00",
+      "ruta_noticia": "/noticia/2027-01-01-threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ranso-888326b9.html"
     }
   }
 }
