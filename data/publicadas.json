@@ -48751,6 +48751,22 @@
       "fecha_publicacion_iso": "2027-01-01T10:01:57+00:00",
       "fecha_agregada_iso": "2027-01-01T17:24:06.197505+00:00",
       "ruta_noticia": "/noticia/2027-01-01-old-habits-die-hard-3119aba8.html"
+    },
+    "http://www.elladodelmal.com/2027/01/guia-del-peritaje-de-whatsapp.html": {
+      "guid": "tag:blogger.com,1999:blog-21555208.post-5995796726710296772",
+      "fuente": "El Lado del Mal",
+      "titulo": "Guía del peritaje de WhatsApp: Metodología, adquisición, análisis y defensa de la evidencia digital",
+      "fecha_publicacion_iso": "2027-01-02T09:03:04+00:00",
+      "fecha_agregada_iso": "2027-01-02T12:14:37.272212+00:00",
+      "ruta_noticia": "/noticia/2027-01-02-guia-del-peritaje-de-whatsapp-metodologia-adquisicion-analis-fc5477de.html"
+    },
+    "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html": {
+      "guid": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "fuente": "The Hacker News",
+      "titulo": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "fecha_publicacion_iso": "2027-01-02T01:52:58+00:00",
+      "fecha_agregada_iso": "2027-01-02T12:14:37.272212+00:00",
+      "ruta_noticia": "/noticia/2027-01-02-new-d0wnp0ur-exploit-kit-targets-ios-27-users-through-hacked-6f107b62.html"
     }
   }
 }
